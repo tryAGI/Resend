@@ -15,6 +15,10 @@ namespace Resend
         /// <summary>
         ///
         /// </summary>
+        Draining,
+        /// <summary>
+        ///
+        /// </summary>
         Enabled,
     }
 
@@ -31,6 +35,7 @@ namespace Resend
             return value switch
             {
                 AutomationsListStatus.Disabled => "disabled",
+                AutomationsListStatus.Draining => "draining",
                 AutomationsListStatus.Enabled => "enabled",
                 _ => throw new global::System.ArgumentOutOfRangeException(nameof(value), value, null),
             };
@@ -43,6 +48,7 @@ namespace Resend
             return value switch
             {
                 "disabled" => AutomationsListStatus.Disabled,
+                "draining" => AutomationsListStatus.Draining,
                 "enabled" => AutomationsListStatus.Enabled,
                 _ => null,
             };
