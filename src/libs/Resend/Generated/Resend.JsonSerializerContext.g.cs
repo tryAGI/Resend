@@ -235,6 +235,11 @@ namespace Resend
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.UpdateTemplateOptions))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.UpdateTemplateResponseSuccess))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.RemoveTemplateResponseSuccess))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.ResourceInUseError))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.ResourceInUseErrorName), TypeInfoPropertyName = "ResourceInUseErrorName2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Resend.ResourceInUseErrorUsedByItem>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.ResourceInUseErrorUsedByItem))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.ResourceInUseErrorUsedByItemStatus), TypeInfoPropertyName = "ResourceInUseErrorUsedByItemStatus2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.PublishTemplateResponseSuccess))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.DuplicateTemplateResponseSuccess))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.CreateSegmentOptions))]
@@ -518,11 +523,6 @@ namespace Resend
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.InboxThreadFolderUpdatedEvent))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.InboxThreadAssignedEvent))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.InboxThreadUnassignedEvent))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.InboxThreadLabelsUpdatedEvent))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.InboxDraftCreatedEvent))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.InboxDraftUpdatedEvent))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.InboxDraftSentEvent))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.InboxDraftDeletedEvent))]
     internal sealed partial class SourceGenerationContextChunk0 : global::System.Text.Json.Serialization.JsonSerializerContext
     {
     }
@@ -533,6 +533,11 @@ namespace Resend
     [global::System.Text.Json.Serialization.JsonSourceGenerationOptions(
         DefaultIgnoreCondition = global::System.Text.Json.Serialization.JsonIgnoreCondition.WhenWritingNull
     )]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.InboxThreadLabelsUpdatedEvent))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.InboxDraftCreatedEvent))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.InboxDraftUpdatedEvent))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.InboxDraftSentEvent))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.InboxDraftDeletedEvent))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Resend.SendEmailRequest>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.EmailsMetricsGranularity), TypeInfoPropertyName = "EmailsMetricsGranularity2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Resend.EmailsMetricsMetric>))]
@@ -595,6 +600,8 @@ namespace Resend
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.TemplateVariableInputType?), TypeInfoPropertyName = "NullableTemplateVariableInputType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.TemplateStatus?), TypeInfoPropertyName = "NullableTemplateStatus2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.TemplateListItemStatus?), TypeInfoPropertyName = "NullableTemplateListItemStatus2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.ResourceInUseErrorName?), TypeInfoPropertyName = "NullableResourceInUseErrorName2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.ResourceInUseErrorUsedByItemStatus?), TypeInfoPropertyName = "NullableResourceInUseErrorUsedByItemStatus2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.CreateTopicOptionsDefaultSubscription?), TypeInfoPropertyName = "NullableCreateTopicOptionsDefaultSubscription2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.CreateTopicOptionsVisibility?), TypeInfoPropertyName = "NullableCreateTopicOptionsVisibility2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.GetTopicResponseSuccessDefaultSubscription?), TypeInfoPropertyName = "NullableGetTopicResponseSuccessDefaultSubscription2")]
@@ -697,6 +704,7 @@ namespace Resend
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Resend.TemplateVariable>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Resend.TemplateVariableInput>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Resend.TemplateListItem>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Resend.ResourceInUseErrorUsedByItem>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Resend.ListSegmentsResponseSuccessDataItem>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Resend.ListTopicsResponseSuccessDataItem>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Resend.ListContactPropertiesResponseSuccessDataItem>))]
@@ -969,6 +977,14 @@ namespace Resend
                     || typeToConvert == typeof(global::Resend.TemplateListItemStatus)
 
                     || typeToConvert == typeof(global::Resend.TemplateListItemStatus?)
+
+                    || typeToConvert == typeof(global::Resend.ResourceInUseErrorName)
+
+                    || typeToConvert == typeof(global::Resend.ResourceInUseErrorName?)
+
+                    || typeToConvert == typeof(global::Resend.ResourceInUseErrorUsedByItemStatus)
+
+                    || typeToConvert == typeof(global::Resend.ResourceInUseErrorUsedByItemStatus?)
 
                     || typeToConvert == typeof(global::Resend.CreateTopicOptionsDefaultSubscription)
 
@@ -1581,6 +1597,26 @@ namespace Resend
                 if (typeToConvert == typeof(global::Resend.TemplateListItemStatus?))
                 {
                     return new global::Resend.JsonConverters.TemplateListItemStatusNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Resend.ResourceInUseErrorName))
+                {
+                    return new global::Resend.JsonConverters.ResourceInUseErrorNameJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Resend.ResourceInUseErrorName?))
+                {
+                    return new global::Resend.JsonConverters.ResourceInUseErrorNameNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Resend.ResourceInUseErrorUsedByItemStatus))
+                {
+                    return new global::Resend.JsonConverters.ResourceInUseErrorUsedByItemStatusJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Resend.ResourceInUseErrorUsedByItemStatus?))
+                {
+                    return new global::Resend.JsonConverters.ResourceInUseErrorUsedByItemStatusNullableJsonConverter();
                 }
 
                 if (typeToConvert == typeof(global::Resend.CreateTopicOptionsDefaultSubscription))
