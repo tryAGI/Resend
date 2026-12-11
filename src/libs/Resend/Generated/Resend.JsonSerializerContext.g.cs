@@ -30,13 +30,16 @@ namespace Resend
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(double))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.SendEmailResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.UpdateEmailOptions))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.UpdateEmailResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.ShareEmailOptions))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.ShareEmailResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.Email))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.EmailLastEvent), TypeInfoPropertyName = "EmailLastEvent2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.ListEmailsItem))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.ListEmailsItemLastEvent), TypeInfoPropertyName = "ListEmailsItemLastEvent2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.ListEmailsResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(bool))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Resend.Email>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Resend.ListEmailsItem>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.GetEmailsMetricsResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Resend.GetEmailsMetricsResponseDimension>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.GetEmailsMetricsResponseDimension), TypeInfoPropertyName = "GetEmailsMetricsResponseDimension2")]
@@ -186,6 +189,12 @@ namespace Resend
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.ListAttachmentsResponseDataItem))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.ListAttachmentsResponseDataItemContentDisposition), TypeInfoPropertyName = "ListAttachmentsResponseDataItemContentDisposition2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.GetReceivedEmailResponse))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.GetReceivedEmailResponseAuthentication))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.GetReceivedEmailResponseAuthenticationSpf), TypeInfoPropertyName = "GetReceivedEmailResponseAuthenticationSpf2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.GetReceivedEmailResponseAuthenticationDkim), TypeInfoPropertyName = "GetReceivedEmailResponseAuthenticationDkim2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.GetReceivedEmailResponseAuthenticationDmarc), TypeInfoPropertyName = "GetReceivedEmailResponseAuthenticationDmarc2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.GetReceivedEmailResponseRaw))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.GetReceivedEmailResponseHtmlFormat), TypeInfoPropertyName = "GetReceivedEmailResponseHtmlFormat2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Resend.GetReceivedEmailResponseAttachment>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.GetReceivedEmailResponseAttachment))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.GetReceivedEmailResponseAttachmentContentDisposition), TypeInfoPropertyName = "GetReceivedEmailResponseAttachmentContentDisposition2")]
@@ -198,9 +207,11 @@ namespace Resend
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.CreateWebhookRequest))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.CreateWebhookResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.GetWebhookResponse))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.GetWebhookResponseStatus), TypeInfoPropertyName = "GetWebhookResponseStatus2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.ListWebhooksResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Resend.ListWebhooksResponseDataItem>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.ListWebhooksResponseDataItem))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.ListWebhooksResponseDataItemStatus), TypeInfoPropertyName = "ListWebhooksResponseDataItemStatus2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.UpdateWebhookRequest))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.UpdateWebhookRequestStatus), TypeInfoPropertyName = "UpdateWebhookRequestStatus2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.UpdateWebhookResponse))]
@@ -218,10 +229,10 @@ namespace Resend
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.ReplayWebhookEventResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.TemplateVariable))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.TemplateVariableType), TypeInfoPropertyName = "TemplateVariableType2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.OneOf<string, double?, bool?, object, global::System.Collections.Generic.IList<object>>), TypeInfoPropertyName = "OneOfStringDoubleBooleanObjectIListObject2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<object>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.TemplateVariableInput))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.TemplateVariableInputType), TypeInfoPropertyName = "TemplateVariableInputType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.OneOf<string, double?, bool?, object, global::System.Collections.Generic.IList<object>>), TypeInfoPropertyName = "OneOfStringDoubleBooleanObjectIListObject2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<object>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.Template))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Resend.TemplateVariable>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.TemplateStatus), TypeInfoPropertyName = "TemplateStatus2")]
@@ -269,6 +280,7 @@ namespace Resend
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.RemoveTopicResponseSuccess))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.CreateContactPropertyOptions))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.CreateContactPropertyOptionsType), TypeInfoPropertyName = "CreateContactPropertyOptionsType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.OneOf<string, double?, bool?>), TypeInfoPropertyName = "OneOfStringDoubleBoolean2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.CreateContactPropertyResponseSuccess))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.GetContactPropertyResponseSuccess))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.ListContactPropertiesResponseSuccess))]
@@ -286,22 +298,33 @@ namespace Resend
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Resend.GetContactTopicsResponseSuccessDataItem>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.GetContactTopicsResponseSuccessDataItem))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.GetContactTopicsResponseSuccessDataItemSubscription), TypeInfoPropertyName = "GetContactTopicsResponseSuccessDataItemSubscription2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.UpdateContactTopicsOptions))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Resend.UpdateContactTopicsOptionsTopic>))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.UpdateContactTopicsOptionsTopic))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.UpdateContactTopicsOptionsTopicSubscription), TypeInfoPropertyName = "UpdateContactTopicsOptionsTopicSubscription2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Resend.UpdateContactTopicsOption>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.UpdateContactTopicsOption))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.UpdateContactTopicsOptionSubscription), TypeInfoPropertyName = "UpdateContactTopicsOptionSubscription2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.UpdateContactTopicsResponseSuccess))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Resend.UpdateContactTopicsResponseSuccessTopic>))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.UpdateContactTopicsResponseSuccessTopic))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.UpdateContactTopicsResponseSuccessTopicSubscription), TypeInfoPropertyName = "UpdateContactTopicsResponseSuccessTopicSubscription2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.LogSummary))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.LogSummaryMethod), TypeInfoPropertyName = "LogSummaryMethod2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.Log))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.LogMethod), TypeInfoPropertyName = "LogMethod2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.ListLogsResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Resend.LogSummary>))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.AutomationStep))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.AutomationStepType), TypeInfoPropertyName = "AutomationStepType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.AutomationStep), TypeInfoPropertyName = "AutomationStep2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.AutomationSendEmailStep))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.AutomationContactUpdateStep))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.AutomationGenericStep))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.AutomationSendEmailStepType), TypeInfoPropertyName = "AutomationSendEmailStepType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.AutomationSendEmailStepConfig))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.AutomationContactUpdateStepType), TypeInfoPropertyName = "AutomationContactUpdateStepType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.AutomationContactUpdateStepConfig))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.AutomationGenericStepType), TypeInfoPropertyName = "AutomationGenericStepType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.VariableRef))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.TemplateVariableValue), TypeInfoPropertyName = "TemplateVariableValue2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Resend.OneOf<string, global::System.Collections.Generic.Dictionary<string, string>>>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.OneOf<string, global::System.Collections.Generic.Dictionary<string, string>>), TypeInfoPropertyName = "OneOfStringDictionaryStringString2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.AutomationSendEmailStepConfigTemplate))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.Dictionary<string, global::Resend.TemplateVariableValue>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.OneOf<string, global::Resend.VariableRef>), TypeInfoPropertyName = "OneOfStringVariableRef2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.OneOf<bool?, global::Resend.VariableRef>), TypeInfoPropertyName = "OneOfBooleanVariableRef2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.AutomationStepResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.AutomationStepResponseType), TypeInfoPropertyName = "AutomationStepResponseType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.AutomationConnection))]
@@ -500,6 +523,16 @@ namespace Resend
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.InboxEventEmailAttachment))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.InboxEventEmail))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.InboxEventEmailDirection), TypeInfoPropertyName = "InboxEventEmailDirection2")]
+    internal sealed partial class SourceGenerationContextChunk0 : global::System.Text.Json.Serialization.JsonSerializerContext
+    {
+    }
+
+    /// <summary>
+    ///
+    /// </summary>
+    [global::System.Text.Json.Serialization.JsonSourceGenerationOptions(
+        DefaultIgnoreCondition = global::System.Text.Json.Serialization.JsonIgnoreCondition.WhenWritingNull
+    )]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Resend.InboxEventEmailAttachment>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.InboxEventDraft))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.InboxEventDraftType), TypeInfoPropertyName = "InboxEventDraftType2")]
@@ -523,22 +556,13 @@ namespace Resend
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.InboxThreadFolderUpdatedEvent))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.InboxThreadAssignedEvent))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.InboxThreadUnassignedEvent))]
-    internal sealed partial class SourceGenerationContextChunk0 : global::System.Text.Json.Serialization.JsonSerializerContext
-    {
-    }
-
-    /// <summary>
-    ///
-    /// </summary>
-    [global::System.Text.Json.Serialization.JsonSourceGenerationOptions(
-        DefaultIgnoreCondition = global::System.Text.Json.Serialization.JsonIgnoreCondition.WhenWritingNull
-    )]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.InboxThreadLabelsUpdatedEvent))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.InboxDraftCreatedEvent))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.InboxDraftUpdatedEvent))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.InboxDraftSentEvent))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.InboxDraftDeletedEvent))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Resend.SendEmailRequest>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.EmailsGetReceivingHtmlFormat), TypeInfoPropertyName = "EmailsGetReceivingHtmlFormat2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.EmailsMetricsGranularity), TypeInfoPropertyName = "EmailsMetricsGranularity2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Resend.EmailsMetricsMetric>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.EmailsMetricsMetric), TypeInfoPropertyName = "EmailsMetricsMetric2")]
@@ -558,6 +582,7 @@ namespace Resend
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.OneOf<string, double?>?), TypeInfoPropertyName = "NullableOneOfStringDouble2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(double?))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.EmailLastEvent?), TypeInfoPropertyName = "NullableEmailLastEvent2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.ListEmailsItemLastEvent?), TypeInfoPropertyName = "NullableListEmailsItemLastEvent2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(bool?))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.GetEmailsMetricsResponseDimension?), TypeInfoPropertyName = "NullableGetEmailsMetricsResponseDimension2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.GetEmailsMetricsResponseGranularity?), TypeInfoPropertyName = "NullableGetEmailsMetricsResponseGranularity2")]
@@ -590,14 +615,20 @@ namespace Resend
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.RetrievedAttachmentContentDisposition?), TypeInfoPropertyName = "NullableRetrievedAttachmentContentDisposition2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(long?))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.ListAttachmentsResponseDataItemContentDisposition?), TypeInfoPropertyName = "NullableListAttachmentsResponseDataItemContentDisposition2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.GetReceivedEmailResponseAuthenticationSpf?), TypeInfoPropertyName = "NullableGetReceivedEmailResponseAuthenticationSpf2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.GetReceivedEmailResponseAuthenticationDkim?), TypeInfoPropertyName = "NullableGetReceivedEmailResponseAuthenticationDkim2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.GetReceivedEmailResponseAuthenticationDmarc?), TypeInfoPropertyName = "NullableGetReceivedEmailResponseAuthenticationDmarc2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.GetReceivedEmailResponseHtmlFormat?), TypeInfoPropertyName = "NullableGetReceivedEmailResponseHtmlFormat2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.GetReceivedEmailResponseAttachmentContentDisposition?), TypeInfoPropertyName = "NullableGetReceivedEmailResponseAttachmentContentDisposition2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.ListReceivedEmailsResponseDataItemAttachmentContentDisposition?), TypeInfoPropertyName = "NullableListReceivedEmailsResponseDataItemAttachmentContentDisposition2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.GetWebhookResponseStatus?), TypeInfoPropertyName = "NullableGetWebhookResponseStatus2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.ListWebhooksResponseDataItemStatus?), TypeInfoPropertyName = "NullableListWebhooksResponseDataItemStatus2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.UpdateWebhookRequestStatus?), TypeInfoPropertyName = "NullableUpdateWebhookRequestStatus2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.ListWebhookEventsResponseDataItemStatus?), TypeInfoPropertyName = "NullableListWebhookEventsResponseDataItemStatus2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.GetWebhookEventResponseStatus?), TypeInfoPropertyName = "NullableGetWebhookEventResponseStatus2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.TemplateVariableType?), TypeInfoPropertyName = "NullableTemplateVariableType2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.OneOf<string, double?, bool?, object, global::System.Collections.Generic.IList<object>>?), TypeInfoPropertyName = "NullableOneOfStringDoubleBooleanObjectIListObject2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.TemplateVariableInputType?), TypeInfoPropertyName = "NullableTemplateVariableInputType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.OneOf<string, double?, bool?, object, global::System.Collections.Generic.IList<object>>?), TypeInfoPropertyName = "NullableOneOfStringDoubleBooleanObjectIListObject2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.TemplateStatus?), TypeInfoPropertyName = "NullableTemplateStatus2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.TemplateListItemStatus?), TypeInfoPropertyName = "NullableTemplateListItemStatus2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.ResourceInUseErrorName?), TypeInfoPropertyName = "NullableResourceInUseErrorName2")]
@@ -610,12 +641,19 @@ namespace Resend
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.ListTopicsResponseSuccessDataItemVisibility?), TypeInfoPropertyName = "NullableListTopicsResponseSuccessDataItemVisibility2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.UpdateTopicOptionsVisibility?), TypeInfoPropertyName = "NullableUpdateTopicOptionsVisibility2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.CreateContactPropertyOptionsType?), TypeInfoPropertyName = "NullableCreateContactPropertyOptionsType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.OneOf<string, double?, bool?>?), TypeInfoPropertyName = "NullableOneOfStringDoubleBoolean2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.GetContactTopicsResponseSuccessDataItemSubscription?), TypeInfoPropertyName = "NullableGetContactTopicsResponseSuccessDataItemSubscription2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.UpdateContactTopicsOptionsTopicSubscription?), TypeInfoPropertyName = "NullableUpdateContactTopicsOptionsTopicSubscription2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.UpdateContactTopicsResponseSuccessTopicSubscription?), TypeInfoPropertyName = "NullableUpdateContactTopicsResponseSuccessTopicSubscription2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.UpdateContactTopicsOptionSubscription?), TypeInfoPropertyName = "NullableUpdateContactTopicsOptionSubscription2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.LogSummaryMethod?), TypeInfoPropertyName = "NullableLogSummaryMethod2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.LogMethod?), TypeInfoPropertyName = "NullableLogMethod2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.AutomationStepType?), TypeInfoPropertyName = "NullableAutomationStepType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.AutomationStep?), TypeInfoPropertyName = "NullableAutomationStep2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.AutomationSendEmailStepType?), TypeInfoPropertyName = "NullableAutomationSendEmailStepType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.AutomationContactUpdateStepType?), TypeInfoPropertyName = "NullableAutomationContactUpdateStepType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.AutomationGenericStepType?), TypeInfoPropertyName = "NullableAutomationGenericStepType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.TemplateVariableValue?), TypeInfoPropertyName = "NullableTemplateVariableValue2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.OneOf<string, global::System.Collections.Generic.Dictionary<string, string>>?), TypeInfoPropertyName = "NullableOneOfStringDictionaryStringString2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.OneOf<string, global::Resend.VariableRef>?), TypeInfoPropertyName = "NullableOneOfStringVariableRef2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.OneOf<bool?, global::Resend.VariableRef>?), TypeInfoPropertyName = "NullableOneOfBooleanVariableRef2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.AutomationStepResponseType?), TypeInfoPropertyName = "NullableAutomationStepResponseType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.AutomationConnectionType?), TypeInfoPropertyName = "NullableAutomationConnectionType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.CreateAutomationRequestStatus?), TypeInfoPropertyName = "NullableCreateAutomationRequestStatus2")]
@@ -659,6 +697,7 @@ namespace Resend
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.InboxEventDraftType?), TypeInfoPropertyName = "NullableInboxEventDraftType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.InboxThreadFolderUpdatedEventDataFrom?), TypeInfoPropertyName = "NullableInboxThreadFolderUpdatedEventDataFrom2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.InboxThreadFolderUpdatedEventDataTo?), TypeInfoPropertyName = "NullableInboxThreadFolderUpdatedEventDataTo2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.EmailsGetReceivingHtmlFormat?), TypeInfoPropertyName = "NullableEmailsGetReceivingHtmlFormat2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.EmailsMetricsGranularity?), TypeInfoPropertyName = "NullableEmailsMetricsGranularity2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.EmailsMetricsMetric?), TypeInfoPropertyName = "NullableEmailsMetricsMetric2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.EmailsMetricsDimension?), TypeInfoPropertyName = "NullableEmailsMetricsDimension2")]
@@ -673,7 +712,7 @@ namespace Resend
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<string>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Resend.Attachment>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Resend.Tag>))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Resend.Email>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Resend.ListEmailsItem>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Resend.GetEmailsMetricsResponseDimension>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Resend.EmailMetricsDataRow>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Resend.CreateBatchEmailsResponseDataItem>))]
@@ -710,9 +749,9 @@ namespace Resend
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Resend.ListContactPropertiesResponseSuccessDataItem>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Resend.ListContactSegmentsResponseSuccessDataItem>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Resend.GetContactTopicsResponseSuccessDataItem>))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Resend.UpdateContactTopicsOptionsTopic>))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Resend.UpdateContactTopicsResponseSuccessTopic>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Resend.UpdateContactTopicsOption>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Resend.LogSummary>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Resend.OneOf<string, global::System.Collections.Generic.Dictionary<string, string>>>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Resend.AutomationStep>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Resend.AutomationConnection>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Resend.AutomationStepResponse>))]
@@ -784,6 +823,8 @@ namespace Resend
                 internal static void AddConverters(global::System.Text.Json.JsonSerializerOptions options)
         {
             options.Converters.Add(new global::Resend.JsonConverters.GetContactImportResponseSuccessJsonConverter());
+            options.Converters.Add(new global::Resend.JsonConverters.AutomationStepJsonConverter());
+            options.Converters.Add(new global::Resend.JsonConverters.TemplateVariableValueJsonConverter());
             options.Converters.Add(new global::Resend.JsonConverters.EmailBouncedEventDataJsonConverter());
             options.Converters.Add(new global::Resend.JsonConverters.EmailClickedEventDataJsonConverter());
             options.Converters.Add(new global::Resend.JsonConverters.EmailFailedEventDataJsonConverter());
@@ -796,11 +837,15 @@ namespace Resend
             options.Converters.Add(new global::Resend.JsonConverters.AllOfJsonConverter<global::Resend.EmailTemplateInput, object>());
             options.Converters.Add(new global::Resend.JsonConverters.OneOfJsonConverter<string, double?>());
             options.Converters.Add(new global::Resend.JsonConverters.OneOfJsonConverter<string, double?, bool?, object, global::System.Collections.Generic.IList<object>>());
-            options.Converters.Add(new global::Resend.JsonConverters.OneOfJsonConverter<string, double?, bool?, object, global::System.Collections.Generic.IList<object>>());
-            options.Converters.Add(new global::Resend.JsonConverters.OneOfJsonConverter<string, double?>());
-            options.Converters.Add(new global::Resend.JsonConverters.OneOfJsonConverter<string, double?>());
-            options.Converters.Add(new global::Resend.JsonConverters.OneOfJsonConverter<string, double?>());
-            options.Converters.Add(new global::Resend.JsonConverters.OneOfJsonConverter<string, double?>());
+            options.Converters.Add(new global::Resend.JsonConverters.OneOfJsonConverter<string, double?, bool?>());
+            options.Converters.Add(new global::Resend.JsonConverters.OneOfJsonConverter<string, double?, bool?>());
+            options.Converters.Add(new global::Resend.JsonConverters.OneOfJsonConverter<string, double?, bool?>());
+            options.Converters.Add(new global::Resend.JsonConverters.OneOfJsonConverter<string, double?, bool?>());
+            options.Converters.Add(new global::Resend.JsonConverters.OneOfJsonConverter<string, global::System.Collections.Generic.Dictionary<string, string>>());
+            options.Converters.Add(new global::Resend.JsonConverters.OneOfJsonConverter<string, global::Resend.VariableRef>());
+            options.Converters.Add(new global::Resend.JsonConverters.OneOfJsonConverter<string, global::Resend.VariableRef>());
+            options.Converters.Add(new global::Resend.JsonConverters.OneOfJsonConverter<bool?, global::Resend.VariableRef>());
+            options.Converters.Add(new global::Resend.JsonConverters.OneOfJsonConverter<string, global::Resend.VariableRef>());
             options.Converters.Add(new global::Resend.JsonConverters.OneOfJsonConverter<string, global::System.Collections.Generic.IList<string>>());
             options.Converters.Add(new global::Resend.JsonConverters.OneOfJsonConverter<string, global::System.Collections.Generic.IList<string>>());
             options.Converters.Add(new global::Resend.JsonConverters.OneOfJsonConverter<string, global::System.Collections.Generic.IList<string>>());
@@ -837,6 +882,10 @@ namespace Resend
                     typeToConvert == typeof(global::Resend.EmailLastEvent)
 
                     || typeToConvert == typeof(global::Resend.EmailLastEvent?)
+
+                    || typeToConvert == typeof(global::Resend.ListEmailsItemLastEvent)
+
+                    || typeToConvert == typeof(global::Resend.ListEmailsItemLastEvent?)
 
                     || typeToConvert == typeof(global::Resend.GetEmailsMetricsResponseDimension)
 
@@ -942,6 +991,22 @@ namespace Resend
 
                     || typeToConvert == typeof(global::Resend.ListAttachmentsResponseDataItemContentDisposition?)
 
+                    || typeToConvert == typeof(global::Resend.GetReceivedEmailResponseAuthenticationSpf)
+
+                    || typeToConvert == typeof(global::Resend.GetReceivedEmailResponseAuthenticationSpf?)
+
+                    || typeToConvert == typeof(global::Resend.GetReceivedEmailResponseAuthenticationDkim)
+
+                    || typeToConvert == typeof(global::Resend.GetReceivedEmailResponseAuthenticationDkim?)
+
+                    || typeToConvert == typeof(global::Resend.GetReceivedEmailResponseAuthenticationDmarc)
+
+                    || typeToConvert == typeof(global::Resend.GetReceivedEmailResponseAuthenticationDmarc?)
+
+                    || typeToConvert == typeof(global::Resend.GetReceivedEmailResponseHtmlFormat)
+
+                    || typeToConvert == typeof(global::Resend.GetReceivedEmailResponseHtmlFormat?)
+
                     || typeToConvert == typeof(global::Resend.GetReceivedEmailResponseAttachmentContentDisposition)
 
                     || typeToConvert == typeof(global::Resend.GetReceivedEmailResponseAttachmentContentDisposition?)
@@ -949,6 +1014,14 @@ namespace Resend
                     || typeToConvert == typeof(global::Resend.ListReceivedEmailsResponseDataItemAttachmentContentDisposition)
 
                     || typeToConvert == typeof(global::Resend.ListReceivedEmailsResponseDataItemAttachmentContentDisposition?)
+
+                    || typeToConvert == typeof(global::Resend.GetWebhookResponseStatus)
+
+                    || typeToConvert == typeof(global::Resend.GetWebhookResponseStatus?)
+
+                    || typeToConvert == typeof(global::Resend.ListWebhooksResponseDataItemStatus)
+
+                    || typeToConvert == typeof(global::Resend.ListWebhooksResponseDataItemStatus?)
 
                     || typeToConvert == typeof(global::Resend.UpdateWebhookRequestStatus)
 
@@ -1022,13 +1095,9 @@ namespace Resend
 
                     || typeToConvert == typeof(global::Resend.GetContactTopicsResponseSuccessDataItemSubscription?)
 
-                    || typeToConvert == typeof(global::Resend.UpdateContactTopicsOptionsTopicSubscription)
+                    || typeToConvert == typeof(global::Resend.UpdateContactTopicsOptionSubscription)
 
-                    || typeToConvert == typeof(global::Resend.UpdateContactTopicsOptionsTopicSubscription?)
-
-                    || typeToConvert == typeof(global::Resend.UpdateContactTopicsResponseSuccessTopicSubscription)
-
-                    || typeToConvert == typeof(global::Resend.UpdateContactTopicsResponseSuccessTopicSubscription?)
+                    || typeToConvert == typeof(global::Resend.UpdateContactTopicsOptionSubscription?)
 
                     || typeToConvert == typeof(global::Resend.LogSummaryMethod)
 
@@ -1038,9 +1107,17 @@ namespace Resend
 
                     || typeToConvert == typeof(global::Resend.LogMethod?)
 
-                    || typeToConvert == typeof(global::Resend.AutomationStepType)
+                    || typeToConvert == typeof(global::Resend.AutomationSendEmailStepType)
 
-                    || typeToConvert == typeof(global::Resend.AutomationStepType?)
+                    || typeToConvert == typeof(global::Resend.AutomationSendEmailStepType?)
+
+                    || typeToConvert == typeof(global::Resend.AutomationContactUpdateStepType)
+
+                    || typeToConvert == typeof(global::Resend.AutomationContactUpdateStepType?)
+
+                    || typeToConvert == typeof(global::Resend.AutomationGenericStepType)
+
+                    || typeToConvert == typeof(global::Resend.AutomationGenericStepType?)
 
                     || typeToConvert == typeof(global::Resend.AutomationStepResponseType)
 
@@ -1194,6 +1271,10 @@ namespace Resend
 
                     || typeToConvert == typeof(global::Resend.InboxThreadFolderUpdatedEventDataTo?)
 
+                    || typeToConvert == typeof(global::Resend.EmailsGetReceivingHtmlFormat)
+
+                    || typeToConvert == typeof(global::Resend.EmailsGetReceivingHtmlFormat?)
+
                     || typeToConvert == typeof(global::Resend.EmailsMetricsGranularity)
 
                     || typeToConvert == typeof(global::Resend.EmailsMetricsGranularity?)
@@ -1247,6 +1328,16 @@ namespace Resend
                 if (typeToConvert == typeof(global::Resend.EmailLastEvent?))
                 {
                     return new global::Resend.JsonConverters.EmailLastEventNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Resend.ListEmailsItemLastEvent))
+                {
+                    return new global::Resend.JsonConverters.ListEmailsItemLastEventJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Resend.ListEmailsItemLastEvent?))
+                {
+                    return new global::Resend.JsonConverters.ListEmailsItemLastEventNullableJsonConverter();
                 }
 
                 if (typeToConvert == typeof(global::Resend.GetEmailsMetricsResponseDimension))
@@ -1509,6 +1600,46 @@ namespace Resend
                     return new global::Resend.JsonConverters.ListAttachmentsResponseDataItemContentDispositionNullableJsonConverter();
                 }
 
+                if (typeToConvert == typeof(global::Resend.GetReceivedEmailResponseAuthenticationSpf))
+                {
+                    return new global::Resend.JsonConverters.GetReceivedEmailResponseAuthenticationSpfJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Resend.GetReceivedEmailResponseAuthenticationSpf?))
+                {
+                    return new global::Resend.JsonConverters.GetReceivedEmailResponseAuthenticationSpfNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Resend.GetReceivedEmailResponseAuthenticationDkim))
+                {
+                    return new global::Resend.JsonConverters.GetReceivedEmailResponseAuthenticationDkimJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Resend.GetReceivedEmailResponseAuthenticationDkim?))
+                {
+                    return new global::Resend.JsonConverters.GetReceivedEmailResponseAuthenticationDkimNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Resend.GetReceivedEmailResponseAuthenticationDmarc))
+                {
+                    return new global::Resend.JsonConverters.GetReceivedEmailResponseAuthenticationDmarcJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Resend.GetReceivedEmailResponseAuthenticationDmarc?))
+                {
+                    return new global::Resend.JsonConverters.GetReceivedEmailResponseAuthenticationDmarcNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Resend.GetReceivedEmailResponseHtmlFormat))
+                {
+                    return new global::Resend.JsonConverters.GetReceivedEmailResponseHtmlFormatJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Resend.GetReceivedEmailResponseHtmlFormat?))
+                {
+                    return new global::Resend.JsonConverters.GetReceivedEmailResponseHtmlFormatNullableJsonConverter();
+                }
+
                 if (typeToConvert == typeof(global::Resend.GetReceivedEmailResponseAttachmentContentDisposition))
                 {
                     return new global::Resend.JsonConverters.GetReceivedEmailResponseAttachmentContentDispositionJsonConverter();
@@ -1527,6 +1658,26 @@ namespace Resend
                 if (typeToConvert == typeof(global::Resend.ListReceivedEmailsResponseDataItemAttachmentContentDisposition?))
                 {
                     return new global::Resend.JsonConverters.ListReceivedEmailsResponseDataItemAttachmentContentDispositionNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Resend.GetWebhookResponseStatus))
+                {
+                    return new global::Resend.JsonConverters.GetWebhookResponseStatusJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Resend.GetWebhookResponseStatus?))
+                {
+                    return new global::Resend.JsonConverters.GetWebhookResponseStatusNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Resend.ListWebhooksResponseDataItemStatus))
+                {
+                    return new global::Resend.JsonConverters.ListWebhooksResponseDataItemStatusJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Resend.ListWebhooksResponseDataItemStatus?))
+                {
+                    return new global::Resend.JsonConverters.ListWebhooksResponseDataItemStatusNullableJsonConverter();
                 }
 
                 if (typeToConvert == typeof(global::Resend.UpdateWebhookRequestStatus))
@@ -1709,24 +1860,14 @@ namespace Resend
                     return new global::Resend.JsonConverters.GetContactTopicsResponseSuccessDataItemSubscriptionNullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Resend.UpdateContactTopicsOptionsTopicSubscription))
+                if (typeToConvert == typeof(global::Resend.UpdateContactTopicsOptionSubscription))
                 {
-                    return new global::Resend.JsonConverters.UpdateContactTopicsOptionsTopicSubscriptionJsonConverter();
+                    return new global::Resend.JsonConverters.UpdateContactTopicsOptionSubscriptionJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Resend.UpdateContactTopicsOptionsTopicSubscription?))
+                if (typeToConvert == typeof(global::Resend.UpdateContactTopicsOptionSubscription?))
                 {
-                    return new global::Resend.JsonConverters.UpdateContactTopicsOptionsTopicSubscriptionNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Resend.UpdateContactTopicsResponseSuccessTopicSubscription))
-                {
-                    return new global::Resend.JsonConverters.UpdateContactTopicsResponseSuccessTopicSubscriptionJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Resend.UpdateContactTopicsResponseSuccessTopicSubscription?))
-                {
-                    return new global::Resend.JsonConverters.UpdateContactTopicsResponseSuccessTopicSubscriptionNullableJsonConverter();
+                    return new global::Resend.JsonConverters.UpdateContactTopicsOptionSubscriptionNullableJsonConverter();
                 }
 
                 if (typeToConvert == typeof(global::Resend.LogSummaryMethod))
@@ -1749,14 +1890,34 @@ namespace Resend
                     return new global::Resend.JsonConverters.LogMethodNullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Resend.AutomationStepType))
+                if (typeToConvert == typeof(global::Resend.AutomationSendEmailStepType))
                 {
-                    return new global::Resend.JsonConverters.AutomationStepTypeJsonConverter();
+                    return new global::Resend.JsonConverters.AutomationSendEmailStepTypeJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Resend.AutomationStepType?))
+                if (typeToConvert == typeof(global::Resend.AutomationSendEmailStepType?))
                 {
-                    return new global::Resend.JsonConverters.AutomationStepTypeNullableJsonConverter();
+                    return new global::Resend.JsonConverters.AutomationSendEmailStepTypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Resend.AutomationContactUpdateStepType))
+                {
+                    return new global::Resend.JsonConverters.AutomationContactUpdateStepTypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Resend.AutomationContactUpdateStepType?))
+                {
+                    return new global::Resend.JsonConverters.AutomationContactUpdateStepTypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Resend.AutomationGenericStepType))
+                {
+                    return new global::Resend.JsonConverters.AutomationGenericStepTypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Resend.AutomationGenericStepType?))
+                {
+                    return new global::Resend.JsonConverters.AutomationGenericStepTypeNullableJsonConverter();
                 }
 
                 if (typeToConvert == typeof(global::Resend.AutomationStepResponseType))
@@ -2137,6 +2298,16 @@ namespace Resend
                 if (typeToConvert == typeof(global::Resend.InboxThreadFolderUpdatedEventDataTo?))
                 {
                     return new global::Resend.JsonConverters.InboxThreadFolderUpdatedEventDataToNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Resend.EmailsGetReceivingHtmlFormat))
+                {
+                    return new global::Resend.JsonConverters.EmailsGetReceivingHtmlFormatJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Resend.EmailsGetReceivingHtmlFormat?))
+                {
+                    return new global::Resend.JsonConverters.EmailsGetReceivingHtmlFormatNullableJsonConverter();
                 }
 
                 if (typeToConvert == typeof(global::Resend.EmailsMetricsGranularity))

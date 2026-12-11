@@ -21,8 +21,8 @@ namespace Resend
         /// Example: 520784e2-887d-4c25-b53c-4ad46ad38100
         /// </summary>
         /// <example>520784e2-887d-4c25-b53c-4ad46ad38100</example>
-        [global::System.Text.Json.Serialization.JsonPropertyName("id")]
-        public string? Id { get; set; }
+        [global::System.Text.Json.Serialization.JsonPropertyName("contact")]
+        public string? Contact { get; set; }
 
         /// <summary>
         /// Indicates whether the contact was successfully deleted.<br/>
@@ -45,7 +45,7 @@ namespace Resend
         /// Type of the response object.<br/>
         /// Example: contact
         /// </param>
-        /// <param name="id">
+        /// <param name="contact">
         /// Unique identifier for the removed contact.<br/>
         /// Example: 520784e2-887d-4c25-b53c-4ad46ad38100
         /// </param>
@@ -58,11 +58,11 @@ namespace Resend
 #endif
         public RemoveContactResponseSuccess(
             string? @object,
-            string? id,
+            string? contact,
             bool? deleted)
         {
             this.Object = @object;
-            this.Id = id;
+            this.Contact = contact;
             this.Deleted = deleted;
         }
 

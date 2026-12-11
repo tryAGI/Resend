@@ -32,7 +32,7 @@ namespace Resend
         /// Create a new contact property
         /// </summary>
         /// <param name="key">
-        /// The property key. Max length is 50 characters. Only alphanumeric characters and underscores are allowed.
+        /// The property key. Max length is 50 characters. Only alphanumeric characters and underscores are allowed. The keys `first_name`, `last_name`, `email`, `unsubscribed`, `created_at` and `updated_at` are reserved.
         /// </param>
         /// <param name="type">
         /// The property type.
@@ -46,7 +46,7 @@ namespace Resend
         global::System.Threading.Tasks.Task<global::Resend.CreateContactPropertyResponseSuccess> ContactPropertiesCreateAsync(
             string key,
             global::Resend.CreateContactPropertyOptionsType type,
-            global::Resend.OneOf<string, double?>? fallbackValue = default,
+            global::Resend.OneOf<string, double?, bool?>? fallbackValue = default,
             global::Resend.AutoSDKRequestOptions? requestOptions = default,
             global::System.Threading.CancellationToken cancellationToken = default);
     }

@@ -53,14 +53,10 @@ namespace Resend
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Resend.GetContactTopicsResponseSuccessDataItem>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.GetContactTopicsResponseSuccessDataItem))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.GetContactTopicsResponseSuccessDataItemSubscription), TypeInfoPropertyName = "GetContactTopicsResponseSuccessDataItemSubscription2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.UpdateContactTopicsOptions))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Resend.UpdateContactTopicsOptionsTopic>))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.UpdateContactTopicsOptionsTopic))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.UpdateContactTopicsOptionsTopicSubscription), TypeInfoPropertyName = "UpdateContactTopicsOptionsTopicSubscription2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Resend.UpdateContactTopicsOption>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.UpdateContactTopicsOption))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.UpdateContactTopicsOptionSubscription), TypeInfoPropertyName = "UpdateContactTopicsOptionSubscription2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.UpdateContactTopicsResponseSuccess))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Resend.UpdateContactTopicsResponseSuccessTopic>))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.UpdateContactTopicsResponseSuccessTopic))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.UpdateContactTopicsResponseSuccessTopicSubscription), TypeInfoPropertyName = "UpdateContactTopicsResponseSuccessTopicSubscription2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.ContactsListImportsStatus), TypeInfoPropertyName = "ContactsListImportsStatus2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(bool?))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Guid?))]
@@ -70,8 +66,7 @@ namespace Resend
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.ContactImportStatus?), TypeInfoPropertyName = "NullableContactImportStatus2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.GetContactImportResponseSuccess?), TypeInfoPropertyName = "NullableGetContactImportResponseSuccess2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.GetContactTopicsResponseSuccessDataItemSubscription?), TypeInfoPropertyName = "NullableGetContactTopicsResponseSuccessDataItemSubscription2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.UpdateContactTopicsOptionsTopicSubscription?), TypeInfoPropertyName = "NullableUpdateContactTopicsOptionsTopicSubscription2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.UpdateContactTopicsResponseSuccessTopicSubscription?), TypeInfoPropertyName = "NullableUpdateContactTopicsResponseSuccessTopicSubscription2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.UpdateContactTopicsOptionSubscription?), TypeInfoPropertyName = "NullableUpdateContactTopicsOptionSubscription2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.ContactsListImportsStatus?), TypeInfoPropertyName = "NullableContactsListImportsStatus2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Resend.CreateContactOptionsSegment>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Resend.CreateContactOptionsTopic>))]
@@ -79,8 +74,7 @@ namespace Resend
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Resend.ContactImport>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Resend.ListContactSegmentsResponseSuccessDataItem>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Resend.GetContactTopicsResponseSuccessDataItem>))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Resend.UpdateContactTopicsOptionsTopic>))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Resend.UpdateContactTopicsResponseSuccessTopic>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Resend.UpdateContactTopicsOption>))]
     internal sealed partial class ContactsSourceGenerationContextChunk0 : global::System.Text.Json.Serialization.JsonSerializerContext
     {
     }
@@ -135,11 +129,11 @@ namespace Resend
             options.Converters.Add(new global::Resend.JsonConverters.OneOfJsonConverter<string, global::System.Collections.Generic.IList<string>>());
             options.Converters.Add(new global::Resend.JsonConverters.OneOfJsonConverter<string, double?>());
             options.Converters.Add(new global::Resend.JsonConverters.OneOfJsonConverter<string, double?, bool?, object, global::System.Collections.Generic.IList<object>>());
-            options.Converters.Add(new global::Resend.JsonConverters.OneOfJsonConverter<string, double?, bool?, object, global::System.Collections.Generic.IList<object>>());
-            options.Converters.Add(new global::Resend.JsonConverters.OneOfJsonConverter<string, double?>());
-            options.Converters.Add(new global::Resend.JsonConverters.OneOfJsonConverter<string, double?>());
-            options.Converters.Add(new global::Resend.JsonConverters.OneOfJsonConverter<string, double?>());
-            options.Converters.Add(new global::Resend.JsonConverters.OneOfJsonConverter<string, double?>());
+            options.Converters.Add(new global::Resend.JsonConverters.OneOfJsonConverter<string, double?, bool?>());
+            options.Converters.Add(new global::Resend.JsonConverters.OneOfJsonConverter<string, double?, bool?>());
+            options.Converters.Add(new global::Resend.JsonConverters.OneOfJsonConverter<string, double?, bool?>());
+            options.Converters.Add(new global::Resend.JsonConverters.OneOfJsonConverter<string, double?, bool?>());
+            options.Converters.Add(new global::Resend.JsonConverters.OneOfJsonConverter<string, global::System.Collections.Generic.Dictionary<string, string>>());
             options.Converters.Add(new global::Resend.JsonConverters.OneOfJsonConverter<string, global::System.Collections.Generic.IList<string>>());
             options.Converters.Add(new global::Resend.JsonConverters.OneOfJsonConverter<string, global::System.Collections.Generic.IList<string>>());
             options.Converters.Add(new global::Resend.JsonConverters.OneOfJsonConverter<string, global::System.Collections.Generic.IList<string>>());
@@ -189,13 +183,9 @@ namespace Resend
 
                     || typeToConvert == typeof(global::Resend.GetContactTopicsResponseSuccessDataItemSubscription?)
 
-                    || typeToConvert == typeof(global::Resend.UpdateContactTopicsOptionsTopicSubscription)
+                    || typeToConvert == typeof(global::Resend.UpdateContactTopicsOptionSubscription)
 
-                    || typeToConvert == typeof(global::Resend.UpdateContactTopicsOptionsTopicSubscription?)
-
-                    || typeToConvert == typeof(global::Resend.UpdateContactTopicsResponseSuccessTopicSubscription)
-
-                    || typeToConvert == typeof(global::Resend.UpdateContactTopicsResponseSuccessTopicSubscription?)
+                    || typeToConvert == typeof(global::Resend.UpdateContactTopicsOptionSubscription?)
 
                     || typeToConvert == typeof(global::Resend.ContactsListImportsStatus)
 
@@ -246,24 +236,14 @@ namespace Resend
                     return new global::Resend.JsonConverters.GetContactTopicsResponseSuccessDataItemSubscriptionNullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Resend.UpdateContactTopicsOptionsTopicSubscription))
+                if (typeToConvert == typeof(global::Resend.UpdateContactTopicsOptionSubscription))
                 {
-                    return new global::Resend.JsonConverters.UpdateContactTopicsOptionsTopicSubscriptionJsonConverter();
+                    return new global::Resend.JsonConverters.UpdateContactTopicsOptionSubscriptionJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Resend.UpdateContactTopicsOptionsTopicSubscription?))
+                if (typeToConvert == typeof(global::Resend.UpdateContactTopicsOptionSubscription?))
                 {
-                    return new global::Resend.JsonConverters.UpdateContactTopicsOptionsTopicSubscriptionNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Resend.UpdateContactTopicsResponseSuccessTopicSubscription))
-                {
-                    return new global::Resend.JsonConverters.UpdateContactTopicsResponseSuccessTopicSubscriptionJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Resend.UpdateContactTopicsResponseSuccessTopicSubscription?))
-                {
-                    return new global::Resend.JsonConverters.UpdateContactTopicsResponseSuccessTopicSubscriptionNullableJsonConverter();
+                    return new global::Resend.JsonConverters.UpdateContactTopicsOptionSubscriptionNullableJsonConverter();
                 }
 
                 if (typeToConvert == typeof(global::Resend.ContactsListImportsStatus))

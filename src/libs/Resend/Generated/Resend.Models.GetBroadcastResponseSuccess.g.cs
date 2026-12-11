@@ -11,6 +11,14 @@ namespace Resend
     public sealed partial class GetBroadcastResponseSuccess
     {
         /// <summary>
+        /// The object type.<br/>
+        /// Example: broadcast
+        /// </summary>
+        /// <example>broadcast</example>
+        [global::System.Text.Json.Serialization.JsonPropertyName("object")]
+        public string? Object { get; set; }
+
+        /// <summary>
         /// Unique identifier for the broadcast.<br/>
         /// Example: e169aa45-1ecf-4183-9955-b1499d5701d3
         /// </summary>
@@ -134,6 +142,10 @@ namespace Resend
         /// <summary>
         /// Initializes a new instance of the <see cref="GetBroadcastResponseSuccess" /> class.
         /// </summary>
+        /// <param name="object">
+        /// The object type.<br/>
+        /// Example: broadcast
+        /// </param>
         /// <param name="id">
         /// Unique identifier for the broadcast.<br/>
         /// Example: e169aa45-1ecf-4183-9955-b1499d5701d3
@@ -192,6 +204,7 @@ namespace Resend
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
 #endif
         public GetBroadcastResponseSuccess(
+            string? @object,
             string? id,
             string? name,
             string? segmentId,
@@ -207,6 +220,7 @@ namespace Resend
             string? html,
             string? topicId)
         {
+            this.Object = @object;
             this.Id = id;
             this.Name = name;
             this.SegmentId = segmentId;

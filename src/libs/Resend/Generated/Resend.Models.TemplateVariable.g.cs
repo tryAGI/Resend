@@ -30,11 +30,10 @@ namespace Resend
         public required global::Resend.TemplateVariableType Type { get; set; }
 
         /// <summary>
-        /// The fallback value of the variable.
+        /// The fallback value of the variable. The API returns it as a string, whatever the variable type.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("fallback_value")]
-        [global::System.Text.Json.Serialization.JsonConverter(typeof(global::Resend.JsonConverters.OneOfJsonConverter<string, double?, bool?, object, global::System.Collections.Generic.IList<object>>))]
-        public global::Resend.OneOf<string, double?, bool?, object, global::System.Collections.Generic.IList<object>>? FallbackValue { get; set; }
+        public string? FallbackValue { get; set; }
 
         /// <summary>
         /// Timestamp indicating when the variable was created.<br/>
@@ -71,7 +70,7 @@ namespace Resend
         /// The ID of the template variable.
         /// </param>
         /// <param name="fallbackValue">
-        /// The fallback value of the variable.
+        /// The fallback value of the variable. The API returns it as a string, whatever the variable type.
         /// </param>
         /// <param name="createdAt">
         /// Timestamp indicating when the variable was created.<br/>
@@ -88,7 +87,7 @@ namespace Resend
             string key,
             global::Resend.TemplateVariableType type,
             string? id,
-            global::Resend.OneOf<string, double?, bool?, object, global::System.Collections.Generic.IList<object>>? fallbackValue,
+            string? fallbackValue,
             string? createdAt,
             string? updatedAt)
         {

@@ -30,8 +30,8 @@ namespace Resend
         /// The default value when the property is not set for a contact.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("fallback_value")]
-        [global::System.Text.Json.Serialization.JsonConverter(typeof(global::Resend.JsonConverters.OneOfJsonConverter<string, double?>))]
-        public global::Resend.OneOf<string, double?>? FallbackValue { get; set; }
+        [global::System.Text.Json.Serialization.JsonConverter(typeof(global::Resend.JsonConverters.OneOfJsonConverter<string, double?, bool?>))]
+        public global::Resend.OneOf<string, double?, bool?>? FallbackValue { get; set; }
 
         /// <summary>
         /// Timestamp indicating when the contact property was created.<br/>
@@ -73,7 +73,7 @@ namespace Resend
             string? id,
             string? key,
             string? type,
-            global::Resend.OneOf<string, double?>? fallbackValue,
+            global::Resend.OneOf<string, double?, bool?>? fallbackValue,
             string? createdAt)
         {
             this.Id = id;

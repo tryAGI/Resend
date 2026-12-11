@@ -27,11 +27,13 @@ namespace Resend
             };
         partial void PrepareEmailsGetReceivingArguments(
             global::System.Net.Http.HttpClient httpClient,
-            ref global::System.Guid emailId);
+            ref global::System.Guid emailId,
+            ref global::Resend.EmailsGetReceivingHtmlFormat? htmlFormat);
         partial void PrepareEmailsGetReceivingRequest(
             global::System.Net.Http.HttpClient httpClient,
             global::System.Net.Http.HttpRequestMessage httpRequestMessage,
-            global::System.Guid emailId);
+            global::System.Guid emailId,
+            global::Resend.EmailsGetReceivingHtmlFormat? htmlFormat);
         partial void ProcessEmailsGetReceivingResponse(
             global::System.Net.Http.HttpClient httpClient,
             global::System.Net.Http.HttpResponseMessage httpResponseMessage);
@@ -45,16 +47,21 @@ namespace Resend
         /// Retrieve a single received email
         /// </summary>
         /// <param name="emailId"></param>
+        /// <param name="htmlFormat">
+        /// Default Value: data_uri
+        /// </param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
         /// <param name="cancellationToken">The token to cancel the operation with</param>
         /// <exception cref="global::Resend.ApiException"></exception>
         public async global::System.Threading.Tasks.Task<global::Resend.GetReceivedEmailResponse> EmailsGetReceivingAsync(
             global::System.Guid emailId,
+            global::Resend.EmailsGetReceivingHtmlFormat? htmlFormat = default,
             global::Resend.AutoSDKRequestOptions? requestOptions = default,
             global::System.Threading.CancellationToken cancellationToken = default)
         {
             var __response = await EmailsGetReceivingAsResponseAsync(
                 emailId: emailId,
+                htmlFormat: htmlFormat,
                 requestOptions: requestOptions,
                 cancellationToken: cancellationToken
             ).ConfigureAwait(false);
@@ -65,11 +72,15 @@ namespace Resend
         /// Retrieve a single received email
         /// </summary>
         /// <param name="emailId"></param>
+        /// <param name="htmlFormat">
+        /// Default Value: data_uri
+        /// </param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
         /// <param name="cancellationToken">The token to cancel the operation with</param>
         /// <exception cref="global::Resend.ApiException"></exception>
         public async global::System.Threading.Tasks.Task<global::Resend.AutoSDKHttpResponse<global::Resend.GetReceivedEmailResponse>> EmailsGetReceivingAsResponseAsync(
             global::System.Guid emailId,
+            global::Resend.EmailsGetReceivingHtmlFormat? htmlFormat = default,
             global::Resend.AutoSDKRequestOptions? requestOptions = default,
             global::System.Threading.CancellationToken cancellationToken = default)
         {
@@ -77,7 +88,8 @@ namespace Resend
                 client: HttpClient);
             PrepareEmailsGetReceivingArguments(
                 httpClient: HttpClient,
-                emailId: ref emailId);
+                emailId: ref emailId,
+                htmlFormat: ref htmlFormat);
 
 
             var __authorizations = global::Resend.EndPointSecurityResolver.ResolveAuthorizations(
@@ -105,6 +117,9 @@ namespace Resend
                             var __pathBuilder = new global::Resend.PathBuilder(
                                 path: $"/emails/receiving/{emailId}",
                                 baseUri: HttpClient.BaseAddress);
+                            __pathBuilder
+                                .AddOptionalParameter("html_format", htmlFormat?.ToValueString())
+                                ;
                             var __path = __pathBuilder.ToString();
                 __path = global::Resend.AutoSDKRequestOptionsSupport.AppendQueryParameters(
                     path: __path,
@@ -145,7 +160,8 @@ namespace Resend
                 PrepareEmailsGetReceivingRequest(
                     httpClient: HttpClient,
                     httpRequestMessage: __httpRequest,
-                    emailId: emailId);
+                    emailId: emailId,
+                    htmlFormat: htmlFormat);
 
                 return __httpRequest;
             }

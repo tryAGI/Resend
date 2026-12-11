@@ -30,13 +30,16 @@ namespace Resend
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(double))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.SendEmailResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.UpdateEmailOptions))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.UpdateEmailResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.ShareEmailOptions))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.ShareEmailResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.Email))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.EmailLastEvent), TypeInfoPropertyName = "EmailLastEvent2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.ListEmailsItem))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.ListEmailsItemLastEvent), TypeInfoPropertyName = "ListEmailsItemLastEvent2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.ListEmailsResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(bool))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Resend.Email>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Resend.ListEmailsItem>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.GetEmailsMetricsResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Resend.GetEmailsMetricsResponseDimension>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.GetEmailsMetricsResponseDimension), TypeInfoPropertyName = "GetEmailsMetricsResponseDimension2")]
@@ -69,6 +72,7 @@ namespace Resend
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.OneOf<string, double?>?), TypeInfoPropertyName = "NullableOneOfStringDouble2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(double?))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.EmailLastEvent?), TypeInfoPropertyName = "NullableEmailLastEvent2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.ListEmailsItemLastEvent?), TypeInfoPropertyName = "NullableListEmailsItemLastEvent2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(bool?))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.GetEmailsMetricsResponseDimension?), TypeInfoPropertyName = "NullableGetEmailsMetricsResponseDimension2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.GetEmailsMetricsResponseGranularity?), TypeInfoPropertyName = "NullableGetEmailsMetricsResponseGranularity2")]
@@ -85,7 +89,7 @@ namespace Resend
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<string>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Resend.Attachment>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Resend.Tag>))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Resend.Email>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Resend.ListEmailsItem>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Resend.GetEmailsMetricsResponseDimension>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Resend.EmailMetricsDataRow>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Resend.CreateBatchEmailsResponseDataItem>))]
@@ -148,11 +152,11 @@ namespace Resend
             options.Converters.Add(new global::Resend.JsonConverters.AllOfJsonConverter<global::Resend.EmailTemplateInput, object>());
             options.Converters.Add(new global::Resend.JsonConverters.OneOfJsonConverter<string, double?>());
             options.Converters.Add(new global::Resend.JsonConverters.OneOfJsonConverter<string, double?, bool?, object, global::System.Collections.Generic.IList<object>>());
-            options.Converters.Add(new global::Resend.JsonConverters.OneOfJsonConverter<string, double?, bool?, object, global::System.Collections.Generic.IList<object>>());
-            options.Converters.Add(new global::Resend.JsonConverters.OneOfJsonConverter<string, double?>());
-            options.Converters.Add(new global::Resend.JsonConverters.OneOfJsonConverter<string, double?>());
-            options.Converters.Add(new global::Resend.JsonConverters.OneOfJsonConverter<string, double?>());
-            options.Converters.Add(new global::Resend.JsonConverters.OneOfJsonConverter<string, double?>());
+            options.Converters.Add(new global::Resend.JsonConverters.OneOfJsonConverter<string, double?, bool?>());
+            options.Converters.Add(new global::Resend.JsonConverters.OneOfJsonConverter<string, double?, bool?>());
+            options.Converters.Add(new global::Resend.JsonConverters.OneOfJsonConverter<string, double?, bool?>());
+            options.Converters.Add(new global::Resend.JsonConverters.OneOfJsonConverter<string, double?, bool?>());
+            options.Converters.Add(new global::Resend.JsonConverters.OneOfJsonConverter<string, global::System.Collections.Generic.Dictionary<string, string>>());
             options.Converters.Add(new global::Resend.JsonConverters.OneOfJsonConverter<string, global::System.Collections.Generic.IList<string>>());
             options.Converters.Add(new global::Resend.JsonConverters.OneOfJsonConverter<string, global::System.Collections.Generic.IList<string>>());
             options.Converters.Add(new global::Resend.JsonConverters.OneOfJsonConverter<string, global::System.Collections.Generic.IList<string>>());
@@ -189,6 +193,10 @@ namespace Resend
                     typeToConvert == typeof(global::Resend.EmailLastEvent)
 
                     || typeToConvert == typeof(global::Resend.EmailLastEvent?)
+
+                    || typeToConvert == typeof(global::Resend.ListEmailsItemLastEvent)
+
+                    || typeToConvert == typeof(global::Resend.ListEmailsItemLastEvent?)
 
                     || typeToConvert == typeof(global::Resend.GetEmailsMetricsResponseDimension)
 
@@ -231,6 +239,16 @@ namespace Resend
                 if (typeToConvert == typeof(global::Resend.EmailLastEvent?))
                 {
                     return new global::Resend.JsonConverters.EmailLastEventNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Resend.ListEmailsItemLastEvent))
+                {
+                    return new global::Resend.JsonConverters.ListEmailsItemLastEventJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Resend.ListEmailsItemLastEvent?))
+                {
+                    return new global::Resend.JsonConverters.ListEmailsItemLastEventNullableJsonConverter();
                 }
 
                 if (typeToConvert == typeof(global::Resend.GetEmailsMetricsResponseDimension))

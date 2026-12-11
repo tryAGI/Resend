@@ -9,6 +9,14 @@ namespace Resend
     public sealed partial class CreateApiKeyResponse
     {
         /// <summary>
+        /// The object type.<br/>
+        /// Example: api_key
+        /// </summary>
+        /// <example>api_key</example>
+        [global::System.Text.Json.Serialization.JsonPropertyName("object")]
+        public string? Object { get; set; }
+
+        /// <summary>
         /// The ID of the API key.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("id")]
@@ -29,6 +37,10 @@ namespace Resend
         /// <summary>
         /// Initializes a new instance of the <see cref="CreateApiKeyResponse" /> class.
         /// </summary>
+        /// <param name="object">
+        /// The object type.<br/>
+        /// Example: api_key
+        /// </param>
         /// <param name="id">
         /// The ID of the API key.
         /// </param>
@@ -39,9 +51,11 @@ namespace Resend
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
 #endif
         public CreateApiKeyResponse(
+            string? @object,
             string? id,
             string? token)
         {
+            this.Object = @object;
             this.Id = id;
             this.Token = token;
         }

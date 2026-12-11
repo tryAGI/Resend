@@ -24,9 +24,11 @@ namespace Resend
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.CreateWebhookRequest))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.CreateWebhookResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.GetWebhookResponse))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.GetWebhookResponseStatus), TypeInfoPropertyName = "GetWebhookResponseStatus2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.ListWebhooksResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Resend.ListWebhooksResponseDataItem>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.ListWebhooksResponseDataItem))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.ListWebhooksResponseDataItemStatus), TypeInfoPropertyName = "ListWebhooksResponseDataItemStatus2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.UpdateWebhookRequest))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.UpdateWebhookRequestStatus), TypeInfoPropertyName = "UpdateWebhookRequestStatus2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.UpdateWebhookResponse))]
@@ -46,6 +48,8 @@ namespace Resend
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Guid?))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(int?))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.DateTime?))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.GetWebhookResponseStatus?), TypeInfoPropertyName = "NullableGetWebhookResponseStatus2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.ListWebhooksResponseDataItemStatus?), TypeInfoPropertyName = "NullableListWebhooksResponseDataItemStatus2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.UpdateWebhookRequestStatus?), TypeInfoPropertyName = "NullableUpdateWebhookRequestStatus2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.ListWebhookEventsResponseDataItemStatus?), TypeInfoPropertyName = "NullableListWebhookEventsResponseDataItemStatus2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.GetWebhookEventResponseStatus?), TypeInfoPropertyName = "NullableGetWebhookEventResponseStatus2")]
@@ -106,11 +110,11 @@ namespace Resend
             options.Converters.Add(new global::Resend.JsonConverters.OneOfJsonConverter<string, global::System.Collections.Generic.IList<string>>());
             options.Converters.Add(new global::Resend.JsonConverters.OneOfJsonConverter<string, double?>());
             options.Converters.Add(new global::Resend.JsonConverters.OneOfJsonConverter<string, double?, bool?, object, global::System.Collections.Generic.IList<object>>());
-            options.Converters.Add(new global::Resend.JsonConverters.OneOfJsonConverter<string, double?, bool?, object, global::System.Collections.Generic.IList<object>>());
-            options.Converters.Add(new global::Resend.JsonConverters.OneOfJsonConverter<string, double?>());
-            options.Converters.Add(new global::Resend.JsonConverters.OneOfJsonConverter<string, double?>());
-            options.Converters.Add(new global::Resend.JsonConverters.OneOfJsonConverter<string, double?>());
-            options.Converters.Add(new global::Resend.JsonConverters.OneOfJsonConverter<string, double?>());
+            options.Converters.Add(new global::Resend.JsonConverters.OneOfJsonConverter<string, double?, bool?>());
+            options.Converters.Add(new global::Resend.JsonConverters.OneOfJsonConverter<string, double?, bool?>());
+            options.Converters.Add(new global::Resend.JsonConverters.OneOfJsonConverter<string, double?, bool?>());
+            options.Converters.Add(new global::Resend.JsonConverters.OneOfJsonConverter<string, double?, bool?>());
+            options.Converters.Add(new global::Resend.JsonConverters.OneOfJsonConverter<string, global::System.Collections.Generic.Dictionary<string, string>>());
             options.Converters.Add(new global::Resend.JsonConverters.OneOfJsonConverter<string, global::System.Collections.Generic.IList<string>>());
             options.Converters.Add(new global::Resend.JsonConverters.OneOfJsonConverter<string, global::System.Collections.Generic.IList<string>>());
             options.Converters.Add(new global::Resend.JsonConverters.OneOfJsonConverter<string, global::System.Collections.Generic.IList<string>>());
@@ -144,7 +148,15 @@ namespace Resend
             public override bool CanConvert(global::System.Type typeToConvert)
             {
                 return
-                    typeToConvert == typeof(global::Resend.UpdateWebhookRequestStatus)
+                    typeToConvert == typeof(global::Resend.GetWebhookResponseStatus)
+
+                    || typeToConvert == typeof(global::Resend.GetWebhookResponseStatus?)
+
+                    || typeToConvert == typeof(global::Resend.ListWebhooksResponseDataItemStatus)
+
+                    || typeToConvert == typeof(global::Resend.ListWebhooksResponseDataItemStatus?)
+
+                    || typeToConvert == typeof(global::Resend.UpdateWebhookRequestStatus)
 
                     || typeToConvert == typeof(global::Resend.UpdateWebhookRequestStatus?)
 
@@ -161,6 +173,26 @@ namespace Resend
                 global::System.Type typeToConvert,
                 global::System.Text.Json.JsonSerializerOptions options)
             {
+                if (typeToConvert == typeof(global::Resend.GetWebhookResponseStatus))
+                {
+                    return new global::Resend.JsonConverters.GetWebhookResponseStatusJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Resend.GetWebhookResponseStatus?))
+                {
+                    return new global::Resend.JsonConverters.GetWebhookResponseStatusNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Resend.ListWebhooksResponseDataItemStatus))
+                {
+                    return new global::Resend.JsonConverters.ListWebhooksResponseDataItemStatusJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Resend.ListWebhooksResponseDataItemStatus?))
+                {
+                    return new global::Resend.JsonConverters.ListWebhooksResponseDataItemStatusNullableJsonConverter();
+                }
+
                 if (typeToConvert == typeof(global::Resend.UpdateWebhookRequestStatus))
                 {
                     return new global::Resend.JsonConverters.UpdateWebhookRequestStatusJsonConverter();

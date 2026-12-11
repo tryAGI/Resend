@@ -76,14 +76,6 @@ namespace Resend
         public string? SentAt { get; set; }
 
         /// <summary>
-        /// The topic ID that the broadcast is scoped to.<br/>
-        /// Example: b6d24b8e-af0b-4c3c-be0c-359bbd97381e
-        /// </summary>
-        /// <example>b6d24b8e-af0b-4c3c-be0c-359bbd97381e</example>
-        [global::System.Text.Json.Serialization.JsonPropertyName("topic_id")]
-        public string? TopicId { get; set; }
-
-        /// <summary>
         /// Additional properties that are not explicitly defined in the schema
         /// </summary>
         [global::System.Text.Json.Serialization.JsonExtensionData]
@@ -120,10 +112,6 @@ namespace Resend
         /// Timestamp indicating when the broadcast was sent.<br/>
         /// Example: 2023-10-06 22:59:55.977+00
         /// </param>
-        /// <param name="topicId">
-        /// The topic ID that the broadcast is scoped to.<br/>
-        /// Example: b6d24b8e-af0b-4c3c-be0c-359bbd97381e
-        /// </param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
 #endif
@@ -134,8 +122,7 @@ namespace Resend
             string? status,
             string? createdAt,
             string? scheduledAt,
-            string? sentAt,
-            string? topicId)
+            string? sentAt)
         {
             this.Id = id;
             this.Name = name;
@@ -144,7 +131,6 @@ namespace Resend
             this.CreatedAt = createdAt;
             this.ScheduledAt = scheduledAt;
             this.SentAt = sentAt;
-            this.TopicId = topicId;
         }
 
         /// <summary>

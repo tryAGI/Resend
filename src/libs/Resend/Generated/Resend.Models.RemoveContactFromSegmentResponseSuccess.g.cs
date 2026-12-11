@@ -19,14 +19,14 @@ namespace Resend
         /// <summary>
         /// The ID of the contact.
         /// </summary>
-        [global::System.Text.Json.Serialization.JsonPropertyName("contact_id")]
-        public string? ContactId { get; set; }
+        [global::System.Text.Json.Serialization.JsonPropertyName("id")]
+        public string? Id { get; set; }
 
         /// <summary>
         /// The ID of the segment.
         /// </summary>
-        [global::System.Text.Json.Serialization.JsonPropertyName("segment_id")]
-        public string? SegmentId { get; set; }
+        [global::System.Text.Json.Serialization.JsonPropertyName("audienceId")]
+        public string? AudienceId { get; set; }
 
         /// <summary>
         /// Indicates whether the contact was successfully removed from the segment.<br/>
@@ -49,10 +49,10 @@ namespace Resend
         /// The object type.<br/>
         /// Example: contact_segment
         /// </param>
-        /// <param name="contactId">
+        /// <param name="id">
         /// The ID of the contact.
         /// </param>
-        /// <param name="segmentId">
+        /// <param name="audienceId">
         /// The ID of the segment.
         /// </param>
         /// <param name="deleted">
@@ -64,13 +64,13 @@ namespace Resend
 #endif
         public RemoveContactFromSegmentResponseSuccess(
             string? @object,
-            string? contactId,
-            string? segmentId,
+            string? id,
+            string? audienceId,
             bool? deleted)
         {
             this.Object = @object;
-            this.ContactId = contactId;
-            this.SegmentId = segmentId;
+            this.Id = id;
+            this.AudienceId = audienceId;
             this.Deleted = deleted;
         }
 

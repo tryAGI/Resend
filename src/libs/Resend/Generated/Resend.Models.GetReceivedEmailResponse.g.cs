@@ -89,12 +89,33 @@ namespace Resend
         public global::System.Collections.Generic.IList<string>? ReceivedFor { get; set; }
 
         /// <summary>
+        /// The SPF, DKIM and DMARC verdicts for the email, or null for emails received before verdicts were recorded.
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("authentication")]
+        public global::Resend.GetReceivedEmailResponseAuthentication? Authentication { get; set; }
+
+        /// <summary>
+        /// A signed link to download the raw message, or null when the raw message is not available.
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("raw")]
+        public global::Resend.GetReceivedEmailResponseRaw? Raw { get; set; }
+
+        /// <summary>
         /// The HTML content of the email.<br/>
         /// Example: &lt;p&gt;Email content&lt;/p&gt;
         /// </summary>
         /// <example>&lt;p&gt;Email content&lt;/p&gt;</example>
         [global::System.Text.Json.Serialization.JsonPropertyName("html")]
         public string? Html { get; set; }
+
+        /// <summary>
+        /// How inline images appear in `html`, as base64 `data:` URIs or as `cid:` references.<br/>
+        /// Example: data_uri
+        /// </summary>
+        /// <example>data_uri</example>
+        [global::System.Text.Json.Serialization.JsonPropertyName("html_format")]
+        [global::System.Text.Json.Serialization.JsonConverter(typeof(global::Resend.JsonConverters.GetReceivedEmailResponseHtmlFormatJsonConverter))]
+        public global::Resend.GetReceivedEmailResponseHtmlFormat? HtmlFormat { get; set; }
 
         /// <summary>
         /// The plain text content of the email.<br/>
@@ -175,9 +196,19 @@ namespace Resend
         /// The recipient addresses the email was forwarded for, taken from the `for` clause of the message's `Received` headers.<br/>
         /// Example: [forwarded@example.com]
         /// </param>
+        /// <param name="authentication">
+        /// The SPF, DKIM and DMARC verdicts for the email, or null for emails received before verdicts were recorded.
+        /// </param>
+        /// <param name="raw">
+        /// A signed link to download the raw message, or null when the raw message is not available.
+        /// </param>
         /// <param name="html">
         /// The HTML content of the email.<br/>
         /// Example: &lt;p&gt;Email content&lt;/p&gt;
+        /// </param>
+        /// <param name="htmlFormat">
+        /// How inline images appear in `html`, as base64 `data:` URIs or as `cid:` references.<br/>
+        /// Example: data_uri
         /// </param>
         /// <param name="text">
         /// The plain text content of the email.<br/>
@@ -208,7 +239,10 @@ namespace Resend
             global::System.Collections.Generic.IList<string>? cc,
             global::System.Collections.Generic.IList<string>? replyTo,
             global::System.Collections.Generic.IList<string>? receivedFor,
+            global::Resend.GetReceivedEmailResponseAuthentication? authentication,
+            global::Resend.GetReceivedEmailResponseRaw? raw,
             string? html,
+            global::Resend.GetReceivedEmailResponseHtmlFormat? htmlFormat,
             string? text,
             global::System.Collections.Generic.Dictionary<string, string>? headers,
             global::System.DateTime? createdAt,
@@ -224,7 +258,10 @@ namespace Resend
             this.Cc = cc;
             this.ReplyTo = replyTo;
             this.ReceivedFor = receivedFor;
+            this.Authentication = authentication;
+            this.Raw = raw;
             this.Html = html;
+            this.HtmlFormat = htmlFormat;
             this.Text = text;
             this.Headers = headers;
             this.CreatedAt = createdAt;
