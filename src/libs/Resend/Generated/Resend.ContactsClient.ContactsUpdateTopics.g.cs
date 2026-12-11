@@ -28,12 +28,12 @@ namespace Resend
         partial void PrepareContactsUpdateTopicsArguments(
             global::System.Net.Http.HttpClient httpClient,
             ref string contactId,
-            global::Resend.UpdateContactTopicsOptions request);
+            global::System.Collections.Generic.IList<global::Resend.UpdateContactTopicsOption> request);
         partial void PrepareContactsUpdateTopicsRequest(
             global::System.Net.Http.HttpClient httpClient,
             global::System.Net.Http.HttpRequestMessage httpRequestMessage,
             string contactId,
-            global::Resend.UpdateContactTopicsOptions request);
+            global::System.Collections.Generic.IList<global::Resend.UpdateContactTopicsOption> request);
         partial void ProcessContactsUpdateTopicsResponse(
             global::System.Net.Http.HttpClient httpClient,
             global::System.Net.Http.HttpResponseMessage httpResponseMessage);
@@ -54,7 +54,7 @@ namespace Resend
         public async global::System.Threading.Tasks.Task<global::Resend.UpdateContactTopicsResponseSuccess> ContactsUpdateTopicsAsync(
             string contactId,
 
-            global::Resend.UpdateContactTopicsOptions request,
+            global::System.Collections.Generic.IList<global::Resend.UpdateContactTopicsOption> request,
             global::Resend.AutoSDKRequestOptions? requestOptions = default,
             global::System.Threading.CancellationToken cancellationToken = default)
         {
@@ -79,7 +79,7 @@ namespace Resend
         public async global::System.Threading.Tasks.Task<global::Resend.AutoSDKHttpResponse<global::Resend.UpdateContactTopicsResponseSuccess>> ContactsUpdateTopicsAsResponseAsync(
             string contactId,
 
-            global::Resend.UpdateContactTopicsOptions request,
+            global::System.Collections.Generic.IList<global::Resend.UpdateContactTopicsOption> request,
             global::Resend.AutoSDKRequestOptions? requestOptions = default,
             global::System.Threading.CancellationToken cancellationToken = default)
         {
@@ -147,7 +147,7 @@ namespace Resend
                     __httpRequest.Headers.Add(__authorization.Name, __authorization.Value);
                 }
             }
-                            var __httpRequestContentBody = request.ToJson(JsonSerializerContext);
+                            var __httpRequestContentBody = global::System.Text.Json.JsonSerializer.Serialize(request, request.GetType(), JsonSerializerContext);
                             var __httpRequestContent = new global::System.Net.Http.StringContent(
                                 content: __httpRequestContentBody,
                                 encoding: global::System.Text.Encoding.UTF8,
@@ -439,31 +439,6 @@ namespace Resend
             {
                 __httpRequest?.Dispose();
             }
-        }
-        /// <summary>
-        /// Update topics for a contact
-        /// </summary>
-        /// <param name="contactId"></param>
-        /// <param name="topics"></param>
-        /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
-        /// <param name="cancellationToken">The token to cancel the operation with</param>
-        /// <exception cref="global::System.InvalidOperationException"></exception>
-        public async global::System.Threading.Tasks.Task<global::Resend.UpdateContactTopicsResponseSuccess> ContactsUpdateTopicsAsync(
-            string contactId,
-            global::System.Collections.Generic.IList<global::Resend.UpdateContactTopicsOptionsTopic> topics,
-            global::Resend.AutoSDKRequestOptions? requestOptions = default,
-            global::System.Threading.CancellationToken cancellationToken = default)
-        {
-            var __request = new global::Resend.UpdateContactTopicsOptions
-            {
-                Topics = topics,
-            };
-
-            return await ContactsUpdateTopicsAsync(
-                contactId: contactId,
-                request: __request,
-                requestOptions: requestOptions,
-                cancellationToken: cancellationToken).ConfigureAwait(false);
         }
     }
 }

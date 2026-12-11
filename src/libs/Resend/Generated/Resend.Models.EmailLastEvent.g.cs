@@ -40,6 +40,10 @@ namespace Resend
         /// <summary>
         ///
         /// </summary>
+        OpenapiJsonNullSentinelValue2bf936000fe44250987aE5ddb203e464,
+        /// <summary>
+        ///
+        /// </summary>
         Opened,
         /// <summary>
         ///
@@ -78,6 +82,7 @@ namespace Resend
                 EmailLastEvent.Delivered => "delivered",
                 EmailLastEvent.DeliveryDelayed => "delivery_delayed",
                 EmailLastEvent.Failed => "failed",
+                EmailLastEvent.OpenapiJsonNullSentinelValue2bf936000fe44250987aE5ddb203e464 => "openapi-json-null-sentinel-value-2BF93600-0FE4-4250-987A-E5DDB203E464",
                 EmailLastEvent.Opened => "opened",
                 EmailLastEvent.Queued => "queued",
                 EmailLastEvent.Scheduled => "scheduled",
@@ -100,6 +105,7 @@ namespace Resend
                 "delivered" => EmailLastEvent.Delivered,
                 "delivery_delayed" => EmailLastEvent.DeliveryDelayed,
                 "failed" => EmailLastEvent.Failed,
+                "openapi-json-null-sentinel-value-2BF93600-0FE4-4250-987A-E5DDB203E464" => EmailLastEvent.OpenapiJsonNullSentinelValue2bf936000fe44250987aE5ddb203e464,
                 "opened" => EmailLastEvent.Opened,
                 "queued" => EmailLastEvent.Queued,
                 "scheduled" => EmailLastEvent.Scheduled,

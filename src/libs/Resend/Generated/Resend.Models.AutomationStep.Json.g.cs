@@ -2,7 +2,7 @@
 
 namespace Resend
 {
-    public sealed partial class AutomationStep
+    public readonly partial struct AutomationStep
     {
         /// <summary>
         /// Serializes the current instance to a JSON string using the provided JsonSerializerContext.
@@ -54,7 +54,7 @@ namespace Resend
             return global::System.Text.Json.JsonSerializer.Deserialize(
                 json,
                 typeof(global::Resend.AutomationStep),
-                jsonSerializerContext) as global::Resend.AutomationStep;
+                jsonSerializerContext) as global::Resend.AutomationStep?;
         }
 
         /// <summary>
@@ -101,7 +101,7 @@ namespace Resend
             return (await global::System.Text.Json.JsonSerializer.DeserializeAsync(
                 jsonStream,
                 typeof(global::Resend.AutomationStep),
-                jsonSerializerContext).ConfigureAwait(false)) as global::Resend.AutomationStep;
+                jsonSerializerContext).ConfigureAwait(false)) as global::Resend.AutomationStep?;
         }
 
         /// <summary>

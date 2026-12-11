@@ -27,11 +27,13 @@ namespace Resend
             };
         partial void PrepareEmailsUpdateArguments(
             global::System.Net.Http.HttpClient httpClient,
-            ref string emailId);
+            ref string emailId,
+            global::Resend.UpdateEmailOptions request);
         partial void PrepareEmailsUpdateRequest(
             global::System.Net.Http.HttpClient httpClient,
             global::System.Net.Http.HttpRequestMessage httpRequestMessage,
-            string emailId);
+            string emailId,
+            global::Resend.UpdateEmailOptions request);
         partial void ProcessEmailsUpdateResponse(
             global::System.Net.Http.HttpClient httpClient,
             global::System.Net.Http.HttpResponseMessage httpResponseMessage);
@@ -45,16 +47,21 @@ namespace Resend
         /// Update a single email
         /// </summary>
         /// <param name="emailId"></param>
+        /// <param name="request"></param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
         /// <param name="cancellationToken">The token to cancel the operation with</param>
         /// <exception cref="global::Resend.ApiException"></exception>
-        public async global::System.Threading.Tasks.Task<global::Resend.UpdateEmailOptions> EmailsUpdateAsync(
+        public async global::System.Threading.Tasks.Task<global::Resend.UpdateEmailResponse> EmailsUpdateAsync(
             string emailId,
+
+            global::Resend.UpdateEmailOptions request,
             global::Resend.AutoSDKRequestOptions? requestOptions = default,
             global::System.Threading.CancellationToken cancellationToken = default)
         {
             var __response = await EmailsUpdateAsResponseAsync(
                 emailId: emailId,
+
+                request: request,
                 requestOptions: requestOptions,
                 cancellationToken: cancellationToken
             ).ConfigureAwait(false);
@@ -65,19 +72,25 @@ namespace Resend
         /// Update a single email
         /// </summary>
         /// <param name="emailId"></param>
+        /// <param name="request"></param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
         /// <param name="cancellationToken">The token to cancel the operation with</param>
         /// <exception cref="global::Resend.ApiException"></exception>
-        public async global::System.Threading.Tasks.Task<global::Resend.AutoSDKHttpResponse<global::Resend.UpdateEmailOptions>> EmailsUpdateAsResponseAsync(
+        public async global::System.Threading.Tasks.Task<global::Resend.AutoSDKHttpResponse<global::Resend.UpdateEmailResponse>> EmailsUpdateAsResponseAsync(
             string emailId,
+
+            global::Resend.UpdateEmailOptions request,
             global::Resend.AutoSDKRequestOptions? requestOptions = default,
             global::System.Threading.CancellationToken cancellationToken = default)
         {
+            request = request ?? throw new global::System.ArgumentNullException(nameof(request));
+
             PrepareArguments(
                 client: HttpClient);
             PrepareEmailsUpdateArguments(
                 httpClient: HttpClient,
-                emailId: ref emailId);
+                emailId: ref emailId,
+                request: request);
 
 
             var __authorizations = global::Resend.EndPointSecurityResolver.ResolveAuthorizations(
@@ -134,6 +147,12 @@ namespace Resend
                     __httpRequest.Headers.Add(__authorization.Name, __authorization.Value);
                 }
             }
+                            var __httpRequestContentBody = request.ToJson(JsonSerializerContext);
+                            var __httpRequestContent = new global::System.Net.Http.StringContent(
+                                content: __httpRequestContentBody,
+                                encoding: global::System.Text.Encoding.UTF8,
+                                mediaType: "application/json");
+                            __httpRequest.Content = __httpRequestContent;
                 global::Resend.AutoSDKRequestOptionsSupport.ApplyHeaders(
                     request: __httpRequest,
                     clientHeaders: Options.Headers,
@@ -145,7 +164,8 @@ namespace Resend
                 PrepareEmailsUpdateRequest(
                     httpClient: HttpClient,
                     httpRequestMessage: __httpRequest,
-                    emailId: emailId);
+                    emailId: emailId,
+                    request: request);
 
                 return __httpRequest;
             }
@@ -346,9 +366,9 @@ namespace Resend
                                 {
                                     __response.EnsureSuccessStatusCode();
 
-                                    var __value = global::Resend.UpdateEmailOptions.FromJson(__content, JsonSerializerContext) ??
+                                    var __value = global::Resend.UpdateEmailResponse.FromJson(__content, JsonSerializerContext) ??
                                         throw new global::System.InvalidOperationException($"Response deserialization failed for \"{__content}\" ");
-                                    return new global::Resend.AutoSDKHttpResponse<global::Resend.UpdateEmailOptions>(
+                                    return new global::Resend.AutoSDKHttpResponse<global::Resend.UpdateEmailResponse>(
                                         statusCode: __response.StatusCode,
                                         headers: global::Resend.AutoSDKHttpResponse.CreateHeaders(__response),
                                         requestUri: __response.RequestMessage?.RequestUri,
@@ -378,9 +398,9 @@ namespace Resend
                 #endif
                                     ).ConfigureAwait(false);
 
-                                    var __value = await global::Resend.UpdateEmailOptions.FromJsonStreamAsync(__content, JsonSerializerContext).ConfigureAwait(false) ??
+                                    var __value = await global::Resend.UpdateEmailResponse.FromJsonStreamAsync(__content, JsonSerializerContext).ConfigureAwait(false) ??
                                         throw new global::System.InvalidOperationException("Response deserialization failed.");
-                                    return new global::Resend.AutoSDKHttpResponse<global::Resend.UpdateEmailOptions>(
+                                    return new global::Resend.AutoSDKHttpResponse<global::Resend.UpdateEmailResponse>(
                                         statusCode: __response.StatusCode,
                                         headers: global::Resend.AutoSDKHttpResponse.CreateHeaders(__response),
                                         requestUri: __response.RequestMessage?.RequestUri,
@@ -419,6 +439,33 @@ namespace Resend
             {
                 __httpRequest?.Dispose();
             }
+        }
+        /// <summary>
+        /// Update a single email
+        /// </summary>
+        /// <param name="emailId"></param>
+        /// <param name="scheduledAt">
+        /// Schedule email to be sent later. The date should be in ISO 8601 format.
+        /// </param>
+        /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
+        /// <param name="cancellationToken">The token to cancel the operation with</param>
+        /// <exception cref="global::System.InvalidOperationException"></exception>
+        public async global::System.Threading.Tasks.Task<global::Resend.UpdateEmailResponse> EmailsUpdateAsync(
+            string emailId,
+            string scheduledAt,
+            global::Resend.AutoSDKRequestOptions? requestOptions = default,
+            global::System.Threading.CancellationToken cancellationToken = default)
+        {
+            var __request = new global::Resend.UpdateEmailOptions
+            {
+                ScheduledAt = scheduledAt,
+            };
+
+            return await EmailsUpdateAsync(
+                emailId: emailId,
+                request: __request,
+                requestOptions: requestOptions,
+                cancellationToken: cancellationToken).ConfigureAwait(false);
         }
     }
 }

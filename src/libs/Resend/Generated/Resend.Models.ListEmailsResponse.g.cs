@@ -28,7 +28,7 @@ namespace Resend
         /// Array containing email information.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("data")]
-        public global::System.Collections.Generic.IList<global::Resend.Email>? Data { get; set; }
+        public global::System.Collections.Generic.IList<global::Resend.ListEmailsItem>? Data { get; set; }
 
         /// <summary>
         /// Additional properties that are not explicitly defined in the schema
@@ -56,7 +56,7 @@ namespace Resend
         public ListEmailsResponse(
             string? @object,
             bool? hasMore,
-            global::System.Collections.Generic.IList<global::Resend.Email>? data)
+            global::System.Collections.Generic.IList<global::Resend.ListEmailsItem>? data)
         {
             this.Object = @object;
             this.HasMore = hasMore;

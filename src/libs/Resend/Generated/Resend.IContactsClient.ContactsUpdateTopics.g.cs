@@ -15,7 +15,7 @@ namespace Resend
         global::System.Threading.Tasks.Task<global::Resend.UpdateContactTopicsResponseSuccess> ContactsUpdateTopicsAsync(
             string contactId,
 
-            global::Resend.UpdateContactTopicsOptions request,
+            global::System.Collections.Generic.IList<global::Resend.UpdateContactTopicsOption> request,
             global::Resend.AutoSDKRequestOptions? requestOptions = default,
             global::System.Threading.CancellationToken cancellationToken = default);
         /// <summary>
@@ -29,20 +29,7 @@ namespace Resend
         global::System.Threading.Tasks.Task<global::Resend.AutoSDKHttpResponse<global::Resend.UpdateContactTopicsResponseSuccess>> ContactsUpdateTopicsAsResponseAsync(
             string contactId,
 
-            global::Resend.UpdateContactTopicsOptions request,
-            global::Resend.AutoSDKRequestOptions? requestOptions = default,
-            global::System.Threading.CancellationToken cancellationToken = default);
-        /// <summary>
-        /// Update topics for a contact
-        /// </summary>
-        /// <param name="contactId"></param>
-        /// <param name="topics"></param>
-        /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
-        /// <param name="cancellationToken">The token to cancel the operation with</param>
-        /// <exception cref="global::System.InvalidOperationException"></exception>
-        global::System.Threading.Tasks.Task<global::Resend.UpdateContactTopicsResponseSuccess> ContactsUpdateTopicsAsync(
-            string contactId,
-            global::System.Collections.Generic.IList<global::Resend.UpdateContactTopicsOptionsTopic> topics,
+            global::System.Collections.Generic.IList<global::Resend.UpdateContactTopicsOption> request,
             global::Resend.AutoSDKRequestOptions? requestOptions = default,
             global::System.Threading.CancellationToken cancellationToken = default);
     }

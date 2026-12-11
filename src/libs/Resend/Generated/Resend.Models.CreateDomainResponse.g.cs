@@ -9,6 +9,14 @@ namespace Resend
     public sealed partial class CreateDomainResponse
     {
         /// <summary>
+        /// The object type.<br/>
+        /// Example: domain
+        /// </summary>
+        /// <example>domain</example>
+        [global::System.Text.Json.Serialization.JsonPropertyName("object")]
+        public string? Object { get; set; }
+
+        /// <summary>
         /// The ID of the domain.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("id")]
@@ -80,6 +88,10 @@ namespace Resend
         /// <summary>
         /// Initializes a new instance of the <see cref="CreateDomainResponse" /> class.
         /// </summary>
+        /// <param name="object">
+        /// The object type.<br/>
+        /// Example: domain
+        /// </param>
         /// <param name="id">
         /// The ID of the domain.
         /// </param>
@@ -113,6 +125,7 @@ namespace Resend
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
 #endif
         public CreateDomainResponse(
+            string? @object,
             string? id,
             string? name,
             string? createdAt,
@@ -124,6 +137,7 @@ namespace Resend
             bool? clickTracking,
             string? trackingSubdomain)
         {
+            this.Object = @object;
             this.Id = id;
             this.Name = name;
             this.CreatedAt = createdAt;

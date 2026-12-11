@@ -11,6 +11,10 @@ namespace Resend
         /// <summary>
         ///
         /// </summary>
+        Boolean,
+        /// <summary>
+        ///
+        /// </summary>
         Number,
         /// <summary>
         ///
@@ -30,6 +34,7 @@ namespace Resend
         {
             return value switch
             {
+                CreateContactPropertyOptionsType.Boolean => "boolean",
                 CreateContactPropertyOptionsType.Number => "number",
                 CreateContactPropertyOptionsType.String => "string",
                 _ => throw new global::System.ArgumentOutOfRangeException(nameof(value), value, null),
@@ -42,6 +47,7 @@ namespace Resend
         {
             return value switch
             {
+                "boolean" => CreateContactPropertyOptionsType.Boolean,
                 "number" => CreateContactPropertyOptionsType.Number,
                 "string" => CreateContactPropertyOptionsType.String,
                 _ => null,

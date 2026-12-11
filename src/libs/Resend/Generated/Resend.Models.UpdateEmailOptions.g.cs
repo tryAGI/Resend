@@ -12,7 +12,8 @@ namespace Resend
         /// Schedule email to be sent later. The date should be in ISO 8601 format.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("scheduled_at")]
-        public string? ScheduledAt { get; set; }
+        [global::System.Text.Json.Serialization.JsonRequired]
+        public required string ScheduledAt { get; set; }
 
         /// <summary>
         /// Additional properties that are not explicitly defined in the schema
@@ -30,9 +31,9 @@ namespace Resend
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
 #endif
         public UpdateEmailOptions(
-            string? scheduledAt)
+            string scheduledAt)
         {
-            this.ScheduledAt = scheduledAt;
+            this.ScheduledAt = scheduledAt ?? throw new global::System.ArgumentNullException(nameof(scheduledAt));
         }
 
         /// <summary>

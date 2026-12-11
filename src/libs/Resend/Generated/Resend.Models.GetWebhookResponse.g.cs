@@ -46,7 +46,8 @@ namespace Resend
         /// </summary>
         /// <example>enabled</example>
         [global::System.Text.Json.Serialization.JsonPropertyName("status")]
-        public string? Status { get; set; }
+        [global::System.Text.Json.Serialization.JsonConverter(typeof(global::Resend.JsonConverters.GetWebhookResponseStatusJsonConverter))]
+        public global::Resend.GetWebhookResponseStatus? Status { get; set; }
 
         /// <summary>
         /// Timestamp indicating when the webhook was created.<br/>
@@ -109,7 +110,7 @@ namespace Resend
             global::System.Guid? id,
             string? endpoint,
             global::System.Collections.Generic.IList<string>? events,
-            string? status,
+            global::Resend.GetWebhookResponseStatus? status,
             string? createdAt,
             string? signingSecret)
         {
