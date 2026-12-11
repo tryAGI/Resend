@@ -19,6 +19,8 @@ namespace Resend
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(bool))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Guid))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(int))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.ValidationError))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.ValidationErrorName), TypeInfoPropertyName = "ValidationErrorName2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.AutomationStep), TypeInfoPropertyName = "AutomationStep2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.AutomationSendEmailStep))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.AutomationContactUpdateStep))]
@@ -72,6 +74,7 @@ namespace Resend
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(bool?))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Guid?))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(int?))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.ValidationErrorName?), TypeInfoPropertyName = "NullableValidationErrorName2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.AutomationStep?), TypeInfoPropertyName = "NullableAutomationStep2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.AutomationSendEmailStepType?), TypeInfoPropertyName = "NullableAutomationSendEmailStepType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.AutomationContactUpdateStepType?), TypeInfoPropertyName = "NullableAutomationContactUpdateStepType2")]
@@ -194,7 +197,11 @@ namespace Resend
             public override bool CanConvert(global::System.Type typeToConvert)
             {
                 return
-                    typeToConvert == typeof(global::Resend.AutomationSendEmailStepType)
+                    typeToConvert == typeof(global::Resend.ValidationErrorName)
+
+                    || typeToConvert == typeof(global::Resend.ValidationErrorName?)
+
+                    || typeToConvert == typeof(global::Resend.AutomationSendEmailStepType)
 
                     || typeToConvert == typeof(global::Resend.AutomationSendEmailStepType?)
 
@@ -251,6 +258,16 @@ namespace Resend
                 global::System.Type typeToConvert,
                 global::System.Text.Json.JsonSerializerOptions options)
             {
+                if (typeToConvert == typeof(global::Resend.ValidationErrorName))
+                {
+                    return new global::Resend.JsonConverters.ValidationErrorNameJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Resend.ValidationErrorName?))
+                {
+                    return new global::Resend.JsonConverters.ValidationErrorNameNullableJsonConverter();
+                }
+
                 if (typeToConvert == typeof(global::Resend.AutomationSendEmailStepType))
                 {
                     return new global::Resend.JsonConverters.AutomationSendEmailStepTypeJsonConverter();

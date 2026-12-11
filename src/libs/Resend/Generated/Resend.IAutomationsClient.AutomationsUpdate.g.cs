@@ -40,7 +40,7 @@ namespace Resend
         /// The name of the automation.
         /// </param>
         /// <param name="status">
-        /// The status of the automation.
+        /// The status of the automation. Setting `enabled` checks the send email steps first.
         /// </param>
         /// <param name="steps">
         /// The steps that compose the automation workflow. Must be provided together with `connections`.

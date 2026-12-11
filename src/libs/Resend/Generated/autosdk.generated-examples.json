@@ -2,6 +2,17 @@
   "Examples": [
     {
       "Order": 1,
+      "Title": "Update an automation",
+      "Slug": "automations-update",
+      "Description": "Generated from OpenAPI examples.",
+      "Language": "http",
+      "Code": "### Update an automation\n# @name automations/update\nPATCH {{host}}/automations/{{automation_id}}\nAuthorization: Bearer {{token}}\nContent-Type: application/json\nAccept: application/json\n\n{\n  \u0022name\u0022: \u0022string\u0022,\n  \u0022status\u0022: \u0022enabled\u0022,\n  \u0022steps\u0022: [\n    {\n      \u0022key\u0022: \u0022string\u0022,\n      \u0022type\u0022: \u0022send_email\u0022,\n      \u0022config\u0022: {}\n    }\n  ],\n  \u0022connections\u0022: [\n    {\n      \u0022from\u0022: \u0022string\u0022,\n      \u0022to\u0022: \u0022string\u0022,\n      \u0022type\u0022: \u0022default\u0022\n    }\n  ]\n}\n\n## Responses\n# 200\n# Description: OK\n# Content-Type: application/json\n# 422\n# Description: The body or graph is not valid, a step uses a segment, topic, contact property or template that can\u0027t be used, the graph is edited while the automation is enabled, or turning on a \u0060disabled\u0060 or \u0060draining\u0060 automation would make a send email step fail. Nothing changes.\n# Content-Type: application/json",
+      "Format": "http",
+      "OperationId": "automations/update",
+      "Setup": null
+    },
+    {
+      "Order": 2,
       "Title": "Add labels to an inbox thread",
       "Slug": "inboxes-add-thread-labels",
       "Description": "Applies one or more labels to the thread. Labels already on the thread stay on it. The response lists every label on the thread after the change. A label ID that is not a label of the inbox returns a 404 \u0060Label not found.\u0060, and nothing changes. A thread that does not exist in the inbox returns a 404 \u0060Thread not found.\u0060. To replace the labels of the thread, use the set thread labels endpoint.",
@@ -12,7 +23,7 @@
       "Setup": null
     },
     {
-      "Order": 2,
+      "Order": 3,
       "Title": "Create a draft",
       "Slug": "inboxes-create-draft",
       "Description": "Creates an unsent draft on the inbox. Omit \u0060thread_id\u0060 and \u0060reply_to_email_id\u0060 for a draft that starts a new thread. Pass both together for a reply draft in an existing thread. A reply draft without \u0060to\u0060 is addressed to the sender of the email it replies to, or to its Reply-To when set. For an email the inbox sent, it defaults to that email\u0027s \u0060to\u0060 recipients. Send \u0060to: []\u0060 to leave it empty. At least one of \u0060to\u0060, \u0060cc\u0060, \u0060bcc\u0060, \u0060subject\u0060, \u0060text\u0060, \u0060html\u0060 or \u0060attachments\u0060 must be non-empty. The combined recipients of \u0060to\u0060, \u0060cc\u0060 and \u0060bcc\u0060 cannot exceed 50. Attachments are stored on the draft, so a \u0060path\u0060 file is downloaded when the request is made. Returns 201 for a new draft. Only one unsent reply draft can target an email, so a reply draft request for an email that already has one returns 200 with the ID of the existing draft. An unknown \u0060thread_id\u0060, or a \u0060reply_to_email_id\u0060 that is not in that thread, returns a 404. That request ignores every other field, except \u0060attachments\u0060, which replaces the attachments of the existing draft when sent. A reply draft created without \u0060subject\u0060 stores an empty subject. When it is sent, it takes the thread subject, prefixed with \u0060Re:\u0060 when it does not already start with it.",
@@ -23,7 +34,7 @@
       "Setup": null
     },
     {
-      "Order": 3,
+      "Order": 4,
       "Title": "Create a label on an inbox",
       "Slug": "inboxes-create-label",
       "Description": "A label is a named, colored tag that belongs to one inbox. An inbox can have at most 100 labels. Label names are unique per inbox, compared without case. A duplicate name or a full inbox returns a 422 validation_error.",
@@ -34,7 +45,7 @@
       "Setup": null
     },
     {
-      "Order": 4,
+      "Order": 5,
       "Title": "Forward a thread email",
       "Slug": "inboxes-forward-thread-email",
       "Description": "Forwards a message from the inbox address right away, with no stored draft. The original message is quoted under a forwarded-message banner, below the optional \u0060html\u0060 or \u0060text\u0060 note. The attachments of the original message are sent with the forward, together with any \u0060attachments\u0060 you add. The request returns a 422 when they exceed 25 MB of \u0060content\u0060 in total. An original attachment that was sent from a URL (\u0060path\u0060) cannot be forwarded, and the request returns a 422. The whole email, encoded, can be at most 40 MB, or the request returns a 422.",
@@ -45,7 +56,7 @@
       "Setup": null
     },
     {
-      "Order": 5,
+      "Order": 6,
       "Title": "Retrieve a single inbox by ID or email address",
       "Slug": "inboxes-get",
       "Description": "Generated from OpenAPI examples.",
@@ -56,7 +67,7 @@
       "Setup": "This example assumes \u0060using Resend;\u0060 is in scope and \u0060apiKey\u0060 contains the required credential."
     },
     {
-      "Order": 6,
+      "Order": 7,
       "Title": "Retrieve the agent settings for an inbox",
       "Slug": "inboxes-get-agent",
       "Description": "Returns the agent settings of the inbox. An inbox without a configured agent returns empty settings: \u0060instructions\u0060 and \u0060tone\u0060 are null and \u0060actions\u0060 is an empty array.",
@@ -67,7 +78,7 @@
       "Setup": "This example assumes \u0060using Resend;\u0060 is in scope and \u0060apiKey\u0060 contains the required credential."
     },
     {
-      "Order": 7,
+      "Order": 8,
       "Title": "Retrieve a single draft",
       "Slug": "inboxes-get-draft",
       "Description": "Generated from OpenAPI examples.",
@@ -78,7 +89,7 @@
       "Setup": null
     },
     {
-      "Order": 8,
+      "Order": 9,
       "Title": "Retrieve a single inbox thread",
       "Slug": "inboxes-get-thread",
       "Description": "Returns the thread summary. The emails in the thread are listed with the list thread emails endpoint.",
@@ -89,7 +100,7 @@
       "Setup": null
     },
     {
-      "Order": 9,
+      "Order": 10,
       "Title": "Retrieve a single thread email",
       "Slug": "inboxes-get-thread-email",
       "Description": "Generated from OpenAPI examples.",
@@ -100,7 +111,7 @@
       "Setup": null
     },
     {
-      "Order": 10,
+      "Order": 11,
       "Title": "Retrieve a list of drafts",
       "Slug": "inboxes-list-drafts",
       "Description": "Returns the unsent drafts on the inbox, most recently updated first. The \u0060after\u0060 and \u0060before\u0060 cursors take a Draft ID from the current page, and only one of them can be passed. A cursor that is not a UUID, or both cursors together, return a 422. A cursor that is not an unsent draft on this inbox returns a 404.",
@@ -111,7 +122,7 @@
       "Setup": "This example assumes \u0060using Resend;\u0060 is in scope and \u0060apiKey\u0060 contains the required credential."
     },
     {
-      "Order": 11,
+      "Order": 12,
       "Title": "Retrieve a list of inbox labels",
       "Slug": "inboxes-list-labels",
       "Description": "Returns every label on the inbox, oldest first. The list is not paginated.",
@@ -122,7 +133,7 @@
       "Setup": "This example assumes \u0060using Resend;\u0060 is in scope and \u0060apiKey\u0060 contains the required credential."
     },
     {
-      "Order": 12,
+      "Order": 13,
       "Title": "Retrieve a list of thread emails",
       "Slug": "inboxes-list-thread-emails",
       "Description": "Returns the messages of a thread, oldest first. Pass the \u0060id\u0060 of the last message as \u0060after\u0060 to get the next, newer page. Pass the \u0060id\u0060 of the first message as \u0060before\u0060 to get the previous, older page. Passing both \u0060after\u0060 and \u0060before\u0060, or a cursor that is not a UUID, returns a 422. A cursor that is not a message of the thread returns a 404.",
@@ -133,7 +144,7 @@
       "Setup": null
     },
     {
-      "Order": 13,
+      "Order": 14,
       "Title": "Retrieve a list of inbox threads",
       "Slug": "inboxes-list-threads",
       "Description": "Returns the threads in an inbox, most recently active first. A thread is a conversation made up of one or more emails. The \u0060after\u0060 and \u0060before\u0060 cursors take a thread ID, and only one of them can be passed. A cursor that is not a UUID, such as a date, returns a 422 validation_error. A cursor thread that is not in the selected folders returns a 404. To find threads by text, sender, recipient, attachment, or date, use the search threads endpoint.",
@@ -144,7 +155,7 @@
       "Setup": "This example assumes \u0060using Resend;\u0060 is in scope and \u0060apiKey\u0060 contains the required credential."
     },
     {
-      "Order": 14,
+      "Order": 15,
       "Title": "Remove an existing inbox by ID or email address",
       "Slug": "inboxes-remove",
       "Description": "Removes the inbox. An inbox that does not exist or was already removed returns a 404 not_found.",
@@ -155,7 +166,7 @@
       "Setup": "This example assumes \u0060using Resend;\u0060 is in scope and \u0060apiKey\u0060 contains the required credential."
     },
     {
-      "Order": 15,
+      "Order": 16,
       "Title": "Remove an existing draft",
       "Slug": "inboxes-remove-draft",
       "Description": "Discards an unsent draft. A draft that was already sent, or that changed during the request, returns a 409.",
@@ -166,7 +177,7 @@
       "Setup": null
     },
     {
-      "Order": 16,
+      "Order": 17,
       "Title": "Remove an existing inbox label",
       "Slug": "inboxes-remove-label",
       "Description": "Deletes the label and removes it from every thread that carries it.",
@@ -177,7 +188,7 @@
       "Setup": null
     },
     {
-      "Order": 17,
+      "Order": 18,
       "Title": "Remove an existing inbox thread",
       "Slug": "inboxes-remove-thread",
       "Description": "Moves the thread to \u0060trash\u0060 and schedules it for deletion in 30 days. This is reversible. To restore the thread, update its \u0060folder\u0060 to \u0060inbox\u0060, \u0060archive\u0060, or \u0060spam\u0060, which also clears the deletion deadline.",
@@ -188,7 +199,7 @@
       "Setup": null
     },
     {
-      "Order": 18,
+      "Order": 19,
       "Title": "Remove a label from an inbox thread",
       "Slug": "inboxes-remove-thread-label",
       "Description": "Takes one label off the thread. The label itself is kept, and stays on every other thread that carries it. To delete the label, use the remove inbox label endpoint. The response lists every label on the thread after the change. A label that is not on the thread returns a 200 with the current labels. A label ID that is not a label of the inbox returns a 404 \u0060Label not found.\u0060. A thread that does not exist in the inbox returns a 404 \u0060Thread not found.\u0060.",
@@ -199,7 +210,7 @@
       "Setup": null
     },
     {
-      "Order": 19,
+      "Order": 20,
       "Title": "Reply to a thread email",
       "Slug": "inboxes-reply-thread-email",
       "Description": "Sends a reply from the inbox address right away, with no stored draft. The \u0060to\u0060 recipients come from the message you reply to. For a message the inbox received, the reply goes to its \u0060Reply-To\u0060 addresses, or to its sender when it has no \u0060Reply-To\u0060. For a message the inbox sent, the reply goes to that message\u0027s \u0060to\u0060 recipients. Set \u0060reply_all\u0060 to also copy the other recipients of the message. The reply threads under the message through the \u0060In-Reply-To\u0060 and \u0060References\u0060 headers. When no recipient can be found for the reply, the request returns a 422. The whole email, encoded, can be at most 40 MB, or the request returns a 422.",
@@ -210,7 +221,7 @@
       "Setup": null
     },
     {
-      "Order": 20,
+      "Order": 21,
       "Title": "Search the threads of an inbox",
       "Slug": "inboxes-search-threads",
       "Description": "Finds threads by the text of their emails, who sent or received them, whether they have attachments, and their dates. Results are ordered by latest activity, newest first, and paginate like the list threads endpoint, so a cursor that is not a thread ID returns a 422. Search can be up to about a minute behind new emails. Different parameters combine, so a thread must match all of them. \u0060folders\u0060, \u0060labels\u0060, and \u0060read\u0060 apply to the thread. \u0060query\u0060, \u0060from\u0060, \u0060to\u0060, \u0060cc\u0060, \u0060bcc\u0060, \u0060has_attachment\u0060, \u0060start_date\u0060, and \u0060end_date\u0060 must all match the same email in the thread. When any of these email filters is set, the matching email must itself be in one of \u0060folders\u0060. For \u0060sent\u0060, that means an email the inbox sent. When more than 10,000 threads match, search covers the 10,000 with the newest matching email.",
@@ -221,7 +232,7 @@
       "Setup": "This example assumes \u0060using Resend;\u0060 is in scope and \u0060apiKey\u0060 contains the required credential."
     },
     {
-      "Order": 21,
+      "Order": 22,
       "Title": "Send a draft",
       "Slug": "inboxes-send-draft",
       "Description": "Sends the draft from the inbox address. A reply draft is sent in its thread. A draft without a thread starts a new thread. The draft must have at least one \u0060to\u0060 recipient and \u0060html\u0060 or \u0060text\u0060, or the request returns a 422. A standalone draft also needs a non-empty \u0060subject\u0060. A reply draft with an empty \u0060subject\u0060 is sent with the thread subject, prefixed with \u0060Re:\u0060 when it does not already start with it. A draft that was already sent returns a 409. The request body is optional and takes only \u0060headers\u0060. The whole email, encoded, can be at most 40 MB, or the request returns a 422.",
@@ -232,7 +243,7 @@
       "Setup": null
     },
     {
-      "Order": 22,
+      "Order": 23,
       "Title": "Set the labels of an inbox thread",
       "Slug": "inboxes-set-thread-labels",
       "Description": "Replaces every label on the thread with the given labels, in one atomic change. Labels on the thread that are not in the list are taken off it. The labels themselves are kept. An empty array takes every label off the thread. The response lists every label on the thread after the change. A label ID that is not a label of the inbox returns a 404 \u0060Label not found.\u0060, and nothing changes. A thread that does not exist in the inbox returns a 404 \u0060Thread not found.\u0060.",
@@ -243,7 +254,7 @@
       "Setup": null
     },
     {
-      "Order": 23,
+      "Order": 24,
       "Title": "Update an existing inbox by ID or email address",
       "Slug": "inboxes-update",
       "Description": "Updates the internal name of the inbox or the name recipients see when mail is sent from it. At least one of \u0060name\u0060 or \u0060from_name\u0060 is required.",
@@ -254,7 +265,7 @@
       "Setup": null
     },
     {
-      "Order": 24,
+      "Order": 25,
       "Title": "Update the agent settings for an inbox",
       "Slug": "inboxes-update-agent",
       "Description": "Updates the agent settings of the inbox. The agent is created when the inbox has none. Omitted fields keep their current value.",
@@ -265,7 +276,7 @@
       "Setup": null
     },
     {
-      "Order": 25,
+      "Order": 26,
       "Title": "Update an existing draft",
       "Slug": "inboxes-update-draft",
       "Description": "Updates the content of an unsent draft. Omitted fields are left unchanged. Send at least one of \u0060to\u0060, \u0060cc\u0060, \u0060bcc\u0060, \u0060subject\u0060, \u0060text\u0060, \u0060html\u0060 or \u0060attachments\u0060. Sending \u0060attachments\u0060 replaces every attachment on the draft. A request that sets \u0060text\u0060 or \u0060html\u0060 replaces the whole body. The body part you omit from that request becomes \u0060null\u0060. The merged draft must still contain at least one non-empty field, and its combined recipients cannot exceed 50. A draft that was already sent, or that changed during the request, returns a 409. The response holds only the Draft ID. Retrieve the draft to read its content.",
@@ -276,7 +287,7 @@
       "Setup": null
     },
     {
-      "Order": 26,
+      "Order": 27,
       "Title": "Update an existing inbox label",
       "Slug": "inboxes-update-label",
       "Description": "Renames or recolors a label. Omitted fields keep their current value. A new name must not match another label on the inbox, compared without case, or the request returns a 422 validation_error.",
@@ -287,7 +298,7 @@
       "Setup": null
     },
     {
-      "Order": 27,
+      "Order": 28,
       "Title": "Update an existing inbox thread",
       "Slug": "inboxes-update-thread",
       "Description": "Marks a thread read or unread, or moves it to a folder. At least one of \u0060read\u0060 or \u0060folder\u0060 is required. To change the labels of a thread, use the add, set, and remove thread labels endpoints. This endpoint ignores the removed \u0060add_label_ids\u0060 and \u0060remove_label_ids\u0060 fields, so a body with only those fields returns a 422 validation_error. Moving a thread out of \u0060trash\u0060 restores it and clears its deletion deadline. The changes apply in this order: \u0060read\u0060, then \u0060folder\u0060. They are not atomic.",
@@ -298,7 +309,7 @@
       "Setup": null
     },
     {
-      "Order": 28,
+      "Order": 29,
       "Title": "Retrieve a list of received emails",
       "Slug": "emails-list-receiving",
       "Description": "Generated from OpenAPI examples.",
@@ -307,6 +318,17 @@
       "Format": "sdk",
       "OperationId": "emails/list-receiving",
       "Setup": "This example assumes \u0060using Resend;\u0060 is in scope and \u0060apiKey\u0060 contains the required credential."
+    },
+    {
+      "Order": 30,
+      "Title": "Publish a template",
+      "Slug": "templates-publish",
+      "Description": "Generated from OpenAPI examples.",
+      "Language": "http",
+      "Code": "### Publish a template\n# @name templates/publish\nPOST {{host}}/templates/{{id}}/publish\nAuthorization: Bearer {{token}}\nAccept: application/json\n\n## Responses\n# 200\n# Description: OK\n# Content-Type: application/json\n# 422\n# Description: The ID or alias is not valid, the template has no HTML or has broken syntax, or the new version would break a live automation (enabled, or draining with runs in progress) that sends it. Only new problems block. Nothing is published.\n# Content-Type: application/json",
+      "Format": "http",
+      "OperationId": "templates/publish",
+      "Setup": null
     }
   ]
 }
