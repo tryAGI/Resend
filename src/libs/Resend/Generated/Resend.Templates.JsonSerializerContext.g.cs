@@ -44,6 +44,8 @@ namespace Resend
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Resend.ResourceInUseErrorUsedByItem>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.ResourceInUseErrorUsedByItem))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.ResourceInUseErrorUsedByItemStatus), TypeInfoPropertyName = "ResourceInUseErrorUsedByItemStatus2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.ValidationError))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.ValidationErrorName), TypeInfoPropertyName = "ValidationErrorName2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.PublishTemplateResponseSuccess))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.DuplicateTemplateResponseSuccess))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(double?))]
@@ -56,6 +58,7 @@ namespace Resend
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.TemplateListItemStatus?), TypeInfoPropertyName = "NullableTemplateListItemStatus2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.ResourceInUseErrorName?), TypeInfoPropertyName = "NullableResourceInUseErrorName2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.ResourceInUseErrorUsedByItemStatus?), TypeInfoPropertyName = "NullableResourceInUseErrorUsedByItemStatus2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.ValidationErrorName?), TypeInfoPropertyName = "NullableValidationErrorName2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<string>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.OneOf<string, double?, bool?, object, global::System.Collections.Generic.List<object>>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Resend.TemplateVariable>))]
@@ -175,7 +178,11 @@ namespace Resend
 
                     || typeToConvert == typeof(global::Resend.ResourceInUseErrorUsedByItemStatus)
 
-                    || typeToConvert == typeof(global::Resend.ResourceInUseErrorUsedByItemStatus?);
+                    || typeToConvert == typeof(global::Resend.ResourceInUseErrorUsedByItemStatus?)
+
+                    || typeToConvert == typeof(global::Resend.ValidationErrorName)
+
+                    || typeToConvert == typeof(global::Resend.ValidationErrorName?);
             }
 
             public override global::System.Text.Json.Serialization.JsonConverter CreateConverter(
@@ -240,6 +247,16 @@ namespace Resend
                 if (typeToConvert == typeof(global::Resend.ResourceInUseErrorUsedByItemStatus?))
                 {
                     return new global::Resend.JsonConverters.ResourceInUseErrorUsedByItemStatusNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Resend.ValidationErrorName))
+                {
+                    return new global::Resend.JsonConverters.ValidationErrorNameJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Resend.ValidationErrorName?))
+                {
+                    return new global::Resend.JsonConverters.ValidationErrorNameNullableJsonConverter();
                 }
                 throw new global::System.NotSupportedException($"No generated enum converter is registered for '{typeToConvert}'.");
             }

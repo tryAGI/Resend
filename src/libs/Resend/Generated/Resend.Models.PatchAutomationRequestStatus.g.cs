@@ -4,7 +4,7 @@
 namespace Resend
 {
     /// <summary>
-    /// The status of the automation.
+    /// The status of the automation. Setting `enabled` checks the send email steps first.
     /// </summary>
     public enum PatchAutomationRequestStatus
     {
