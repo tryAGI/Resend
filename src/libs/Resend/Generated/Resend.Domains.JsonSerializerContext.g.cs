@@ -47,6 +47,10 @@ namespace Resend
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.DomainClaimRegion), TypeInfoPropertyName = "DomainClaimRegion2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.DomainClaimBlockedReason), TypeInfoPropertyName = "DomainClaimBlockedReason2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.VerifyDomainResponse))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.DomainConnectLinkResponse))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Resend.DomainConnectLink>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.DomainConnectLink))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.DomainConnectLinkPurpose), TypeInfoPropertyName = "DomainConnectLinkPurpose2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.ListDomainsResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Resend.ListDomainsItem>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.ListDomainsItem))]
@@ -71,9 +75,11 @@ namespace Resend
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.DomainClaimStatus?), TypeInfoPropertyName = "NullableDomainClaimStatus2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.DomainClaimRegion?), TypeInfoPropertyName = "NullableDomainClaimRegion2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.DomainClaimBlockedReason?), TypeInfoPropertyName = "NullableDomainClaimBlockedReason2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.DomainConnectLinkPurpose?), TypeInfoPropertyName = "NullableDomainConnectLinkPurpose2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.ListDomainsItemStatus?), TypeInfoPropertyName = "NullableListDomainsItemStatus2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Resend.DomainRecord>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Resend.VerifyDomainOptionsScopeItem>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Resend.DomainConnectLink>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Resend.ListDomainsItem>))]
     internal sealed partial class DomainsSourceGenerationContextChunk0 : global::System.Text.Json.Serialization.JsonSerializerContext
     {
@@ -229,6 +235,10 @@ namespace Resend
                     || typeToConvert == typeof(global::Resend.DomainClaimBlockedReason)
 
                     || typeToConvert == typeof(global::Resend.DomainClaimBlockedReason?)
+
+                    || typeToConvert == typeof(global::Resend.DomainConnectLinkPurpose)
+
+                    || typeToConvert == typeof(global::Resend.DomainConnectLinkPurpose?)
 
                     || typeToConvert == typeof(global::Resend.ListDomainsItemStatus)
 
@@ -397,6 +407,16 @@ namespace Resend
                 if (typeToConvert == typeof(global::Resend.DomainClaimBlockedReason?))
                 {
                     return new global::Resend.JsonConverters.DomainClaimBlockedReasonNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Resend.DomainConnectLinkPurpose))
+                {
+                    return new global::Resend.JsonConverters.DomainConnectLinkPurposeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Resend.DomainConnectLinkPurpose?))
+                {
+                    return new global::Resend.JsonConverters.DomainConnectLinkPurposeNullableJsonConverter();
                 }
 
                 if (typeToConvert == typeof(global::Resend.ListDomainsItemStatus))
