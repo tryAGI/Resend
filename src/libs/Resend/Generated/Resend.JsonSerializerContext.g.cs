@@ -93,6 +93,10 @@ namespace Resend
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.DomainClaimRegion), TypeInfoPropertyName = "DomainClaimRegion2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.DomainClaimBlockedReason), TypeInfoPropertyName = "DomainClaimBlockedReason2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.VerifyDomainResponse))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.DomainConnectLinkResponse))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Resend.DomainConnectLink>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.DomainConnectLink))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.DomainConnectLinkPurpose), TypeInfoPropertyName = "DomainConnectLinkPurpose2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.ListDomainsResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Resend.ListDomainsItem>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.ListDomainsItem))]
@@ -519,10 +523,6 @@ namespace Resend
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.UpdateInboxDraftOptions))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.UpdateInboxDraftResponseSuccess))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.RemoveInboxDraftResponseSuccess))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.SendInboxDraftOptions))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.SendInboxDraftResponseSuccess))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.InboxEventSource), TypeInfoPropertyName = "InboxEventSource2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.InboxEventEmailAttachment))]
     internal sealed partial class SourceGenerationContextChunk0 : global::System.Text.Json.Serialization.JsonSerializerContext
     {
     }
@@ -533,6 +533,10 @@ namespace Resend
     [global::System.Text.Json.Serialization.JsonSourceGenerationOptions(
         DefaultIgnoreCondition = global::System.Text.Json.Serialization.JsonIgnoreCondition.WhenWritingNull
     )]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.SendInboxDraftOptions))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.SendInboxDraftResponseSuccess))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.InboxEventSource), TypeInfoPropertyName = "InboxEventSource2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.InboxEventEmailAttachment))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.InboxEventEmail))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.InboxEventEmailDirection), TypeInfoPropertyName = "InboxEventEmailDirection2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Resend.InboxEventEmailAttachment>))]
@@ -606,6 +610,7 @@ namespace Resend
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.DomainClaimStatus?), TypeInfoPropertyName = "NullableDomainClaimStatus2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.DomainClaimRegion?), TypeInfoPropertyName = "NullableDomainClaimRegion2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.DomainClaimBlockedReason?), TypeInfoPropertyName = "NullableDomainClaimBlockedReason2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.DomainConnectLinkPurpose?), TypeInfoPropertyName = "NullableDomainConnectLinkPurpose2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.ListDomainsItemStatus?), TypeInfoPropertyName = "NullableListDomainsItemStatus2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.CreateApiKeyRequestPermission?), TypeInfoPropertyName = "NullableCreateApiKeyRequestPermission2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.DateTime?))]
@@ -721,6 +726,7 @@ namespace Resend
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Resend.CreateBatchEmailsResponseDataItem>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Resend.DomainRecord>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Resend.VerifyDomainOptionsScopeItem>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Resend.DomainConnectLink>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Resend.ListDomainsItem>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Resend.ApiKey>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Resend.OAuthGrant>))]
@@ -961,6 +967,10 @@ namespace Resend
                     || typeToConvert == typeof(global::Resend.DomainClaimBlockedReason)
 
                     || typeToConvert == typeof(global::Resend.DomainClaimBlockedReason?)
+
+                    || typeToConvert == typeof(global::Resend.DomainConnectLinkPurpose)
+
+                    || typeToConvert == typeof(global::Resend.DomainConnectLinkPurpose?)
 
                     || typeToConvert == typeof(global::Resend.ListDomainsItemStatus)
 
@@ -1525,6 +1535,16 @@ namespace Resend
                 if (typeToConvert == typeof(global::Resend.DomainClaimBlockedReason?))
                 {
                     return new global::Resend.JsonConverters.DomainClaimBlockedReasonNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Resend.DomainConnectLinkPurpose))
+                {
+                    return new global::Resend.JsonConverters.DomainConnectLinkPurposeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Resend.DomainConnectLinkPurpose?))
+                {
+                    return new global::Resend.JsonConverters.DomainConnectLinkPurposeNullableJsonConverter();
                 }
 
                 if (typeToConvert == typeof(global::Resend.ListDomainsItemStatus))
