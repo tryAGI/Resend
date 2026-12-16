@@ -4,20 +4,23 @@
 namespace Resend
 {
     /// <summary>
-    /// The current status of the automation.
+    /// The current status of the automation.<br/>
+    /// - `enabled`: the automation is on, and new runs start when its trigger event is received.<br/>
+    /// - `disabled`: the automation is off, and no runs start or are in progress.<br/>
+    /// - `draining`: the automation was stopped while runs were in progress. No new runs start, the running ones finish, and it becomes `disabled` when its last run ends.
     /// </summary>
     public enum AutomationStatus
     {
         /// <summary>
-        ///
+        /// the automation is off, and no runs start or are in progress.
         /// </summary>
         Disabled,
         /// <summary>
-        ///
+        /// the automation was stopped while runs were in progress. No new runs start, the running ones finish, and it becomes `disabled` when its last run ends.
         /// </summary>
         Draining,
         /// <summary>
-        ///
+        /// the automation is on, and new runs start when its trigger event is received.
         /// </summary>
         Enabled,
     }

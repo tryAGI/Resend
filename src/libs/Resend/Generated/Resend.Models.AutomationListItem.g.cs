@@ -21,7 +21,10 @@ namespace Resend
         public string? Name { get; set; }
 
         /// <summary>
-        /// The current status of the automation.
+        /// The current status of the automation.<br/>
+        /// - `enabled`: the automation is on, and new runs start when its trigger event is received.<br/>
+        /// - `disabled`: the automation is off, and no runs start or are in progress.<br/>
+        /// - `draining`: the automation was stopped while runs were in progress. No new runs start, the running ones finish, and it becomes `disabled` when its last run ends.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("status")]
         [global::System.Text.Json.Serialization.JsonConverter(typeof(global::Resend.JsonConverters.AutomationListItemStatusJsonConverter))]
@@ -59,7 +62,10 @@ namespace Resend
         /// The name of the automation.
         /// </param>
         /// <param name="status">
-        /// The current status of the automation.
+        /// The current status of the automation.<br/>
+        /// - `enabled`: the automation is on, and new runs start when its trigger event is received.<br/>
+        /// - `disabled`: the automation is off, and no runs start or are in progress.<br/>
+        /// - `draining`: the automation was stopped while runs were in progress. No new runs start, the running ones finish, and it becomes `disabled` when its last run ends.
         /// </param>
         /// <param name="createdAt">
         /// The date and time the automation was created.<br/>
