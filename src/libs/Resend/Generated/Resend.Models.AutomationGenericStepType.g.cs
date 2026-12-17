@@ -27,6 +27,10 @@ namespace Resend
         /// <summary>
         ///
         /// </summary>
+        SkipRepeats,
+        /// <summary>
+        ///
+        /// </summary>
         Trigger,
         /// <summary>
         ///
@@ -50,6 +54,7 @@ namespace Resend
                 AutomationGenericStepType.Condition => "condition",
                 AutomationGenericStepType.ContactDelete => "contact_delete",
                 AutomationGenericStepType.Delay => "delay",
+                AutomationGenericStepType.SkipRepeats => "skip_repeats",
                 AutomationGenericStepType.Trigger => "trigger",
                 AutomationGenericStepType.WaitForEvent => "wait_for_event",
                 _ => throw new global::System.ArgumentOutOfRangeException(nameof(value), value, null),
@@ -66,6 +71,7 @@ namespace Resend
                 "condition" => AutomationGenericStepType.Condition,
                 "contact_delete" => AutomationGenericStepType.ContactDelete,
                 "delay" => AutomationGenericStepType.Delay,
+                "skip_repeats" => AutomationGenericStepType.SkipRepeats,
                 "trigger" => AutomationGenericStepType.Trigger,
                 "wait_for_event" => AutomationGenericStepType.WaitForEvent,
                 _ => null,
