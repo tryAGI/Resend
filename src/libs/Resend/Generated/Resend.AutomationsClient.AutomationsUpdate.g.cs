@@ -344,7 +344,7 @@ namespace Resend
                                 retryReason: global::System.String.Empty,
                                 cancellationToken: __effectiveCancellationToken)).ConfigureAwait(false);
                 }
-                            // The body or graph is not valid, a step uses a segment, topic, contact property or template that can't be used, the graph is edited while the automation is enabled, or turning on a `disabled` or `draining` automation would make a send email step fail. Nothing changes.
+                            // The body or graph is not valid, a step uses a segment, topic, contact property or template that can't be used, the graph is edited while the automation is enabled, a step uses a step type that is not available for the team yet (such as `skip_repeats`), or turning on a `disabled` or `draining` automation would make a send email step fail. Nothing changes.
                             if ((int)__response.StatusCode == 422)
                             {
                                 string? __content_422 = null;

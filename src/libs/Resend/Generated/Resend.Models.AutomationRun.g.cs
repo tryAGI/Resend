@@ -30,7 +30,7 @@ namespace Resend
         public global::Resend.AutomationRunStatus? Status { get; set; }
 
         /// <summary>
-        /// The reason behind the run's status, for example `missing_variable` or `contact_deleted`. Only present on `failed` and `skipped` runs.<br/>
+        /// The reason behind the run's status, for example `missing_variable` for a `failed` run. A `skipped` run has the reason `contact_deleted` or `skip_repeats`. Only present on `failed` and `skipped` runs.<br/>
         /// Example: missing_variable
         /// </summary>
         /// <example>missing_variable</example>
@@ -87,7 +87,7 @@ namespace Resend
         /// The current status of the automation run. `cancelled` runs were stopped on purpose, `skipped` runs ended on their own.
         /// </param>
         /// <param name="statusReason">
-        /// The reason behind the run's status, for example `missing_variable` or `contact_deleted`. Only present on `failed` and `skipped` runs.<br/>
+        /// The reason behind the run's status, for example `missing_variable` for a `failed` run. A `skipped` run has the reason `contact_deleted` or `skip_repeats`. Only present on `failed` and `skipped` runs.<br/>
         /// Example: missing_variable
         /// </param>
         /// <param name="startedAt">
