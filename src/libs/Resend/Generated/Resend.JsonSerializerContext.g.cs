@@ -250,6 +250,8 @@ namespace Resend
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.UpdateTemplateOptions))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.UpdateTemplateResponseSuccess))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.RemoveTemplateResponseSuccess))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.RunQuotaExceededError))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.RunQuotaExceededErrorName), TypeInfoPropertyName = "RunQuotaExceededErrorName2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.ResourceInUseError))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.ResourceInUseErrorName), TypeInfoPropertyName = "ResourceInUseErrorName2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Resend.ResourceInUseErrorUsedByItem>))]
@@ -354,6 +356,7 @@ namespace Resend
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.DuplicateAutomationResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.StopAutomationResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.CancelAutomationRunResponse))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.RetryAutomationRunResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.AutomationRunStep))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.AutomationRunStepType), TypeInfoPropertyName = "AutomationRunStepType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.AutomationRun))]
@@ -520,9 +523,6 @@ namespace Resend
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.CreateInboxDraftOptions))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Resend.InboxDraftAttachmentInput>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.CreateInboxDraftResponseSuccess))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.UpdateInboxDraftOptions))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.UpdateInboxDraftResponseSuccess))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.RemoveInboxDraftResponseSuccess))]
     internal sealed partial class SourceGenerationContextChunk0 : global::System.Text.Json.Serialization.JsonSerializerContext
     {
     }
@@ -533,6 +533,9 @@ namespace Resend
     [global::System.Text.Json.Serialization.JsonSourceGenerationOptions(
         DefaultIgnoreCondition = global::System.Text.Json.Serialization.JsonIgnoreCondition.WhenWritingNull
     )]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.UpdateInboxDraftOptions))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.UpdateInboxDraftResponseSuccess))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.RemoveInboxDraftResponseSuccess))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.SendInboxDraftOptions))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.SendInboxDraftResponseSuccess))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.InboxEventSource), TypeInfoPropertyName = "InboxEventSource2")]
@@ -638,6 +641,7 @@ namespace Resend
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.OneOf<string, double?, bool?, object, global::System.Collections.Generic.IList<object>>?), TypeInfoPropertyName = "NullableOneOfStringDoubleBooleanObjectIListObject2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.TemplateStatus?), TypeInfoPropertyName = "NullableTemplateStatus2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.TemplateListItemStatus?), TypeInfoPropertyName = "NullableTemplateListItemStatus2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.RunQuotaExceededErrorName?), TypeInfoPropertyName = "NullableRunQuotaExceededErrorName2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.ResourceInUseErrorName?), TypeInfoPropertyName = "NullableResourceInUseErrorName2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.ResourceInUseErrorUsedByItemStatus?), TypeInfoPropertyName = "NullableResourceInUseErrorUsedByItemStatus2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.ValidationErrorName?), TypeInfoPropertyName = "NullableValidationErrorName2")]
@@ -1063,6 +1067,10 @@ namespace Resend
                     || typeToConvert == typeof(global::Resend.TemplateListItemStatus)
 
                     || typeToConvert == typeof(global::Resend.TemplateListItemStatus?)
+
+                    || typeToConvert == typeof(global::Resend.RunQuotaExceededErrorName)
+
+                    || typeToConvert == typeof(global::Resend.RunQuotaExceededErrorName?)
 
                     || typeToConvert == typeof(global::Resend.ResourceInUseErrorName)
 
@@ -1775,6 +1783,16 @@ namespace Resend
                 if (typeToConvert == typeof(global::Resend.TemplateListItemStatus?))
                 {
                     return new global::Resend.JsonConverters.TemplateListItemStatusNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Resend.RunQuotaExceededErrorName))
+                {
+                    return new global::Resend.JsonConverters.RunQuotaExceededErrorNameJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Resend.RunQuotaExceededErrorName?))
+                {
+                    return new global::Resend.JsonConverters.RunQuotaExceededErrorNameNullableJsonConverter();
                 }
 
                 if (typeToConvert == typeof(global::Resend.ResourceInUseErrorName))

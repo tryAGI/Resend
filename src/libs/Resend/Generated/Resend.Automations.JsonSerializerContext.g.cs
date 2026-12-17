@@ -19,6 +19,8 @@ namespace Resend
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(bool))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Guid))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(int))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.RunQuotaExceededError))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.RunQuotaExceededErrorName), TypeInfoPropertyName = "RunQuotaExceededErrorName2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.ValidationError))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.ValidationErrorName), TypeInfoPropertyName = "ValidationErrorName2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.AutomationStep), TypeInfoPropertyName = "AutomationStep2")]
@@ -61,6 +63,7 @@ namespace Resend
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.DuplicateAutomationResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.StopAutomationResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.CancelAutomationRunResponse))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.RetryAutomationRunResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.AutomationRunStep))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.AutomationRunStepType), TypeInfoPropertyName = "AutomationRunStepType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.AutomationRun))]
@@ -74,6 +77,7 @@ namespace Resend
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(bool?))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Guid?))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(int?))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.RunQuotaExceededErrorName?), TypeInfoPropertyName = "NullableRunQuotaExceededErrorName2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.ValidationErrorName?), TypeInfoPropertyName = "NullableValidationErrorName2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.AutomationStep?), TypeInfoPropertyName = "NullableAutomationStep2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.AutomationSendEmailStepType?), TypeInfoPropertyName = "NullableAutomationSendEmailStepType2")]
@@ -197,7 +201,11 @@ namespace Resend
             public override bool CanConvert(global::System.Type typeToConvert)
             {
                 return
-                    typeToConvert == typeof(global::Resend.ValidationErrorName)
+                    typeToConvert == typeof(global::Resend.RunQuotaExceededErrorName)
+
+                    || typeToConvert == typeof(global::Resend.RunQuotaExceededErrorName?)
+
+                    || typeToConvert == typeof(global::Resend.ValidationErrorName)
 
                     || typeToConvert == typeof(global::Resend.ValidationErrorName?)
 
@@ -258,6 +266,16 @@ namespace Resend
                 global::System.Type typeToConvert,
                 global::System.Text.Json.JsonSerializerOptions options)
             {
+                if (typeToConvert == typeof(global::Resend.RunQuotaExceededErrorName))
+                {
+                    return new global::Resend.JsonConverters.RunQuotaExceededErrorNameJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Resend.RunQuotaExceededErrorName?))
+                {
+                    return new global::Resend.JsonConverters.RunQuotaExceededErrorNameNullableJsonConverter();
+                }
+
                 if (typeToConvert == typeof(global::Resend.ValidationErrorName))
                 {
                     return new global::Resend.JsonConverters.ValidationErrorNameJsonConverter();
