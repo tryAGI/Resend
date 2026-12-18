@@ -27,11 +27,13 @@ namespace Resend
             };
         partial void PrepareAutomationsStopArguments(
             global::System.Net.Http.HttpClient httpClient,
-            ref global::System.Guid automationId);
+            ref global::System.Guid automationId,
+            global::Resend.StopAutomationRequest request);
         partial void PrepareAutomationsStopRequest(
             global::System.Net.Http.HttpClient httpClient,
             global::System.Net.Http.HttpRequestMessage httpRequestMessage,
-            global::System.Guid automationId);
+            global::System.Guid automationId,
+            global::Resend.StopAutomationRequest request);
         partial void ProcessAutomationsStopResponse(
             global::System.Net.Http.HttpClient httpClient,
             global::System.Net.Http.HttpResponseMessage httpResponseMessage);
@@ -42,19 +44,25 @@ namespace Resend
             ref string content);
 
         /// <summary>
-        /// Stop an automation
+        /// Stop an automation<br/>
+        /// Stops an automation so no new runs start. By default, runs in progress and runs waiting on the plan's automation run limit are cancelled. Set `drain` to `true` to let runs in progress finish instead.
         /// </summary>
         /// <param name="automationId"></param>
+        /// <param name="request"></param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
         /// <param name="cancellationToken">The token to cancel the operation with</param>
         /// <exception cref="global::Resend.ApiException"></exception>
         public async global::System.Threading.Tasks.Task<global::Resend.StopAutomationResponse> AutomationsStopAsync(
             global::System.Guid automationId,
+
+            global::Resend.StopAutomationRequest request,
             global::Resend.AutoSDKRequestOptions? requestOptions = default,
             global::System.Threading.CancellationToken cancellationToken = default)
         {
             var __response = await AutomationsStopAsResponseAsync(
                 automationId: automationId,
+
+                request: request,
                 requestOptions: requestOptions,
                 cancellationToken: cancellationToken
             ).ConfigureAwait(false);
@@ -62,22 +70,29 @@ namespace Resend
             return __response.Body;
         }
         /// <summary>
-        /// Stop an automation
+        /// Stop an automation<br/>
+        /// Stops an automation so no new runs start. By default, runs in progress and runs waiting on the plan's automation run limit are cancelled. Set `drain` to `true` to let runs in progress finish instead.
         /// </summary>
         /// <param name="automationId"></param>
+        /// <param name="request"></param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
         /// <param name="cancellationToken">The token to cancel the operation with</param>
         /// <exception cref="global::Resend.ApiException"></exception>
         public async global::System.Threading.Tasks.Task<global::Resend.AutoSDKHttpResponse<global::Resend.StopAutomationResponse>> AutomationsStopAsResponseAsync(
             global::System.Guid automationId,
+
+            global::Resend.StopAutomationRequest request,
             global::Resend.AutoSDKRequestOptions? requestOptions = default,
             global::System.Threading.CancellationToken cancellationToken = default)
         {
+            request = request ?? throw new global::System.ArgumentNullException(nameof(request));
+
             PrepareArguments(
                 client: HttpClient);
             PrepareAutomationsStopArguments(
                 httpClient: HttpClient,
-                automationId: ref automationId);
+                automationId: ref automationId,
+                request: request);
 
 
             var __authorizations = global::Resend.EndPointSecurityResolver.ResolveAuthorizations(
@@ -134,6 +149,12 @@ namespace Resend
                     __httpRequest.Headers.Add(__authorization.Name, __authorization.Value);
                 }
             }
+                            var __httpRequestContentBody = request.ToJson(JsonSerializerContext);
+                            var __httpRequestContent = new global::System.Net.Http.StringContent(
+                                content: __httpRequestContentBody,
+                                encoding: global::System.Text.Encoding.UTF8,
+                                mediaType: "application/json");
+                            __httpRequest.Content = __httpRequestContent;
                 global::Resend.AutoSDKRequestOptionsSupport.ApplyHeaders(
                     request: __httpRequest,
                     clientHeaders: Options.Headers,
@@ -145,7 +166,8 @@ namespace Resend
                 PrepareAutomationsStopRequest(
                     httpClient: HttpClient,
                     httpRequestMessage: __httpRequest,
-                    automationId: automationId);
+                    automationId: automationId,
+                    request: request);
 
                 return __httpRequest;
             }
@@ -324,6 +346,43 @@ namespace Resend
                                 retryReason: global::System.String.Empty,
                                 cancellationToken: __effectiveCancellationToken)).ConfigureAwait(false);
                 }
+                            // The request body is invalid. Nothing changes.
+                            if ((int)__response.StatusCode == 422)
+                            {
+                                string? __content_422 = null;
+                                global::System.Exception? __exception_422 = null;
+                                global::Resend.ValidationError? __value_422 = null;
+                                try
+                                {
+                                    if (__effectiveReadResponseAsString)
+                                    {
+                                        __content_422 = await __response.Content.ReadAsStringAsync(__effectiveCancellationToken).ConfigureAwait(false);
+                                        __value_422 = __content_422 is not { Length: > 0 } ? null : global::Resend.ValidationError.FromJson(__content_422, JsonSerializerContext);
+                                    }
+                                    else
+                                    {
+                                        __content_422 = await __response.Content.ReadAsStringAsync(__effectiveCancellationToken).ConfigureAwait(false);
+
+                                        __value_422 = __content_422 is not { Length: > 0 } ? null : global::Resend.ValidationError.FromJson(__content_422, JsonSerializerContext);
+                                    }
+                                }
+                                catch (global::System.Exception __ex)
+                                {
+                                    __exception_422 = __ex;
+                                }
+
+
+                                throw global::Resend.ApiException<global::Resend.ValidationError>.Create(
+                                    statusCode: __response.StatusCode,
+                                    message: __content_422 is { Length: > 0 } ? __content_422 : __response.ReasonPhrase ?? string.Empty,
+                                    innerException: __exception_422,
+                                    responseBody: __content_422,
+                                    responseObject: __value_422,
+                                    responseHeaders: global::System.Linq.Enumerable.ToDictionary(
+                                        __response.Headers,
+                                        h => h.Key,
+                                        h => h.Value));
+                            }
 
                             if (__effectiveReadResponseAsString)
                             {
@@ -419,6 +478,37 @@ namespace Resend
             {
                 __httpRequest?.Dispose();
             }
+        }
+        /// <summary>
+        /// Stop an automation<br/>
+        /// Stops an automation so no new runs start. By default, runs in progress and runs waiting on the plan's automation run limit are cancelled. Set `drain` to `true` to let runs in progress finish instead.
+        /// </summary>
+        /// <param name="automationId"></param>
+        /// <param name="drain">
+        /// How to handle runs in progress.<br/>
+        /// - `false`: the automation becomes `disabled`. Runs in progress and runs waiting on the plan's automation run limit are cancelled.<br/>
+        /// - `true`: no new runs start and runs in progress finish. The automation becomes `draining`, then `disabled` when its last run ends. If no run is in progress, it becomes `disabled` right away.<br/>
+        /// Default Value: false
+        /// </param>
+        /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
+        /// <param name="cancellationToken">The token to cancel the operation with</param>
+        /// <exception cref="global::System.InvalidOperationException"></exception>
+        public async global::System.Threading.Tasks.Task<global::Resend.StopAutomationResponse> AutomationsStopAsync(
+            global::System.Guid automationId,
+            bool? drain = default,
+            global::Resend.AutoSDKRequestOptions? requestOptions = default,
+            global::System.Threading.CancellationToken cancellationToken = default)
+        {
+            var __request = new global::Resend.StopAutomationRequest
+            {
+                Drain = drain,
+            };
+
+            return await AutomationsStopAsync(
+                automationId: automationId,
+                request: __request,
+                requestOptions: requestOptions,
+                cancellationToken: cancellationToken).ConfigureAwait(false);
         }
     }
 }

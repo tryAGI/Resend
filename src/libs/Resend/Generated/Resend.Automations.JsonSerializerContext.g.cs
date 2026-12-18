@@ -61,7 +61,9 @@ namespace Resend
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.PatchAutomationResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.DeleteAutomationResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.DuplicateAutomationResponse))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.StopAutomationRequest))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.StopAutomationResponse))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.StopAutomationResponseStatus), TypeInfoPropertyName = "StopAutomationResponseStatus2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.CancelAutomationRunResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.RetryAutomationRunResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.AutomationRunStep))]
@@ -93,6 +95,7 @@ namespace Resend
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.AutomationStatus?), TypeInfoPropertyName = "NullableAutomationStatus2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.AutomationListItemStatus?), TypeInfoPropertyName = "NullableAutomationListItemStatus2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.PatchAutomationRequestStatus?), TypeInfoPropertyName = "NullablePatchAutomationRequestStatus2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.StopAutomationResponseStatus?), TypeInfoPropertyName = "NullableStopAutomationResponseStatus2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.AutomationRunStepType?), TypeInfoPropertyName = "NullableAutomationRunStepType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.AutomationRunStatus?), TypeInfoPropertyName = "NullableAutomationRunStatus2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.AutomationRunListItemStatus?), TypeInfoPropertyName = "NullableAutomationRunListItemStatus2")]
@@ -245,6 +248,10 @@ namespace Resend
 
                     || typeToConvert == typeof(global::Resend.PatchAutomationRequestStatus?)
 
+                    || typeToConvert == typeof(global::Resend.StopAutomationResponseStatus)
+
+                    || typeToConvert == typeof(global::Resend.StopAutomationResponseStatus?)
+
                     || typeToConvert == typeof(global::Resend.AutomationRunStepType)
 
                     || typeToConvert == typeof(global::Resend.AutomationRunStepType?)
@@ -374,6 +381,16 @@ namespace Resend
                 if (typeToConvert == typeof(global::Resend.PatchAutomationRequestStatus?))
                 {
                     return new global::Resend.JsonConverters.PatchAutomationRequestStatusNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Resend.StopAutomationResponseStatus))
+                {
+                    return new global::Resend.JsonConverters.StopAutomationResponseStatusJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Resend.StopAutomationResponseStatus?))
+                {
+                    return new global::Resend.JsonConverters.StopAutomationResponseStatusNullableJsonConverter();
                 }
 
                 if (typeToConvert == typeof(global::Resend.AutomationRunStepType))
