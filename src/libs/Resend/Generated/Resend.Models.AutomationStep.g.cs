@@ -84,7 +84,7 @@ namespace Resend
             : throw new global::System.InvalidOperationException($"Expected union variant 'ContactUpdate' but the value was {ToString()}.");
 
         /// <summary>
-        /// A `trigger`, `delay`, `wait_for_event`, `condition`, `contact_delete`, `add_to_segment` or `skip_repeats` step.
+        /// A `trigger`, `delay`, `wait_for_event`, `condition`, `contact_delete`, `add_to_segment`, `skip_repeats` or `topic_update` step.
         /// </summary>
 #if NET6_0_OR_GREATER
         public global::Resend.AutomationGenericStep? Generic { get; init; }
