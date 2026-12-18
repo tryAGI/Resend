@@ -354,7 +354,9 @@ namespace Resend
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.PatchAutomationResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.DeleteAutomationResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.DuplicateAutomationResponse))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.StopAutomationRequest))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.StopAutomationResponse))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.StopAutomationResponseStatus), TypeInfoPropertyName = "StopAutomationResponseStatus2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.CancelAutomationRunResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.RetryAutomationRunResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.AutomationRunStep))]
@@ -521,8 +523,6 @@ namespace Resend
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.ListInboxDraftsResponseSuccess))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Resend.InboxDraftListItem>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.CreateInboxDraftOptions))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Resend.InboxDraftAttachmentInput>))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.CreateInboxDraftResponseSuccess))]
     internal sealed partial class SourceGenerationContextChunk0 : global::System.Text.Json.Serialization.JsonSerializerContext
     {
     }
@@ -533,6 +533,8 @@ namespace Resend
     [global::System.Text.Json.Serialization.JsonSourceGenerationOptions(
         DefaultIgnoreCondition = global::System.Text.Json.Serialization.JsonIgnoreCondition.WhenWritingNull
     )]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Resend.InboxDraftAttachmentInput>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.CreateInboxDraftResponseSuccess))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.UpdateInboxDraftOptions))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.UpdateInboxDraftResponseSuccess))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.RemoveInboxDraftResponseSuccess))]
@@ -672,6 +674,7 @@ namespace Resend
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.AutomationStatus?), TypeInfoPropertyName = "NullableAutomationStatus2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.AutomationListItemStatus?), TypeInfoPropertyName = "NullableAutomationListItemStatus2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.PatchAutomationRequestStatus?), TypeInfoPropertyName = "NullablePatchAutomationRequestStatus2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.StopAutomationResponseStatus?), TypeInfoPropertyName = "NullableStopAutomationResponseStatus2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.AutomationRunStepType?), TypeInfoPropertyName = "NullableAutomationRunStepType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.AutomationRunStatus?), TypeInfoPropertyName = "NullableAutomationRunStatus2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.AutomationRunListItemStatus?), TypeInfoPropertyName = "NullableAutomationRunListItemStatus2")]
@@ -1167,6 +1170,10 @@ namespace Resend
                     || typeToConvert == typeof(global::Resend.PatchAutomationRequestStatus)
 
                     || typeToConvert == typeof(global::Resend.PatchAutomationRequestStatus?)
+
+                    || typeToConvert == typeof(global::Resend.StopAutomationResponseStatus)
+
+                    || typeToConvert == typeof(global::Resend.StopAutomationResponseStatus?)
 
                     || typeToConvert == typeof(global::Resend.AutomationRunStepType)
 
@@ -2033,6 +2040,16 @@ namespace Resend
                 if (typeToConvert == typeof(global::Resend.PatchAutomationRequestStatus?))
                 {
                     return new global::Resend.JsonConverters.PatchAutomationRequestStatusNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Resend.StopAutomationResponseStatus))
+                {
+                    return new global::Resend.JsonConverters.StopAutomationResponseStatusJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Resend.StopAutomationResponseStatus?))
+                {
+                    return new global::Resend.JsonConverters.StopAutomationResponseStatusNullableJsonConverter();
                 }
 
                 if (typeToConvert == typeof(global::Resend.AutomationRunStepType))

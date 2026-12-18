@@ -24,11 +24,14 @@ namespace Resend
 
         /// <summary>
         /// The status of the automation after stopping.<br/>
+        /// - `disabled`: the automation is off and no runs are in progress.<br/>
+        /// - `draining`: `drain` was `true` and runs are still in progress. No new runs start, and the automation becomes `disabled` when its last run ends.<br/>
         /// Example: disabled
         /// </summary>
         /// <example>disabled</example>
         [global::System.Text.Json.Serialization.JsonPropertyName("status")]
-        public string? Status { get; set; }
+        [global::System.Text.Json.Serialization.JsonConverter(typeof(global::Resend.JsonConverters.StopAutomationResponseStatusJsonConverter))]
+        public global::Resend.StopAutomationResponseStatus? Status { get; set; }
 
         /// <summary>
         /// Additional properties that are not explicitly defined in the schema
@@ -48,6 +51,8 @@ namespace Resend
         /// </param>
         /// <param name="status">
         /// The status of the automation after stopping.<br/>
+        /// - `disabled`: the automation is off and no runs are in progress.<br/>
+        /// - `draining`: `drain` was `true` and runs are still in progress. No new runs start, and the automation becomes `disabled` when its last run ends.<br/>
         /// Example: disabled
         /// </param>
 #if NET7_0_OR_GREATER
@@ -56,7 +61,7 @@ namespace Resend
         public StopAutomationResponse(
             string? @object,
             string? id,
-            string? status)
+            global::Resend.StopAutomationResponseStatus? status)
         {
             this.Object = @object;
             this.Id = id;
