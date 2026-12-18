@@ -39,6 +39,10 @@ namespace Resend
         /// <summary>
         ///
         /// </summary>
+        TopicUpdate,
+        /// <summary>
+        ///
+        /// </summary>
         Trigger,
         /// <summary>
         ///
@@ -65,6 +69,7 @@ namespace Resend
                 AutomationRunStepType.Delay => "delay",
                 AutomationRunStepType.SendEmail => "send_email",
                 AutomationRunStepType.SkipRepeats => "skip_repeats",
+                AutomationRunStepType.TopicUpdate => "topic_update",
                 AutomationRunStepType.Trigger => "trigger",
                 AutomationRunStepType.WaitForEvent => "wait_for_event",
                 _ => throw new global::System.ArgumentOutOfRangeException(nameof(value), value, null),
@@ -84,6 +89,7 @@ namespace Resend
                 "delay" => AutomationRunStepType.Delay,
                 "send_email" => AutomationRunStepType.SendEmail,
                 "skip_repeats" => AutomationRunStepType.SkipRepeats,
+                "topic_update" => AutomationRunStepType.TopicUpdate,
                 "trigger" => AutomationRunStepType.Trigger,
                 "wait_for_event" => AutomationRunStepType.WaitForEvent,
                 _ => null,
