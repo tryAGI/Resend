@@ -344,7 +344,7 @@ namespace Resend
                                 retryReason: global::System.String.Empty,
                                 cancellationToken: __effectiveCancellationToken)).ConfigureAwait(false);
                 }
-                            // The body or graph is not valid, a step uses a segment, topic, contact property or template that can't be used, the graph is edited while the automation is enabled, a step uses a step type that is not available for the team yet (such as `skip_repeats`), or turning on a `disabled` or `draining` automation would make a send email step fail. Nothing changes.
+                            // The body or graph is not valid, a step uses a segment, topic, contact property or template that can't be used, the graph is edited while the automation is enabled, a step uses a step type that is not available for the team yet (such as `skip_repeats`), or the automation can't be enabled. Enabling a `disabled` or `draining` automation fails when it has no steps, has no trigger step, has a trigger that is not connected to a step, or has a step that is not valid, such as a send email step whose template is not published. For a step, the message starts with `Step "<key>":`. Nothing is published and the status does not change.
                             if ((int)__response.StatusCode == 422)
                             {
                                 string? __content_422 = null;
@@ -376,6 +376,43 @@ namespace Resend
                                     innerException: __exception_422,
                                     responseBody: __content_422,
                                     responseObject: __value_422,
+                                    responseHeaders: global::System.Linq.Enumerable.ToDictionary(
+                                        __response.Headers,
+                                        h => h.Key,
+                                        h => h.Value));
+                            }
+                            // The automation changed while it was being enabled. Nothing is published and the status does not change. Try again.
+                            if ((int)__response.StatusCode == 409)
+                            {
+                                string? __content_409 = null;
+                                global::System.Exception? __exception_409 = null;
+                                global::Resend.ResourceLockedError? __value_409 = null;
+                                try
+                                {
+                                    if (__effectiveReadResponseAsString)
+                                    {
+                                        __content_409 = await __response.Content.ReadAsStringAsync(__effectiveCancellationToken).ConfigureAwait(false);
+                                        __value_409 = __content_409 is not { Length: > 0 } ? null : global::Resend.ResourceLockedError.FromJson(__content_409, JsonSerializerContext);
+                                    }
+                                    else
+                                    {
+                                        __content_409 = await __response.Content.ReadAsStringAsync(__effectiveCancellationToken).ConfigureAwait(false);
+
+                                        __value_409 = __content_409 is not { Length: > 0 } ? null : global::Resend.ResourceLockedError.FromJson(__content_409, JsonSerializerContext);
+                                    }
+                                }
+                                catch (global::System.Exception __ex)
+                                {
+                                    __exception_409 = __ex;
+                                }
+
+
+                                throw global::Resend.ApiException<global::Resend.ResourceLockedError>.Create(
+                                    statusCode: __response.StatusCode,
+                                    message: __content_409 is { Length: > 0 } ? __content_409 : __response.ReasonPhrase ?? string.Empty,
+                                    innerException: __exception_409,
+                                    responseBody: __content_409,
+                                    responseObject: __value_409,
                                     responseHeaders: global::System.Linq.Enumerable.ToDictionary(
                                         __response.Headers,
                                         h => h.Key,
@@ -485,7 +522,7 @@ namespace Resend
         /// The name of the automation.
         /// </param>
         /// <param name="status">
-        /// The status of the automation. Setting `enabled` checks the send email steps first.
+        /// The status of the automation. Setting `enabled` on a `disabled` or `draining` automation checks and publishes its latest workflow, including any unpublished draft, then turns it on. Setting `enabled` on an automation that is already `enabled` with a published workflow changes nothing, and an unpublished draft stays unpublished.
         /// </param>
         /// <param name="steps">
         /// The steps that compose the automation workflow. Must be provided together with `connections`.

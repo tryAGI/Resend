@@ -4,7 +4,7 @@
 namespace Resend
 {
     /// <summary>
-    /// At least one of `name`, `status`, or `steps` and `connections` must be provided. When updating the workflow graph, both `steps` and `connections` must be provided together.
+    /// At least one of `name`, `status`, or `steps` and `connections` must be provided. When updating the workflow graph, both `steps` and `connections` must be provided together. Sending `steps` and `connections` replaces the workflow, including any unpublished draft.
     /// </summary>
     public sealed partial class PatchAutomationRequest
     {
@@ -15,7 +15,7 @@ namespace Resend
         public string? Name { get; set; }
 
         /// <summary>
-        /// The status of the automation. Setting `enabled` checks the send email steps first.
+        /// The status of the automation. Setting `enabled` on a `disabled` or `draining` automation checks and publishes its latest workflow, including any unpublished draft, then turns it on. Setting `enabled` on an automation that is already `enabled` with a published workflow changes nothing, and an unpublished draft stays unpublished.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("status")]
         [global::System.Text.Json.Serialization.JsonConverter(typeof(global::Resend.JsonConverters.PatchAutomationRequestStatusJsonConverter))]
@@ -46,7 +46,7 @@ namespace Resend
         /// The name of the automation.
         /// </param>
         /// <param name="status">
-        /// The status of the automation. Setting `enabled` checks the send email steps first.
+        /// The status of the automation. Setting `enabled` on a `disabled` or `draining` automation checks and publishes its latest workflow, including any unpublished draft, then turns it on. Setting `enabled` on an automation that is already `enabled` with a published workflow changes nothing, and an unpublished draft stays unpublished.
         /// </param>
         /// <param name="steps">
         /// The steps that compose the automation workflow. Must be provided together with `connections`.

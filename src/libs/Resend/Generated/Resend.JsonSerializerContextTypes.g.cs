@@ -950,1287 +950,1295 @@ namespace Resend
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.ValidationError? Type228 { get; set; }
+        public global::Resend.ResourceLockedError? Type228 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.ValidationErrorName? Type229 { get; set; }
+        public global::Resend.ResourceLockedErrorName? Type229 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.PublishTemplateResponseSuccess? Type230 { get; set; }
+        public global::Resend.ValidationError? Type230 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.DuplicateTemplateResponseSuccess? Type231 { get; set; }
+        public global::Resend.ValidationErrorName? Type231 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.CreateSegmentOptions? Type232 { get; set; }
+        public global::Resend.PublishTemplateResponseSuccess? Type232 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.CreateSegmentResponseSuccess? Type233 { get; set; }
+        public global::Resend.DuplicateTemplateResponseSuccess? Type233 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.GetSegmentResponseSuccess? Type234 { get; set; }
+        public global::Resend.CreateSegmentOptions? Type234 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.UpdateSegmentOptions? Type235 { get; set; }
+        public global::Resend.CreateSegmentResponseSuccess? Type235 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.UpdateSegmentResponseSuccess? Type236 { get; set; }
+        public global::Resend.GetSegmentResponseSuccess? Type236 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.ListSegmentsResponseSuccess? Type237 { get; set; }
+        public global::Resend.UpdateSegmentOptions? Type237 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Resend.ListSegmentsResponseSuccessDataItem>? Type238 { get; set; }
+        public global::Resend.UpdateSegmentResponseSuccess? Type238 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.ListSegmentsResponseSuccessDataItem? Type239 { get; set; }
+        public global::Resend.ListSegmentsResponseSuccess? Type239 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.RemoveSegmentResponseSuccess? Type240 { get; set; }
+        public global::System.Collections.Generic.IList<global::Resend.ListSegmentsResponseSuccessDataItem>? Type240 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.CreateTopicOptions? Type241 { get; set; }
+        public global::Resend.ListSegmentsResponseSuccessDataItem? Type241 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.CreateTopicOptionsDefaultSubscription? Type242 { get; set; }
+        public global::Resend.RemoveSegmentResponseSuccess? Type242 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.CreateTopicOptionsVisibility? Type243 { get; set; }
+        public global::Resend.CreateTopicOptions? Type243 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.CreateTopicResponseSuccess? Type244 { get; set; }
+        public global::Resend.CreateTopicOptionsDefaultSubscription? Type244 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.GetTopicResponseSuccess? Type245 { get; set; }
+        public global::Resend.CreateTopicOptionsVisibility? Type245 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.GetTopicResponseSuccessDefaultSubscription? Type246 { get; set; }
+        public global::Resend.CreateTopicResponseSuccess? Type246 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.GetTopicResponseSuccessVisibility? Type247 { get; set; }
+        public global::Resend.GetTopicResponseSuccess? Type247 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.ListTopicsResponseSuccess? Type248 { get; set; }
+        public global::Resend.GetTopicResponseSuccessDefaultSubscription? Type248 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Resend.ListTopicsResponseSuccessDataItem>? Type249 { get; set; }
+        public global::Resend.GetTopicResponseSuccessVisibility? Type249 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.ListTopicsResponseSuccessDataItem? Type250 { get; set; }
+        public global::Resend.ListTopicsResponseSuccess? Type250 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.ListTopicsResponseSuccessDataItemDefaultSubscription? Type251 { get; set; }
+        public global::System.Collections.Generic.IList<global::Resend.ListTopicsResponseSuccessDataItem>? Type251 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.ListTopicsResponseSuccessDataItemVisibility? Type252 { get; set; }
+        public global::Resend.ListTopicsResponseSuccessDataItem? Type252 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.UpdateTopicOptions? Type253 { get; set; }
+        public global::Resend.ListTopicsResponseSuccessDataItemDefaultSubscription? Type253 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.UpdateTopicOptionsVisibility? Type254 { get; set; }
+        public global::Resend.ListTopicsResponseSuccessDataItemVisibility? Type254 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.UpdateTopicResponseSuccess? Type255 { get; set; }
+        public global::Resend.UpdateTopicOptions? Type255 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.RemoveTopicResponseSuccess? Type256 { get; set; }
+        public global::Resend.UpdateTopicOptionsVisibility? Type256 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.CreateContactPropertyOptions? Type257 { get; set; }
+        public global::Resend.UpdateTopicResponseSuccess? Type257 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.CreateContactPropertyOptionsType? Type258 { get; set; }
+        public global::Resend.RemoveTopicResponseSuccess? Type258 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.OneOf<string, double?, bool?>? Type259 { get; set; }
+        public global::Resend.CreateContactPropertyOptions? Type259 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.CreateContactPropertyResponseSuccess? Type260 { get; set; }
+        public global::Resend.CreateContactPropertyOptionsType? Type260 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.GetContactPropertyResponseSuccess? Type261 { get; set; }
+        public global::Resend.OneOf<string, double?, bool?>? Type261 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.ListContactPropertiesResponseSuccess? Type262 { get; set; }
+        public global::Resend.CreateContactPropertyResponseSuccess? Type262 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Resend.ListContactPropertiesResponseSuccessDataItem>? Type263 { get; set; }
+        public global::Resend.GetContactPropertyResponseSuccess? Type263 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.ListContactPropertiesResponseSuccessDataItem? Type264 { get; set; }
+        public global::Resend.ListContactPropertiesResponseSuccess? Type264 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.UpdateContactPropertyOptions? Type265 { get; set; }
+        public global::System.Collections.Generic.IList<global::Resend.ListContactPropertiesResponseSuccessDataItem>? Type265 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.UpdateContactPropertyResponseSuccess? Type266 { get; set; }
+        public global::Resend.ListContactPropertiesResponseSuccessDataItem? Type266 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.RemoveContactPropertyResponseSuccess? Type267 { get; set; }
+        public global::Resend.UpdateContactPropertyOptions? Type267 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.AddContactToSegmentResponseSuccess? Type268 { get; set; }
+        public global::Resend.UpdateContactPropertyResponseSuccess? Type268 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.ListContactSegmentsResponseSuccess? Type269 { get; set; }
+        public global::Resend.RemoveContactPropertyResponseSuccess? Type269 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Resend.ListContactSegmentsResponseSuccessDataItem>? Type270 { get; set; }
+        public global::Resend.AddContactToSegmentResponseSuccess? Type270 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.ListContactSegmentsResponseSuccessDataItem? Type271 { get; set; }
+        public global::Resend.ListContactSegmentsResponseSuccess? Type271 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.RemoveContactFromSegmentResponseSuccess? Type272 { get; set; }
+        public global::System.Collections.Generic.IList<global::Resend.ListContactSegmentsResponseSuccessDataItem>? Type272 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.GetContactTopicsResponseSuccess? Type273 { get; set; }
+        public global::Resend.ListContactSegmentsResponseSuccessDataItem? Type273 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Resend.GetContactTopicsResponseSuccessDataItem>? Type274 { get; set; }
+        public global::Resend.RemoveContactFromSegmentResponseSuccess? Type274 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.GetContactTopicsResponseSuccessDataItem? Type275 { get; set; }
+        public global::Resend.GetContactTopicsResponseSuccess? Type275 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.GetContactTopicsResponseSuccessDataItemSubscription? Type276 { get; set; }
+        public global::System.Collections.Generic.IList<global::Resend.GetContactTopicsResponseSuccessDataItem>? Type276 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Resend.UpdateContactTopicsOption>? Type277 { get; set; }
+        public global::Resend.GetContactTopicsResponseSuccessDataItem? Type277 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.UpdateContactTopicsOption? Type278 { get; set; }
+        public global::Resend.GetContactTopicsResponseSuccessDataItemSubscription? Type278 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.UpdateContactTopicsOptionSubscription? Type279 { get; set; }
+        public global::System.Collections.Generic.IList<global::Resend.UpdateContactTopicsOption>? Type279 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.UpdateContactTopicsResponseSuccess? Type280 { get; set; }
+        public global::Resend.UpdateContactTopicsOption? Type280 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.LogSummary? Type281 { get; set; }
+        public global::Resend.UpdateContactTopicsOptionSubscription? Type281 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.LogSummaryMethod? Type282 { get; set; }
+        public global::Resend.UpdateContactTopicsResponseSuccess? Type282 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.Log? Type283 { get; set; }
+        public global::Resend.LogSummary? Type283 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.LogMethod? Type284 { get; set; }
+        public global::Resend.LogSummaryMethod? Type284 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.ListLogsResponse? Type285 { get; set; }
+        public global::Resend.Log? Type285 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Resend.LogSummary>? Type286 { get; set; }
+        public global::Resend.LogMethod? Type286 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.AutomationStep? Type287 { get; set; }
+        public global::Resend.ListLogsResponse? Type287 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.AutomationSendEmailStep? Type288 { get; set; }
+        public global::System.Collections.Generic.IList<global::Resend.LogSummary>? Type288 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.AutomationContactUpdateStep? Type289 { get; set; }
+        public global::Resend.AutomationStep? Type289 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.AutomationGenericStep? Type290 { get; set; }
+        public global::Resend.AutomationSendEmailStep? Type290 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.AutomationSendEmailStepType? Type291 { get; set; }
+        public global::Resend.AutomationContactUpdateStep? Type291 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.AutomationSendEmailStepConfig? Type292 { get; set; }
+        public global::Resend.AutomationGenericStep? Type292 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.AutomationContactUpdateStepType? Type293 { get; set; }
+        public global::Resend.AutomationSendEmailStepType? Type293 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.AutomationContactUpdateStepConfig? Type294 { get; set; }
+        public global::Resend.AutomationSendEmailStepConfig? Type294 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.AutomationGenericStepType? Type295 { get; set; }
+        public global::Resend.AutomationContactUpdateStepType? Type295 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.VariableRef? Type296 { get; set; }
+        public global::Resend.AutomationContactUpdateStepConfig? Type296 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.TemplateVariableValue? Type297 { get; set; }
+        public global::Resend.AutomationGenericStepType? Type297 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Resend.OneOf<string, global::System.Collections.Generic.Dictionary<string, string>>>? Type298 { get; set; }
+        public global::Resend.VariableRef? Type298 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.OneOf<string, global::System.Collections.Generic.Dictionary<string, string>>? Type299 { get; set; }
+        public global::Resend.TemplateVariableValue? Type299 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.AutomationSendEmailStepConfigTemplate? Type300 { get; set; }
+        public global::System.Collections.Generic.IList<global::Resend.OneOf<string, global::System.Collections.Generic.Dictionary<string, string>>>? Type300 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.Dictionary<string, global::Resend.TemplateVariableValue>? Type301 { get; set; }
+        public global::Resend.OneOf<string, global::System.Collections.Generic.Dictionary<string, string>>? Type301 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.OneOf<string, global::Resend.VariableRef>? Type302 { get; set; }
+        public global::Resend.AutomationSendEmailStepConfigTemplate? Type302 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.OneOf<bool?, global::Resend.VariableRef>? Type303 { get; set; }
+        public global::System.Collections.Generic.Dictionary<string, global::Resend.TemplateVariableValue>? Type303 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.AutomationStepResponse? Type304 { get; set; }
+        public global::Resend.OneOf<string, global::Resend.VariableRef>? Type304 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.AutomationStepResponseType? Type305 { get; set; }
+        public global::Resend.OneOf<bool?, global::Resend.VariableRef>? Type305 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.AutomationConnection? Type306 { get; set; }
+        public global::Resend.AutomationStepResponse? Type306 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.AutomationConnectionType? Type307 { get; set; }
+        public global::Resend.AutomationStepResponseType? Type307 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.CreateAutomationRequest? Type308 { get; set; }
+        public global::Resend.AutomationConnection? Type308 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.CreateAutomationRequestStatus? Type309 { get; set; }
+        public global::Resend.AutomationConnectionType? Type309 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Resend.AutomationStep>? Type310 { get; set; }
+        public global::Resend.CreateAutomationRequest? Type310 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Resend.AutomationConnection>? Type311 { get; set; }
+        public global::Resend.CreateAutomationRequestStatus? Type311 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.CreateAutomationResponse? Type312 { get; set; }
+        public global::System.Collections.Generic.IList<global::Resend.AutomationStep>? Type312 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.Automation? Type313 { get; set; }
+        public global::System.Collections.Generic.IList<global::Resend.AutomationConnection>? Type313 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.AutomationStatus? Type314 { get; set; }
+        public global::Resend.CreateAutomationResponse? Type314 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Resend.AutomationStepResponse>? Type315 { get; set; }
+        public global::Resend.Automation? Type315 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.AutomationListItem? Type316 { get; set; }
+        public global::Resend.AutomationStatus? Type316 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.AutomationListItemStatus? Type317 { get; set; }
+        public global::System.Collections.Generic.IList<global::Resend.AutomationStepResponse>? Type317 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.ListAutomationsResponse? Type318 { get; set; }
+        public global::Resend.AutomationListItem? Type318 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Resend.AutomationListItem>? Type319 { get; set; }
+        public global::Resend.AutomationListItemStatus? Type319 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.PatchAutomationRequest? Type320 { get; set; }
+        public global::Resend.ListAutomationsResponse? Type320 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.PatchAutomationRequestStatus? Type321 { get; set; }
+        public global::System.Collections.Generic.IList<global::Resend.AutomationListItem>? Type321 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.PatchAutomationResponse? Type322 { get; set; }
+        public global::Resend.PatchAutomationRequest? Type322 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.DeleteAutomationResponse? Type323 { get; set; }
+        public global::Resend.PatchAutomationRequestStatus? Type323 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.DuplicateAutomationResponse? Type324 { get; set; }
+        public global::Resend.PatchAutomationResponse? Type324 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.StopAutomationRequest? Type325 { get; set; }
+        public global::Resend.DeleteAutomationResponse? Type325 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.StopAutomationResponse? Type326 { get; set; }
+        public global::Resend.DuplicateAutomationResponse? Type326 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.StopAutomationResponseStatus? Type327 { get; set; }
+        public global::Resend.StopAutomationRequest? Type327 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.CancelAutomationRunResponse? Type328 { get; set; }
+        public global::Resend.StopAutomationResponse? Type328 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.RetryAutomationRunResponse? Type329 { get; set; }
+        public global::Resend.StopAutomationResponseStatus? Type329 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.AutomationRunStep? Type330 { get; set; }
+        public global::Resend.CancelAutomationRunResponse? Type330 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.AutomationRunStepType? Type331 { get; set; }
+        public global::Resend.RetryAutomationRunResponse? Type331 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.AutomationRun? Type332 { get; set; }
+        public global::Resend.AutomationRunStep? Type332 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.AutomationRunStatus? Type333 { get; set; }
+        public global::Resend.AutomationRunStepType? Type333 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Resend.AutomationRunStep>? Type334 { get; set; }
+        public global::Resend.AutomationRun? Type334 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.AutomationRunListItem? Type335 { get; set; }
+        public global::Resend.AutomationRunStatus? Type335 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.AutomationRunListItemStatus? Type336 { get; set; }
+        public global::System.Collections.Generic.IList<global::Resend.AutomationRunStep>? Type336 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.ListAutomationRunsResponse? Type337 { get; set; }
+        public global::Resend.AutomationRunListItem? Type337 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Resend.AutomationRunListItem>? Type338 { get; set; }
+        public global::Resend.AutomationRunListItemStatus? Type338 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.Event? Type339 { get; set; }
+        public global::Resend.ListAutomationRunsResponse? Type339 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.EventSummary? Type340 { get; set; }
+        public global::System.Collections.Generic.IList<global::Resend.AutomationRunListItem>? Type340 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.CreateEventRequest? Type341 { get; set; }
+        public global::Resend.Event? Type341 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.CreateEventResponse? Type342 { get; set; }
+        public global::Resend.EventSummary? Type342 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.ListEventsResponse? Type343 { get; set; }
+        public global::Resend.CreateEventRequest? Type343 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Resend.EventSummary>? Type344 { get; set; }
+        public global::Resend.CreateEventResponse? Type344 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.UpdateEventRequest? Type345 { get; set; }
+        public global::Resend.ListEventsResponse? Type345 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.UpdateEventResponse? Type346 { get; set; }
+        public global::System.Collections.Generic.IList<global::Resend.EventSummary>? Type346 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.RemoveEventResponse? Type347 { get; set; }
+        public global::Resend.UpdateEventRequest? Type347 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.SendEventRequest? Type348 { get; set; }
+        public global::Resend.UpdateEventResponse? Type348 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.SendEventResponse? Type349 { get; set; }
+        public global::Resend.RemoveEventResponse? Type349 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.WebhookEventBounce? Type350 { get; set; }
+        public global::Resend.SendEventRequest? Type350 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.WebhookEventBounceSubType? Type351 { get; set; }
+        public global::Resend.SendEventResponse? Type351 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.WebhookEventBounceType? Type352 { get; set; }
+        public global::Resend.WebhookEventBounce? Type352 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.WebhookEventClick? Type353 { get; set; }
+        public global::Resend.WebhookEventBounceSubType? Type353 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.WebhookEventFailed? Type354 { get; set; }
+        public global::Resend.WebhookEventBounceType? Type354 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.WebhookEventSuppressed? Type355 { get; set; }
+        public global::Resend.WebhookEventClick? Type355 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.WebhookEventSuppressedReason? Type356 { get; set; }
+        public global::Resend.WebhookEventFailed? Type356 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.WebhookEventSuppressedType? Type357 { get; set; }
+        public global::Resend.WebhookEventSuppressed? Type357 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.WebhookEventAttachment? Type358 { get; set; }
+        public global::Resend.WebhookEventSuppressedReason? Type358 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.WebhookDomainRecord? Type359 { get; set; }
+        public global::Resend.WebhookEventSuppressedType? Type359 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.WebhookDomainRecordRecord? Type360 { get; set; }
+        public global::Resend.WebhookEventAttachment? Type360 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.WebhookDomainRecordType? Type361 { get; set; }
+        public global::Resend.WebhookDomainRecord? Type361 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.WebhookDomainRecordStatus? Type362 { get; set; }
+        public global::Resend.WebhookDomainRecordRecord? Type362 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.OutboundEmailEventData? Type363 { get; set; }
+        public global::Resend.WebhookDomainRecordType? Type363 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Resend.OutboundEmailEventDataHeader>? Type364 { get; set; }
+        public global::Resend.WebhookDomainRecordStatus? Type364 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.OutboundEmailEventDataHeader? Type365 { get; set; }
+        public global::Resend.OutboundEmailEventData? Type365 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.EmailBouncedEventData? Type366 { get; set; }
+        public global::System.Collections.Generic.IList<global::Resend.OutboundEmailEventDataHeader>? Type366 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.EmailBouncedEventDataVariant2? Type367 { get; set; }
+        public global::Resend.OutboundEmailEventDataHeader? Type367 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.EmailClickedEventData? Type368 { get; set; }
+        public global::Resend.EmailBouncedEventData? Type368 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.EmailClickedEventDataVariant2? Type369 { get; set; }
+        public global::Resend.EmailBouncedEventDataVariant2? Type369 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.EmailFailedEventData? Type370 { get; set; }
+        public global::Resend.EmailClickedEventData? Type370 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.EmailFailedEventDataVariant2? Type371 { get; set; }
+        public global::Resend.EmailClickedEventDataVariant2? Type371 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.EmailSuppressedEventData? Type372 { get; set; }
+        public global::Resend.EmailFailedEventData? Type372 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.EmailSuppressedEventDataVariant2? Type373 { get; set; }
+        public global::Resend.EmailFailedEventDataVariant2? Type373 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.EmailReceivedEventData? Type374 { get; set; }
+        public global::Resend.EmailSuppressedEventData? Type374 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Resend.WebhookEventAttachment>? Type375 { get; set; }
+        public global::Resend.EmailSuppressedEventDataVariant2? Type375 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.ContactEventData? Type376 { get; set; }
+        public global::Resend.EmailReceivedEventData? Type376 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.ContactTopicsEventData? Type377 { get; set; }
+        public global::System.Collections.Generic.IList<global::Resend.WebhookEventAttachment>? Type377 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Resend.ContactTopicsEventDataTopic>? Type378 { get; set; }
+        public global::Resend.ContactEventData? Type378 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.ContactTopicsEventDataTopic? Type379 { get; set; }
+        public global::Resend.ContactTopicsEventData? Type379 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.ContactTopicsEventDataTopicSubscription? Type380 { get; set; }
+        public global::System.Collections.Generic.IList<global::Resend.ContactTopicsEventDataTopic>? Type380 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.DomainEventData? Type381 { get; set; }
+        public global::Resend.ContactTopicsEventDataTopic? Type381 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.DomainEventDataStatus? Type382 { get; set; }
+        public global::Resend.ContactTopicsEventDataTopicSubscription? Type382 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.DomainEventDataRegion? Type383 { get; set; }
+        public global::Resend.DomainEventData? Type383 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Resend.WebhookDomainRecord>? Type384 { get; set; }
+        public global::Resend.DomainEventDataStatus? Type384 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.SuppressionEventData? Type385 { get; set; }
+        public global::Resend.DomainEventDataRegion? Type385 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.SuppressionEventDataOrigin? Type386 { get; set; }
+        public global::System.Collections.Generic.IList<global::Resend.WebhookDomainRecord>? Type386 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.TopicEventData? Type387 { get; set; }
+        public global::Resend.SuppressionEventData? Type387 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.TopicEventDataDefaultSubscription? Type388 { get; set; }
+        public global::Resend.SuppressionEventDataOrigin? Type388 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.EmailSentEvent? Type389 { get; set; }
+        public global::Resend.TopicEventData? Type389 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.EmailDeliveredEvent? Type390 { get; set; }
+        public global::Resend.TopicEventDataDefaultSubscription? Type390 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.EmailDeliveryDelayedEvent? Type391 { get; set; }
+        public global::Resend.EmailSentEvent? Type391 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.EmailBouncedEvent? Type392 { get; set; }
+        public global::Resend.EmailDeliveredEvent? Type392 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.EmailComplainedEvent? Type393 { get; set; }
+        public global::Resend.EmailDeliveryDelayedEvent? Type393 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.EmailOpenedEvent? Type394 { get; set; }
+        public global::Resend.EmailBouncedEvent? Type394 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.EmailClickedEvent? Type395 { get; set; }
+        public global::Resend.EmailComplainedEvent? Type395 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.EmailFailedEvent? Type396 { get; set; }
+        public global::Resend.EmailOpenedEvent? Type396 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.EmailScheduledEvent? Type397 { get; set; }
+        public global::Resend.EmailClickedEvent? Type397 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.EmailSuppressedEvent? Type398 { get; set; }
+        public global::Resend.EmailFailedEvent? Type398 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.EmailReceivedEvent? Type399 { get; set; }
+        public global::Resend.EmailScheduledEvent? Type399 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.ContactCreatedEvent? Type400 { get; set; }
+        public global::Resend.EmailSuppressedEvent? Type400 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.ContactUpdatedEvent? Type401 { get; set; }
+        public global::Resend.EmailReceivedEvent? Type401 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.ContactDeletedEvent? Type402 { get; set; }
+        public global::Resend.ContactCreatedEvent? Type402 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.ContactTopicsUpdatedEvent? Type403 { get; set; }
+        public global::Resend.ContactUpdatedEvent? Type403 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.DomainCreatedEvent? Type404 { get; set; }
+        public global::Resend.ContactDeletedEvent? Type404 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.DomainUpdatedEvent? Type405 { get; set; }
+        public global::Resend.ContactTopicsUpdatedEvent? Type405 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.DomainDeletedEvent? Type406 { get; set; }
+        public global::Resend.DomainCreatedEvent? Type406 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.SuppressionAddedEvent? Type407 { get; set; }
+        public global::Resend.DomainUpdatedEvent? Type407 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.SuppressionRemovedEvent? Type408 { get; set; }
+        public global::Resend.DomainDeletedEvent? Type408 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.TopicCreatedEvent? Type409 { get; set; }
+        public global::Resend.SuppressionAddedEvent? Type409 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.TopicUpdatedEvent? Type410 { get; set; }
+        public global::Resend.SuppressionRemovedEvent? Type410 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.TopicDeletedEvent? Type411 { get; set; }
+        public global::Resend.TopicCreatedEvent? Type411 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.CreateSuppressionOptions? Type412 { get; set; }
+        public global::Resend.TopicUpdatedEvent? Type412 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.CreateSuppressionResponseSuccess? Type413 { get; set; }
+        public global::Resend.TopicDeletedEvent? Type413 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.BatchAddSuppressionsOptions? Type414 { get; set; }
+        public global::Resend.CreateSuppressionOptions? Type414 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.BatchAddSuppressionsResponseSuccess? Type415 { get; set; }
+        public global::Resend.CreateSuppressionResponseSuccess? Type415 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Resend.BatchAddSuppressionsResponseSuccessDataItem>? Type416 { get; set; }
+        public global::Resend.BatchAddSuppressionsOptions? Type416 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.BatchAddSuppressionsResponseSuccessDataItem? Type417 { get; set; }
+        public global::Resend.BatchAddSuppressionsResponseSuccess? Type417 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.BatchRemoveSuppressionsOptions? Type418 { get; set; }
+        public global::System.Collections.Generic.IList<global::Resend.BatchAddSuppressionsResponseSuccessDataItem>? Type418 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.BatchRemoveSuppressionsResponseSuccess? Type419 { get; set; }
+        public global::Resend.BatchAddSuppressionsResponseSuccessDataItem? Type419 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Resend.BatchRemoveSuppressionsResponseSuccessDataItem>? Type420 { get; set; }
+        public global::Resend.BatchRemoveSuppressionsOptions? Type420 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.BatchRemoveSuppressionsResponseSuccessDataItem? Type421 { get; set; }
+        public global::Resend.BatchRemoveSuppressionsResponseSuccess? Type421 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.RemoveSuppressionResponseSuccess? Type422 { get; set; }
+        public global::System.Collections.Generic.IList<global::Resend.BatchRemoveSuppressionsResponseSuccessDataItem>? Type422 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.GetSuppressionResponseSuccess? Type423 { get; set; }
+        public global::Resend.BatchRemoveSuppressionsResponseSuccessDataItem? Type423 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.GetSuppressionResponseSuccessOrigin? Type424 { get; set; }
+        public global::Resend.RemoveSuppressionResponseSuccess? Type424 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.ListSuppressionsResponseSuccess? Type425 { get; set; }
+        public global::Resend.GetSuppressionResponseSuccess? Type425 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Resend.ListSuppressionsResponseSuccessDataItem>? Type426 { get; set; }
+        public global::Resend.GetSuppressionResponseSuccessOrigin? Type426 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.ListSuppressionsResponseSuccessDataItem? Type427 { get; set; }
+        public global::Resend.ListSuppressionsResponseSuccess? Type427 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.ListSuppressionsResponseSuccessDataItemOrigin? Type428 { get; set; }
+        public global::System.Collections.Generic.IList<global::Resend.ListSuppressionsResponseSuccessDataItem>? Type428 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.Inbox? Type429 { get; set; }
+        public global::Resend.ListSuppressionsResponseSuccessDataItem? Type429 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.CreateInboxOptions? Type430 { get; set; }
+        public global::Resend.ListSuppressionsResponseSuccessDataItemOrigin? Type430 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.CreateInboxResponseSuccess? Type431 { get; set; }
+        public global::Resend.Inbox? Type431 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.ListInboxesResponseSuccess? Type432 { get; set; }
+        public global::Resend.CreateInboxOptions? Type432 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Resend.ListInboxesResponseSuccessDataItem>? Type433 { get; set; }
+        public global::Resend.CreateInboxResponseSuccess? Type433 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.ListInboxesResponseSuccessDataItem? Type434 { get; set; }
+        public global::Resend.ListInboxesResponseSuccess? Type434 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.UpdateInboxOptions? Type435 { get; set; }
+        public global::System.Collections.Generic.IList<global::Resend.ListInboxesResponseSuccessDataItem>? Type435 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.UpdateInboxResponseSuccess? Type436 { get; set; }
+        public global::Resend.ListInboxesResponseSuccessDataItem? Type436 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.RemoveInboxResponseSuccess? Type437 { get; set; }
+        public global::Resend.UpdateInboxOptions? Type437 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.InboxAgent? Type438 { get; set; }
+        public global::Resend.UpdateInboxResponseSuccess? Type438 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.InboxAgentTone? Type439 { get; set; }
+        public global::Resend.RemoveInboxResponseSuccess? Type439 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Resend.InboxAgentAction>? Type440 { get; set; }
+        public global::Resend.InboxAgent? Type440 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.InboxAgentAction? Type441 { get; set; }
+        public global::Resend.InboxAgentTone? Type441 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.UpdateInboxAgentOptions? Type442 { get; set; }
+        public global::System.Collections.Generic.IList<global::Resend.InboxAgentAction>? Type442 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.UpdateInboxAgentOptionsTone? Type443 { get; set; }
+        public global::Resend.InboxAgentAction? Type443 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Resend.UpdateInboxAgentOptionsAction>? Type444 { get; set; }
+        public global::Resend.UpdateInboxAgentOptions? Type444 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.UpdateInboxAgentOptionsAction? Type445 { get; set; }
+        public global::Resend.UpdateInboxAgentOptionsTone? Type445 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.UpdateInboxAgentResponseSuccess? Type446 { get; set; }
+        public global::System.Collections.Generic.IList<global::Resend.UpdateInboxAgentOptionsAction>? Type446 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.InboxLabel? Type447 { get; set; }
+        public global::Resend.UpdateInboxAgentOptionsAction? Type447 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.ListInboxLabelsResponseSuccess? Type448 { get; set; }
+        public global::Resend.UpdateInboxAgentResponseSuccess? Type448 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Resend.InboxLabel>? Type449 { get; set; }
+        public global::Resend.InboxLabel? Type449 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.CreateInboxLabelOptions? Type450 { get; set; }
+        public global::Resend.ListInboxLabelsResponseSuccess? Type450 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.CreateInboxLabelResponseSuccess? Type451 { get; set; }
+        public global::System.Collections.Generic.IList<global::Resend.InboxLabel>? Type451 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.UpdateInboxLabelOptions? Type452 { get; set; }
+        public global::Resend.CreateInboxLabelOptions? Type452 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.UpdateInboxLabelResponseSuccess? Type453 { get; set; }
+        public global::Resend.CreateInboxLabelResponseSuccess? Type453 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.RemoveInboxLabelResponseSuccess? Type454 { get; set; }
+        public global::Resend.UpdateInboxLabelOptions? Type454 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.InboxThreadLabel? Type455 { get; set; }
+        public global::Resend.UpdateInboxLabelResponseSuccess? Type455 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.InboxThread? Type456 { get; set; }
+        public global::Resend.RemoveInboxLabelResponseSuccess? Type456 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Resend.InboxThreadLabel>? Type457 { get; set; }
+        public global::Resend.InboxThreadLabel? Type457 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.InboxThreadFolder? Type458 { get; set; }
+        public global::Resend.InboxThread? Type458 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.InboxThreadSearchResult? Type459 { get; set; }
+        public global::System.Collections.Generic.IList<global::Resend.InboxThreadLabel>? Type459 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.InboxThreadSearchResultVariant2? Type460 { get; set; }
+        public global::Resend.InboxThreadFolder? Type460 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.InboxThreadSummary? Type461 { get; set; }
+        public global::Resend.InboxThreadSearchResult? Type461 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.InboxThreadSummaryFolder? Type462 { get; set; }
+        public global::Resend.InboxThreadSearchResultVariant2? Type462 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.ListInboxThreadsResponseSuccess? Type463 { get; set; }
+        public global::Resend.InboxThreadSummary? Type463 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Resend.InboxThread>? Type464 { get; set; }
+        public global::Resend.InboxThreadSummaryFolder? Type464 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.SearchInboxThreadsResponseSuccess? Type465 { get; set; }
+        public global::Resend.ListInboxThreadsResponseSuccess? Type465 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Resend.InboxThreadSearchResult>? Type466 { get; set; }
+        public global::System.Collections.Generic.IList<global::Resend.InboxThread>? Type466 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.UpdateInboxThreadOptions? Type467 { get; set; }
+        public global::Resend.SearchInboxThreadsResponseSuccess? Type467 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.UpdateInboxThreadOptionsFolder? Type468 { get; set; }
+        public global::System.Collections.Generic.IList<global::Resend.InboxThreadSearchResult>? Type468 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.AddInboxThreadLabelsOptions? Type469 { get; set; }
+        public global::Resend.UpdateInboxThreadOptions? Type469 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::System.Guid>? Type470 { get; set; }
+        public global::Resend.UpdateInboxThreadOptionsFolder? Type470 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.SetInboxThreadLabelsOptions? Type471 { get; set; }
+        public global::Resend.AddInboxThreadLabelsOptions? Type471 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.InboxThreadLabelList? Type472 { get; set; }
+        public global::System.Collections.Generic.IList<global::System.Guid>? Type472 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.RemoveInboxThreadResponseSuccess? Type473 { get; set; }
+        public global::Resend.SetInboxThreadLabelsOptions? Type473 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.InboxThreadEmailAttachment? Type474 { get; set; }
+        public global::Resend.InboxThreadLabelList? Type474 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.InboxThreadEmail? Type475 { get; set; }
+        public global::Resend.RemoveInboxThreadResponseSuccess? Type475 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.InboxThreadEmailDirection? Type476 { get; set; }
+        public global::Resend.InboxThreadEmailAttachment? Type476 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Resend.InboxThreadEmailAttachment>? Type477 { get; set; }
+        public global::Resend.InboxThreadEmail? Type477 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.ListInboxThreadEmailsResponseSuccess? Type478 { get; set; }
+        public global::Resend.InboxThreadEmailDirection? Type478 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Resend.InboxThreadEmail>? Type479 { get; set; }
+        public global::System.Collections.Generic.IList<global::Resend.InboxThreadEmailAttachment>? Type479 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.ReplyInboxThreadEmailOptions? Type480 { get; set; }
+        public global::Resend.ListInboxThreadEmailsResponseSuccess? Type480 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.ReplyInboxThreadEmailResponseSuccess? Type481 { get; set; }
+        public global::System.Collections.Generic.IList<global::Resend.InboxThreadEmail>? Type481 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.ForwardInboxThreadEmailOptions? Type482 { get; set; }
+        public global::Resend.ReplyInboxThreadEmailOptions? Type482 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.ForwardInboxThreadEmailResponseSuccess? Type483 { get; set; }
+        public global::Resend.ReplyInboxThreadEmailResponseSuccess? Type483 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.InboxDraftAttachmentInput? Type484 { get; set; }
+        public global::Resend.ForwardInboxThreadEmailOptions? Type484 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.InboxDraftAttachment? Type485 { get; set; }
+        public global::Resend.ForwardInboxThreadEmailResponseSuccess? Type485 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.InboxDraft? Type486 { get; set; }
+        public global::Resend.InboxDraftAttachmentInput? Type486 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.InboxDraftType? Type487 { get; set; }
+        public global::Resend.InboxDraftAttachment? Type487 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Resend.InboxDraftAttachment>? Type488 { get; set; }
+        public global::Resend.InboxDraft? Type488 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.InboxDraftListItem? Type489 { get; set; }
+        public global::Resend.InboxDraftType? Type489 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.InboxDraftListItemType? Type490 { get; set; }
+        public global::System.Collections.Generic.IList<global::Resend.InboxDraftAttachment>? Type490 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.ListInboxDraftsResponseSuccess? Type491 { get; set; }
+        public global::Resend.InboxDraftListItem? Type491 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Resend.InboxDraftListItem>? Type492 { get; set; }
+        public global::Resend.InboxDraftListItemType? Type492 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.CreateInboxDraftOptions? Type493 { get; set; }
+        public global::Resend.ListInboxDraftsResponseSuccess? Type493 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Resend.InboxDraftAttachmentInput>? Type494 { get; set; }
+        public global::System.Collections.Generic.IList<global::Resend.InboxDraftListItem>? Type494 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.CreateInboxDraftResponseSuccess? Type495 { get; set; }
+        public global::Resend.CreateInboxDraftOptions? Type495 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.UpdateInboxDraftOptions? Type496 { get; set; }
+        public global::System.Collections.Generic.IList<global::Resend.InboxDraftAttachmentInput>? Type496 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.UpdateInboxDraftResponseSuccess? Type497 { get; set; }
+        public global::Resend.CreateInboxDraftResponseSuccess? Type497 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.RemoveInboxDraftResponseSuccess? Type498 { get; set; }
+        public global::Resend.UpdateInboxDraftOptions? Type498 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.SendInboxDraftOptions? Type499 { get; set; }
+        public global::Resend.UpdateInboxDraftResponseSuccess? Type499 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.SendInboxDraftResponseSuccess? Type500 { get; set; }
+        public global::Resend.RemoveInboxDraftResponseSuccess? Type500 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.InboxEventSource? Type501 { get; set; }
+        public global::Resend.SendInboxDraftOptions? Type501 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.InboxEventEmailAttachment? Type502 { get; set; }
+        public global::Resend.SendInboxDraftResponseSuccess? Type502 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.InboxEventEmail? Type503 { get; set; }
+        public global::Resend.InboxEventSource? Type503 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.InboxEventEmailDirection? Type504 { get; set; }
+        public global::Resend.InboxEventEmailAttachment? Type504 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Resend.InboxEventEmailAttachment>? Type505 { get; set; }
+        public global::Resend.InboxEventEmail? Type505 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.InboxEventDraft? Type506 { get; set; }
+        public global::Resend.InboxEventEmailDirection? Type506 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.InboxEventDraftType? Type507 { get; set; }
+        public global::System.Collections.Generic.IList<global::Resend.InboxEventEmailAttachment>? Type507 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.InboxEventData? Type508 { get; set; }
+        public global::Resend.InboxEventDraft? Type508 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.InboxDeletedEventData? Type509 { get; set; }
+        public global::Resend.InboxEventDraftType? Type509 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.InboxThreadEmailEventData? Type510 { get; set; }
+        public global::Resend.InboxEventData? Type510 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.InboxThreadFolderUpdatedEventData? Type511 { get; set; }
+        public global::Resend.InboxDeletedEventData? Type511 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.InboxThreadFolderUpdatedEventDataFrom? Type512 { get; set; }
+        public global::Resend.InboxThreadEmailEventData? Type512 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.InboxThreadFolderUpdatedEventDataTo? Type513 { get; set; }
+        public global::Resend.InboxThreadFolderUpdatedEventData? Type513 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.InboxThreadAssignedEventData? Type514 { get; set; }
+        public global::Resend.InboxThreadFolderUpdatedEventDataFrom? Type514 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.InboxThreadUnassignedEventData? Type515 { get; set; }
+        public global::Resend.InboxThreadFolderUpdatedEventDataTo? Type515 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.InboxThreadLabelsUpdatedEventData? Type516 { get; set; }
+        public global::Resend.InboxThreadAssignedEventData? Type516 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.InboxDraftEventData? Type517 { get; set; }
+        public global::Resend.InboxThreadUnassignedEventData? Type517 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.InboxDraftSentEventData? Type518 { get; set; }
+        public global::Resend.InboxThreadLabelsUpdatedEventData? Type518 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.InboxCreatedEvent? Type519 { get; set; }
+        public global::Resend.InboxDraftEventData? Type519 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.InboxUpdatedEvent? Type520 { get; set; }
+        public global::Resend.InboxDraftSentEventData? Type520 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.InboxDeletedEvent? Type521 { get; set; }
+        public global::Resend.InboxCreatedEvent? Type521 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.InboxThreadCreatedEvent? Type522 { get; set; }
+        public global::Resend.InboxUpdatedEvent? Type522 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.InboxEmailReceivedEvent? Type523 { get; set; }
+        public global::Resend.InboxDeletedEvent? Type523 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.InboxEmailSentEvent? Type524 { get; set; }
+        public global::Resend.InboxThreadCreatedEvent? Type524 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.InboxThreadFolderUpdatedEvent? Type525 { get; set; }
+        public global::Resend.InboxEmailReceivedEvent? Type525 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.InboxThreadAssignedEvent? Type526 { get; set; }
+        public global::Resend.InboxEmailSentEvent? Type526 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.InboxThreadUnassignedEvent? Type527 { get; set; }
+        public global::Resend.InboxThreadFolderUpdatedEvent? Type527 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.InboxThreadLabelsUpdatedEvent? Type528 { get; set; }
+        public global::Resend.InboxThreadAssignedEvent? Type528 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.InboxDraftCreatedEvent? Type529 { get; set; }
+        public global::Resend.InboxThreadUnassignedEvent? Type529 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.InboxDraftUpdatedEvent? Type530 { get; set; }
+        public global::Resend.InboxThreadLabelsUpdatedEvent? Type530 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.InboxDraftSentEvent? Type531 { get; set; }
+        public global::Resend.InboxDraftCreatedEvent? Type531 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.InboxDraftDeletedEvent? Type532 { get; set; }
+        public global::Resend.InboxDraftUpdatedEvent? Type532 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Resend.SendEmailRequest>? Type533 { get; set; }
+        public global::Resend.InboxDraftSentEvent? Type533 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.EmailsGetReceivingHtmlFormat? Type534 { get; set; }
+        public global::Resend.InboxDraftDeletedEvent? Type534 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.EmailsMetricsGranularity? Type535 { get; set; }
+        public global::System.Collections.Generic.IList<global::Resend.SendEmailRequest>? Type535 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Resend.EmailsMetricsMetric>? Type536 { get; set; }
+        public global::Resend.EmailsGetReceivingHtmlFormat? Type536 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.EmailsMetricsMetric? Type537 { get; set; }
+        public global::Resend.EmailsMetricsGranularity? Type537 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Resend.EmailsMetricsDimension>? Type538 { get; set; }
+        public global::System.Collections.Generic.IList<global::Resend.EmailsMetricsMetric>? Type538 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.EmailsMetricsDimension? Type539 { get; set; }
+        public global::Resend.EmailsMetricsMetric? Type539 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.ContactsListImportsStatus? Type540 { get; set; }
+        public global::System.Collections.Generic.IList<global::Resend.EmailsMetricsDimension>? Type540 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.BroadcastsRecipientsType? Type541 { get; set; }
+        public global::Resend.EmailsMetricsDimension? Type541 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.BroadcastsRecipientsBounceType? Type542 { get; set; }
+        public global::Resend.ContactsListImportsStatus? Type542 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.AutomationsListStatus? Type543 { get; set; }
+        public global::Resend.BroadcastsRecipientsType? Type543 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.SuppressionsListOrigin? Type544 { get; set; }
+        public global::Resend.BroadcastsRecipientsBounceType? Type544 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Resend.InboxesListThreadsFolder>? Type545 { get; set; }
+        public global::Resend.AutomationsListStatus? Type545 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.InboxesListThreadsFolder? Type546 { get; set; }
+        public global::Resend.SuppressionsListOrigin? Type546 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Resend.InboxesSearchThreadsFolder>? Type547 { get; set; }
+        public global::System.Collections.Generic.IList<global::Resend.InboxesListThreadsFolder>? Type547 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Resend.InboxesSearchThreadsFolder? Type548 { get; set; }
+        public global::Resend.InboxesListThreadsFolder? Type548 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::System.Collections.Generic.IList<global::Resend.InboxesSearchThreadsFolder>? Type549 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Resend.InboxesSearchThreadsFolder? Type550 { get; set; }
 
         /// <summary>
         ///

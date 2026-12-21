@@ -4,7 +4,7 @@
 namespace Resend
 {
     /// <summary>
-    /// The status of the automation. Setting `enabled` checks the send email steps first.
+    /// The status of the automation. Setting `enabled` on a `disabled` or `draining` automation checks and publishes its latest workflow, including any unpublished draft, then turns it on. Setting `enabled` on an automation that is already `enabled` with a published workflow changes nothing, and an unpublished draft stays unpublished.
     /// </summary>
     public enum PatchAutomationRequestStatus
     {
