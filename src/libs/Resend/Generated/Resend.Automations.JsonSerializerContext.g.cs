@@ -21,6 +21,8 @@ namespace Resend
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(int))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.RunQuotaExceededError))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.RunQuotaExceededErrorName), TypeInfoPropertyName = "RunQuotaExceededErrorName2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.ResourceLockedError))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.ResourceLockedErrorName), TypeInfoPropertyName = "ResourceLockedErrorName2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.ValidationError))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.ValidationErrorName), TypeInfoPropertyName = "ValidationErrorName2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.AutomationStep), TypeInfoPropertyName = "AutomationStep2")]
@@ -80,6 +82,7 @@ namespace Resend
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Guid?))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(int?))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.RunQuotaExceededErrorName?), TypeInfoPropertyName = "NullableRunQuotaExceededErrorName2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.ResourceLockedErrorName?), TypeInfoPropertyName = "NullableResourceLockedErrorName2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.ValidationErrorName?), TypeInfoPropertyName = "NullableValidationErrorName2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.AutomationStep?), TypeInfoPropertyName = "NullableAutomationStep2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.AutomationSendEmailStepType?), TypeInfoPropertyName = "NullableAutomationSendEmailStepType2")]
@@ -208,6 +211,10 @@ namespace Resend
 
                     || typeToConvert == typeof(global::Resend.RunQuotaExceededErrorName?)
 
+                    || typeToConvert == typeof(global::Resend.ResourceLockedErrorName)
+
+                    || typeToConvert == typeof(global::Resend.ResourceLockedErrorName?)
+
                     || typeToConvert == typeof(global::Resend.ValidationErrorName)
 
                     || typeToConvert == typeof(global::Resend.ValidationErrorName?)
@@ -281,6 +288,16 @@ namespace Resend
                 if (typeToConvert == typeof(global::Resend.RunQuotaExceededErrorName?))
                 {
                     return new global::Resend.JsonConverters.RunQuotaExceededErrorNameNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Resend.ResourceLockedErrorName))
+                {
+                    return new global::Resend.JsonConverters.ResourceLockedErrorNameJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Resend.ResourceLockedErrorName?))
+                {
+                    return new global::Resend.JsonConverters.ResourceLockedErrorNameNullableJsonConverter();
                 }
 
                 if (typeToConvert == typeof(global::Resend.ValidationErrorName))

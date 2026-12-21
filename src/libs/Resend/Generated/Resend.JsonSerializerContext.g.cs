@@ -257,6 +257,8 @@ namespace Resend
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Resend.ResourceInUseErrorUsedByItem>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.ResourceInUseErrorUsedByItem))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.ResourceInUseErrorUsedByItemStatus), TypeInfoPropertyName = "ResourceInUseErrorUsedByItemStatus2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.ResourceLockedError))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.ResourceLockedErrorName), TypeInfoPropertyName = "ResourceLockedErrorName2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.ValidationError))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.ValidationErrorName), TypeInfoPropertyName = "ValidationErrorName2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.PublishTemplateResponseSuccess))]
@@ -521,8 +523,6 @@ namespace Resend
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.InboxDraftListItem))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.InboxDraftListItemType), TypeInfoPropertyName = "InboxDraftListItemType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.ListInboxDraftsResponseSuccess))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Resend.InboxDraftListItem>))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.CreateInboxDraftOptions))]
     internal sealed partial class SourceGenerationContextChunk0 : global::System.Text.Json.Serialization.JsonSerializerContext
     {
     }
@@ -533,6 +533,8 @@ namespace Resend
     [global::System.Text.Json.Serialization.JsonSourceGenerationOptions(
         DefaultIgnoreCondition = global::System.Text.Json.Serialization.JsonIgnoreCondition.WhenWritingNull
     )]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Resend.InboxDraftListItem>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.CreateInboxDraftOptions))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Resend.InboxDraftAttachmentInput>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.CreateInboxDraftResponseSuccess))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.UpdateInboxDraftOptions))]
@@ -646,6 +648,7 @@ namespace Resend
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.RunQuotaExceededErrorName?), TypeInfoPropertyName = "NullableRunQuotaExceededErrorName2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.ResourceInUseErrorName?), TypeInfoPropertyName = "NullableResourceInUseErrorName2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.ResourceInUseErrorUsedByItemStatus?), TypeInfoPropertyName = "NullableResourceInUseErrorUsedByItemStatus2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.ResourceLockedErrorName?), TypeInfoPropertyName = "NullableResourceLockedErrorName2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.ValidationErrorName?), TypeInfoPropertyName = "NullableValidationErrorName2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.CreateTopicOptionsDefaultSubscription?), TypeInfoPropertyName = "NullableCreateTopicOptionsDefaultSubscription2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.CreateTopicOptionsVisibility?), TypeInfoPropertyName = "NullableCreateTopicOptionsVisibility2")]
@@ -1082,6 +1085,10 @@ namespace Resend
                     || typeToConvert == typeof(global::Resend.ResourceInUseErrorUsedByItemStatus)
 
                     || typeToConvert == typeof(global::Resend.ResourceInUseErrorUsedByItemStatus?)
+
+                    || typeToConvert == typeof(global::Resend.ResourceLockedErrorName)
+
+                    || typeToConvert == typeof(global::Resend.ResourceLockedErrorName?)
 
                     || typeToConvert == typeof(global::Resend.ValidationErrorName)
 
@@ -1820,6 +1827,16 @@ namespace Resend
                 if (typeToConvert == typeof(global::Resend.ResourceInUseErrorUsedByItemStatus?))
                 {
                     return new global::Resend.JsonConverters.ResourceInUseErrorUsedByItemStatusNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Resend.ResourceLockedErrorName))
+                {
+                    return new global::Resend.JsonConverters.ResourceLockedErrorNameJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Resend.ResourceLockedErrorName?))
+                {
+                    return new global::Resend.JsonConverters.ResourceLockedErrorNameNullableJsonConverter();
                 }
 
                 if (typeToConvert == typeof(global::Resend.ValidationErrorName))
