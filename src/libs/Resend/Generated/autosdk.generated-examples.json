@@ -343,6 +343,39 @@
     },
     {
       "Order": 32,
+      "Title": "Retrieve a single security check",
+      "Slug": "security-checks-get",
+      "Description": "Needs a full access API key.",
+      "Language": "csharp",
+      "Code": "using var client = new ResendClient(apiKey);\n\nvar response = await client.SecurityChecks.SecurityChecksGetAsync(\n    securityCheckId: \u0022api_keys.recently_used\u0022\n);",
+      "Format": "sdk",
+      "OperationId": "security-checks/get",
+      "Setup": "This example assumes \u0060using Resend;\u0060 is in scope and \u0060apiKey\u0060 contains the required credential."
+    },
+    {
+      "Order": 33,
+      "Title": "Retrieve a list of findings for a security check",
+      "Slug": "security-checks-list-findings",
+      "Description": "Returns the API keys, apps, or client versions that the check flags. The list stops at 250 findings and is never paginated. \u0060finding_count\u0060 on the check is the full number. Needs a full access API key.",
+      "Language": "csharp",
+      "Code": "using var client = new ResendClient(apiKey);\n\nvar response = await client.SecurityChecks.SecurityChecksListFindingsAsync(\n    securityCheckId: \u0022api_keys.recently_used\u0022\n);",
+      "Format": "sdk",
+      "OperationId": "security-checks/list-findings",
+      "Setup": "This example assumes \u0060using Resend;\u0060 is in scope and \u0060apiKey\u0060 contains the required credential."
+    },
+    {
+      "Order": 34,
+      "Title": "Run security checks",
+      "Slug": "security-checks-recheck",
+      "Description": "Runs every security check again, in the background. Results are usually ready within a minute: poll \u0060GET /security-checks\u0060 until every check\u0027s \u0060updated_at\u0060 changes. If a recheck was requested or finished in the last 15 seconds, no new run starts. If a run is already queued, the request joins it. Needs a full access API key.",
+      "Language": "csharp",
+      "Code": "using var client = new ResendClient(apiKey);\nvar response = await client.SecurityChecks.SecurityChecksRecheckAsync();",
+      "Format": "sdk",
+      "OperationId": "security-checks/recheck",
+      "Setup": "This example assumes \u0060using Resend;\u0060 is in scope and \u0060apiKey\u0060 contains the required credential."
+    },
+    {
+      "Order": 35,
       "Title": "Publish a template",
       "Slug": "templates-publish",
       "Description": "Generated from OpenAPI examples.",

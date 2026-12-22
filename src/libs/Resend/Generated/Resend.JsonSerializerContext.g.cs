@@ -115,6 +115,29 @@ namespace Resend
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.OAuthGrantClient))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.RevokeOAuthGrantResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.DateTime))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.ListSecurityChecksResponse))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.ListSecurityChecksResponseObject), TypeInfoPropertyName = "ListSecurityChecksResponseObject2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Resend.SecurityCheck>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.SecurityCheck))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.SecurityCheckObject), TypeInfoPropertyName = "SecurityCheckObject2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.SecurityCheckSeverity), TypeInfoPropertyName = "SecurityCheckSeverity2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.SecurityCheckStatus), TypeInfoPropertyName = "SecurityCheckStatus2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.ListSecurityCheckFindingsResponse))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.ListSecurityCheckFindingsResponseObject), TypeInfoPropertyName = "ListSecurityCheckFindingsResponseObject2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Resend.DataItem>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.DataItem), TypeInfoPropertyName = "DataItem2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.SecurityCheckApiKeyFinding))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.SecurityCheckOAuthGrantFinding))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.SecurityCheckSdkVersionFinding))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.ListSecurityCheckFindingsResponseDataItemDiscriminator))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.ListSecurityCheckFindingsResponseDataItemDiscriminatorObject), TypeInfoPropertyName = "ListSecurityCheckFindingsResponseDataItemDiscriminatorObject2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.SecurityCheckApiKeyFindingObject), TypeInfoPropertyName = "SecurityCheckApiKeyFindingObject2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.SecurityCheckOAuthGrantFindingObject), TypeInfoPropertyName = "SecurityCheckOAuthGrantFindingObject2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.SecurityCheckSdkVersionFindingObject), TypeInfoPropertyName = "SecurityCheckSdkVersionFindingObject2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.RecheckSecurityChecksResponse))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.RecheckSecurityChecksResponseObject), TypeInfoPropertyName = "RecheckSecurityChecksResponseObject2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.RecheckRateLimitError))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.RecheckRateLimitErrorName), TypeInfoPropertyName = "RecheckRateLimitErrorName2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.DeleteApiKeyResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.UpdateApiKeyRequest))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.UpdateApiKeyResponse))]
@@ -500,6 +523,16 @@ namespace Resend
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Resend.InboxThreadSearchResult>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.UpdateInboxThreadOptions))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.UpdateInboxThreadOptionsFolder), TypeInfoPropertyName = "UpdateInboxThreadOptionsFolder2")]
+    internal sealed partial class SourceGenerationContextChunk0 : global::System.Text.Json.Serialization.JsonSerializerContext
+    {
+    }
+
+    /// <summary>
+    ///
+    /// </summary>
+    [global::System.Text.Json.Serialization.JsonSourceGenerationOptions(
+        DefaultIgnoreCondition = global::System.Text.Json.Serialization.JsonIgnoreCondition.WhenWritingNull
+    )]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.AddInboxThreadLabelsOptions))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::System.Guid>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.SetInboxThreadLabelsOptions))]
@@ -523,16 +556,6 @@ namespace Resend
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.InboxDraftListItem))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.InboxDraftListItemType), TypeInfoPropertyName = "InboxDraftListItemType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.ListInboxDraftsResponseSuccess))]
-    internal sealed partial class SourceGenerationContextChunk0 : global::System.Text.Json.Serialization.JsonSerializerContext
-    {
-    }
-
-    /// <summary>
-    ///
-    /// </summary>
-    [global::System.Text.Json.Serialization.JsonSourceGenerationOptions(
-        DefaultIgnoreCondition = global::System.Text.Json.Serialization.JsonIgnoreCondition.WhenWritingNull
-    )]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Resend.InboxDraftListItem>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.CreateInboxDraftOptions))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Resend.InboxDraftAttachmentInput>))]
@@ -621,6 +644,18 @@ namespace Resend
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.ListDomainsItemStatus?), TypeInfoPropertyName = "NullableListDomainsItemStatus2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.CreateApiKeyRequestPermission?), TypeInfoPropertyName = "NullableCreateApiKeyRequestPermission2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.DateTime?))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.ListSecurityChecksResponseObject?), TypeInfoPropertyName = "NullableListSecurityChecksResponseObject2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.SecurityCheckObject?), TypeInfoPropertyName = "NullableSecurityCheckObject2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.SecurityCheckSeverity?), TypeInfoPropertyName = "NullableSecurityCheckSeverity2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.SecurityCheckStatus?), TypeInfoPropertyName = "NullableSecurityCheckStatus2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.ListSecurityCheckFindingsResponseObject?), TypeInfoPropertyName = "NullableListSecurityCheckFindingsResponseObject2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.DataItem?), TypeInfoPropertyName = "NullableDataItem2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.ListSecurityCheckFindingsResponseDataItemDiscriminatorObject?), TypeInfoPropertyName = "NullableListSecurityCheckFindingsResponseDataItemDiscriminatorObject2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.SecurityCheckApiKeyFindingObject?), TypeInfoPropertyName = "NullableSecurityCheckApiKeyFindingObject2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.SecurityCheckOAuthGrantFindingObject?), TypeInfoPropertyName = "NullableSecurityCheckOAuthGrantFindingObject2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.SecurityCheckSdkVersionFindingObject?), TypeInfoPropertyName = "NullableSecurityCheckSdkVersionFindingObject2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.RecheckSecurityChecksResponseObject?), TypeInfoPropertyName = "NullableRecheckSecurityChecksResponseObject2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.RecheckRateLimitErrorName?), TypeInfoPropertyName = "NullableRecheckRateLimitErrorName2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.CreateContactOptionsTopicSubscription?), TypeInfoPropertyName = "NullableCreateContactOptionsTopicSubscription2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.CreateContactImportOptionsOnConflict?), TypeInfoPropertyName = "NullableCreateContactImportOptionsOnConflict2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Resend.ContactImportStatus?), TypeInfoPropertyName = "NullableContactImportStatus2")]
@@ -740,6 +775,8 @@ namespace Resend
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Resend.ListDomainsItem>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Resend.ApiKey>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Resend.OAuthGrant>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Resend.SecurityCheck>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Resend.DataItem>))]
     #pragma warning disable CS0618 // This registration names a deprecated API model.
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Resend.ListAudiencesResponseSuccessDataItem>))]
     #pragma warning restore CS0618
@@ -841,6 +878,7 @@ namespace Resend
 
                 internal static void AddConverters(global::System.Text.Json.JsonSerializerOptions options)
         {
+            options.Converters.Add(new global::Resend.JsonConverters.DataItemJsonConverter());
             options.Converters.Add(new global::Resend.JsonConverters.GetContactImportResponseSuccessJsonConverter());
             options.Converters.Add(new global::Resend.JsonConverters.AutomationStepJsonConverter());
             options.Converters.Add(new global::Resend.JsonConverters.TemplateVariableValueJsonConverter());
@@ -989,6 +1027,50 @@ namespace Resend
                     || typeToConvert == typeof(global::Resend.CreateApiKeyRequestPermission)
 
                     || typeToConvert == typeof(global::Resend.CreateApiKeyRequestPermission?)
+
+                    || typeToConvert == typeof(global::Resend.ListSecurityChecksResponseObject)
+
+                    || typeToConvert == typeof(global::Resend.ListSecurityChecksResponseObject?)
+
+                    || typeToConvert == typeof(global::Resend.SecurityCheckObject)
+
+                    || typeToConvert == typeof(global::Resend.SecurityCheckObject?)
+
+                    || typeToConvert == typeof(global::Resend.SecurityCheckSeverity)
+
+                    || typeToConvert == typeof(global::Resend.SecurityCheckSeverity?)
+
+                    || typeToConvert == typeof(global::Resend.SecurityCheckStatus)
+
+                    || typeToConvert == typeof(global::Resend.SecurityCheckStatus?)
+
+                    || typeToConvert == typeof(global::Resend.ListSecurityCheckFindingsResponseObject)
+
+                    || typeToConvert == typeof(global::Resend.ListSecurityCheckFindingsResponseObject?)
+
+                    || typeToConvert == typeof(global::Resend.ListSecurityCheckFindingsResponseDataItemDiscriminatorObject)
+
+                    || typeToConvert == typeof(global::Resend.ListSecurityCheckFindingsResponseDataItemDiscriminatorObject?)
+
+                    || typeToConvert == typeof(global::Resend.SecurityCheckApiKeyFindingObject)
+
+                    || typeToConvert == typeof(global::Resend.SecurityCheckApiKeyFindingObject?)
+
+                    || typeToConvert == typeof(global::Resend.SecurityCheckOAuthGrantFindingObject)
+
+                    || typeToConvert == typeof(global::Resend.SecurityCheckOAuthGrantFindingObject?)
+
+                    || typeToConvert == typeof(global::Resend.SecurityCheckSdkVersionFindingObject)
+
+                    || typeToConvert == typeof(global::Resend.SecurityCheckSdkVersionFindingObject?)
+
+                    || typeToConvert == typeof(global::Resend.RecheckSecurityChecksResponseObject)
+
+                    || typeToConvert == typeof(global::Resend.RecheckSecurityChecksResponseObject?)
+
+                    || typeToConvert == typeof(global::Resend.RecheckRateLimitErrorName)
+
+                    || typeToConvert == typeof(global::Resend.RecheckRateLimitErrorName?)
 
                     || typeToConvert == typeof(global::Resend.CreateContactOptionsTopicSubscription)
 
@@ -1587,6 +1669,116 @@ namespace Resend
                 if (typeToConvert == typeof(global::Resend.CreateApiKeyRequestPermission?))
                 {
                     return new global::Resend.JsonConverters.CreateApiKeyRequestPermissionNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Resend.ListSecurityChecksResponseObject))
+                {
+                    return new global::Resend.JsonConverters.ListSecurityChecksResponseObjectJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Resend.ListSecurityChecksResponseObject?))
+                {
+                    return new global::Resend.JsonConverters.ListSecurityChecksResponseObjectNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Resend.SecurityCheckObject))
+                {
+                    return new global::Resend.JsonConverters.SecurityCheckObjectJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Resend.SecurityCheckObject?))
+                {
+                    return new global::Resend.JsonConverters.SecurityCheckObjectNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Resend.SecurityCheckSeverity))
+                {
+                    return new global::Resend.JsonConverters.SecurityCheckSeverityJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Resend.SecurityCheckSeverity?))
+                {
+                    return new global::Resend.JsonConverters.SecurityCheckSeverityNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Resend.SecurityCheckStatus))
+                {
+                    return new global::Resend.JsonConverters.SecurityCheckStatusJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Resend.SecurityCheckStatus?))
+                {
+                    return new global::Resend.JsonConverters.SecurityCheckStatusNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Resend.ListSecurityCheckFindingsResponseObject))
+                {
+                    return new global::Resend.JsonConverters.ListSecurityCheckFindingsResponseObjectJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Resend.ListSecurityCheckFindingsResponseObject?))
+                {
+                    return new global::Resend.JsonConverters.ListSecurityCheckFindingsResponseObjectNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Resend.ListSecurityCheckFindingsResponseDataItemDiscriminatorObject))
+                {
+                    return new global::Resend.JsonConverters.ListSecurityCheckFindingsResponseDataItemDiscriminatorObjectJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Resend.ListSecurityCheckFindingsResponseDataItemDiscriminatorObject?))
+                {
+                    return new global::Resend.JsonConverters.ListSecurityCheckFindingsResponseDataItemDiscriminatorObjectNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Resend.SecurityCheckApiKeyFindingObject))
+                {
+                    return new global::Resend.JsonConverters.SecurityCheckApiKeyFindingObjectJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Resend.SecurityCheckApiKeyFindingObject?))
+                {
+                    return new global::Resend.JsonConverters.SecurityCheckApiKeyFindingObjectNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Resend.SecurityCheckOAuthGrantFindingObject))
+                {
+                    return new global::Resend.JsonConverters.SecurityCheckOAuthGrantFindingObjectJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Resend.SecurityCheckOAuthGrantFindingObject?))
+                {
+                    return new global::Resend.JsonConverters.SecurityCheckOAuthGrantFindingObjectNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Resend.SecurityCheckSdkVersionFindingObject))
+                {
+                    return new global::Resend.JsonConverters.SecurityCheckSdkVersionFindingObjectJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Resend.SecurityCheckSdkVersionFindingObject?))
+                {
+                    return new global::Resend.JsonConverters.SecurityCheckSdkVersionFindingObjectNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Resend.RecheckSecurityChecksResponseObject))
+                {
+                    return new global::Resend.JsonConverters.RecheckSecurityChecksResponseObjectJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Resend.RecheckSecurityChecksResponseObject?))
+                {
+                    return new global::Resend.JsonConverters.RecheckSecurityChecksResponseObjectNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Resend.RecheckRateLimitErrorName))
+                {
+                    return new global::Resend.JsonConverters.RecheckRateLimitErrorNameJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Resend.RecheckRateLimitErrorName?))
+                {
+                    return new global::Resend.JsonConverters.RecheckRateLimitErrorNameNullableJsonConverter();
                 }
 
                 if (typeToConvert == typeof(global::Resend.CreateContactOptionsTopicSubscription))
