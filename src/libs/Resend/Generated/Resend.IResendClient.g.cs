@@ -110,6 +110,11 @@ namespace Resend
         public ReceivingEmailsClient ReceivingEmails { get; }
 
         /// <summary>
+        /// Read and run your team's security checks through the Resend API.
+        /// </summary>
+        public SecurityChecksClient SecurityChecks { get; }
+
+        /// <summary>
         /// Create and manage Segments through the Resend API.
         /// </summary>
         public SegmentsClient Segments { get; }

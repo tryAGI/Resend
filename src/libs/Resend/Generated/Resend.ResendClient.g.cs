@@ -172,6 +172,16 @@ namespace Resend
         };
 
         /// <summary>
+        /// Read and run your team's security checks through the Resend API.
+        /// </summary>
+        public SecurityChecksClient SecurityChecks => new SecurityChecksClient(HttpClient, baseUri: null, authorizations: Authorizations, options: Options)
+        {
+            ReadResponseAsString = ReadResponseAsString,
+            CreateIdempotencyKey = CreateIdempotencyKey,
+            JsonSerializerContextProvider = JsonSerializerContextProvider,
+        };
+
+        /// <summary>
         /// Create and manage Segments through the Resend API.
         /// </summary>
         public SegmentsClient Segments => new SegmentsClient(HttpClient, baseUri: null, authorizations: Authorizations, options: Options)
